@@ -22,7 +22,11 @@ socketio = SocketIO(app, async_mode="threading", ping_interval=20, ping_timeout=
 
 PUBLIC_URL = (os.environ.get("PUBLIC_URL") or "").rstrip("/")
 FIRETV_APK_URL = os.environ.get("FIRETV_APK_URL") or \
-    "https://github.com/pauldavidfisher/fictionary/releases/download/firetv-latest/fictionary-firetv.apk"
+    "https://github.com/pauldavidfisher/fictionary/releases/download/firetv-latest/fictionary.apk"
+# Fingerprint of the app's signing key (android/fictionary.keystore). Lets game links open the app.
+# Add more, comma-separated, if an app store re-signs the app (e.g. Google Play's key).
+ANDROID_CERTS = [c.strip() for c in (os.environ.get("ANDROID_CERT_SHA256") or
+    "4E:20:79:4F:0A:61:35:03:13:3D:0D:E0:E4:96:13:FA:B5:9F:6B:38:21:01:A0:F5:F5:8B:BC:E9:40:25:78:89").split(",") if c.strip()]
 CODE_CHARS = "BCDFGHJKLMNPQRSTVWXZ"  # no vowels, so codes never spell words
 MAX_PLAYERS = 10
 MIN_PLAYERS = 3
@@ -484,9 +488,19 @@ def qr(code):
                     headers={"Cache-Control": "public, max-age=3600"})
 
 
+@app.route("/.well-known/assetlinks.json")
+def assetlinks():
+    """Tells Android that game links (QR codes, invites) may open in the Fictionary app."""
+    return [{
+        "relation": ["delegate_permission/common.handle_all_urls"],
+        "target": {"namespace": "android_app", "package_name": "com.plumdesignbuild.fictionary",
+                   "sha256_cert_fingerprints": ANDROID_CERTS},
+    }]
+
+
 @app.route("/app")
 def firetv_app():
-    """Short address for installing the Fire TV app with the Downloader app."""
+    """Short address for installing the app: Downloader on Fire TV, Chrome on Android phones."""
     return redirect(FIRETV_APK_URL, code=302)
 
 

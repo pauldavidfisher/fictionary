@@ -1,0 +1,59 @@
+# Builds the Fictionary app (Android phones + Fire TV) on GitHub's computers whenever the app's files change,
+# and publishes it as the latest release. Install from <your game address>/app:
+# in Chrome on an Android phone, or in the Downloader app on a Fire TV.
+name: Build Android and Fire TV app
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'android/**'
+      - '.github/workflows/android.yml'
+  workflow_dispatch:   # adds a "Run workflow" button on the Actions tab
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.9'
+
+      - name: Build the app
+        working-directory: android
+        env:
+          VERSION_CODE: ${{ github.run_number }}
+        run: gradle assembleRelease --no-daemon --stacktrace
+
+      - name: Name the app file
+        run: |
+          cp android/app/build/outputs/apk/release/app-release.apk fictionary.apk
+          cp fictionary.apk fictionary-firetv.apk   # old name, for links already shared
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: fictionary
+          path: fictionary.apk
+
+      - name: Publish as the latest app release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: firetv-latest
+          name: Fictionary app for Android and Fire TV (latest)
+          body: |
+            Fictionary for Android phones and Fire TV, build ${{ github.run_number }}.
+            Install: on an Android phone open your game address followed by /app in Chrome; on a Fire TV enter the same in the Downloader app.
+          files: |
+            fictionary.apk
+            fictionary-firetv.apk
+          make_latest: true

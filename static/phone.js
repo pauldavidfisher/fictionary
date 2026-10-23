@@ -208,6 +208,7 @@ const A = {
     const url = S.joinUrl;
     const text = `Join my Fictionary game! Room ${S.code}`;
     try {
+      if (window.FictionaryApp) { window.FictionaryApp.share(text, url); return; }   // inside the Android app
       if (navigator.share) { await navigator.share({ title: 'Fictionary Party', text, url }); return; }
       await navigator.clipboard.writeText(`${text}: ${url}`);
       toast('Invite link copied. Paste it into a text or email.', true);

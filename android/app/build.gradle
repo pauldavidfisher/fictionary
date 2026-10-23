@@ -2,21 +2,27 @@ plugins {
     id 'com.android.application'
 }
 
+// The game's web address. Change it here if the game moves (for example to a custom domain).
+def gameHost = 'fictionary-d6b2.onrender.com'
+
 android {
     namespace 'com.plumdesignbuild.fictionary'
     compileSdk 34
 
     defaultConfig {
         applicationId 'com.plumdesignbuild.fictionary'
-        minSdk 22          // Fire OS 5 and newer: every Fire TV stick still in use
+        minSdk 22          // Fire OS 5 / Android 5.1 and newer
         targetSdk 34
         // Each GitHub build gets a higher number so a new install updates the old one
         versionCode Integer.parseInt(System.getenv('VERSION_CODE') ?: '1')
-        versionName "1.0.${System.getenv('VERSION_CODE') ?: '1'}"
+        versionName "1.1.${System.getenv('VERSION_CODE') ?: '1'}"
+
+        manifestPlaceholders = [gameHost: gameHost]
+        resValue 'string', 'game_base', "https://${gameHost}"
     }
 
     // One fixed key, so every new build installs as an update over the last one.
-    // Fine for installing on your own TVs; the Amazon Appstore re-signs apps with its own key.
+    // Fine for installing on your own devices; app stores re-sign apps with their own key.
     signingConfigs {
         shared {
             storeFile file('../fictionary.keystore')

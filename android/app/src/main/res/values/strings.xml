@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fictionary</string>
+    <!-- The game address (game_base) is set in app/build.gradle -->
+</resources>
