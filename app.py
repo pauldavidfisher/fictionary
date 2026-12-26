@@ -14,6 +14,7 @@ import segno
 from flask import Flask, Response, abort, redirect, render_template, request
 from flask_socketio import SocketIO, emit, join_room, leave_room
 
+import dictionary
 from words import WORDS
 
 app = Flask(__name__)
@@ -29,6 +30,7 @@ ANDROID_CERTS = [c.strip() for c in (os.environ.get("ANDROID_CERT_SHA256") or
     "4E:20:79:4F:0A:61:35:03:13:3D:0D:E0:E4:96:13:FA:B5:9F:6B:38:21:01:A0:F5:F5:8B:BC:E9:40:25:78:89").split(",") if c.strip()]
 CODE_CHARS = "BCDFGHJKLMNPQRSTVWXZ"  # no vowels, so codes never spell words
 MAX_PLAYERS = 10
+TIERS = {3: "Nailed it", 2: "Close", 1: "Right area", 0: "Miss"}  # Guess the Meaning scoring
 MIN_PLAYERS = 3
 # A room stays open while anyone is connected (up to a day without any moves),
 # and closes 2 hours after the last phone or TV leaves.
@@ -59,9 +61,13 @@ class Room:
         self.screens = set()
         self.vip = None
         self.host = None  # who the star belongs to (first to join)
-        self.mode = "deck"
+        self.game = "fictionary"   # or "meaning" (Guess the Meaning)
+        self.mode = "deck"         # or "dasher": a player brings the word
         self.rounds = 5
         self.used = set()
+        self.ready = []            # dictionary words looked up ahead of time for the deck
+        self.fetching = False
+        self.lookups = {}          # word -> definitions the dasher looked up (for the credit line)
         self.touched = time.time()
         self.empty_since = None
         self.reset_game()
@@ -80,6 +86,7 @@ class Room:
         self.seq = []          # reveal order (entry indexes)
         self.step = 0
         self.gains = {}
+        self.marks = {}        # Guess the Meaning: entry index -> tier the judge gave
         self.dasher_bonus = False
         for p in self.players:
             p["score"] = 0
@@ -121,9 +128,13 @@ class Room:
         if not host:  # host left for good: the new star holder becomes host
             self.host = self.vip
 
+    def has_leader(self):
+        """A dasher (Fictionary with player-picked words) or a judge (Guess the Meaning)."""
+        return self.mode == "dasher" or self.game == "meaning"
+
     def writers(self):
         return [pid for pid in self.participants
-                if self.player(pid) and not (self.mode == "dasher" and pid == self.dasher)]
+                if self.player(pid) and not (self.has_leader() and pid == self.dasher)]
 
     def submitted(self):
         return {e["author"] for e in self.entries if e["author"]}
@@ -138,6 +149,11 @@ class Room:
         return [pid for pid in self.writers() if pid not in done]
 
     def draw(self):
+        while self.ready:  # a dictionary word looked up ahead of time
+            w = self.ready.pop(0)
+            if w["w"] not in self.used:
+                self.used.add(w["w"])
+                return w
         pool = [w for w in WORDS if w[0] not in self.used]
         if not pool:
             self.used.clear()
@@ -161,24 +177,53 @@ class Room:
             self.phase = "final"
             return
         self.participants = [p["pid"] for p in self.connected()]
-        if self.mode == "dasher":
+        self.marks = {}
+        if self.has_leader():  # the dasher / judge rotates each round
             n = len(self.players)
             for _ in range(n):
                 self.dasher_idx = (self.dasher_idx + 1) % n
                 if self.players[self.dasher_idx]["sid"]:
                     break
             self.dasher = self.players[self.dasher_idx]["pid"]
+        else:
+            self.dasher = None
+        if self.mode == "dasher":
             self.word = None
             self.phase = "dasher"
         else:
-            self.dasher = None
             self.begin_write(self.draw())
 
     def maybe_advance(self):
         if self.phase == "write" and not self.pending():
-            self.to_board()
+            self.to_judge() if self.game == "meaning" else self.to_board()
         elif self.phase == "vote" and not self.pending():
             self.to_reveal()
+
+    def to_judge(self):
+        """Guess the Meaning: the real definition is shown and the judge rates each guess."""
+        self.order = [i for i, e in enumerate(self.entries) if e["author"]]
+        random.shuffle(self.order)
+        self.marks = {}
+        self.phase = "judge"
+
+    def finish_judging(self):
+        for i in self.order:
+            self.marks.setdefault(i, 0)   # anything left unrated is a miss
+        gains = {}
+        for i in self.order:
+            author = self.entries[i]["author"]
+            gains[author] = self.marks.get(i, 0)
+        for pid, g in gains.items():
+            p = self.player(pid)
+            if p:
+                p["score"] += g
+        self.gains = gains
+        self.phase = "results"
+
+    def judge_pid(self):
+        """Who rates guesses: the judge, or the star player if the judge has dropped out."""
+        j = self.player(self.dasher)
+        return self.dasher if (j and j["sid"]) else self.vip
 
     def to_board(self):
         self.order = list(range(len(self.entries)))
@@ -212,14 +257,15 @@ class Room:
     # ---- views ---------------------------------------------------------
     def public(self):
         done = self.phase == "reveal" and self.step >= len(self.seq)
+        settled = done or self.phase == "results"
         pend = set(self.pending())
         players = []
         for p in self.players:
-            g = self.gains.get(p["pid"], 0) if self.phase == "reveal" else 0
+            g = self.gains.get(p["pid"], 0) if self.phase in ("reveal", "results") else 0
             players.append({
                 "pid": p["pid"], "name": p["name"],
-                "score": p["score"] if (done or self.phase != "reveal") else p["score"] - g,
-                "gain": g if done else 0,
+                "score": p["score"] if (settled or self.phase != "reveal") else p["score"] - g,
+                "gain": g if settled else 0,
                 "connected": bool(p["sid"]),
                 "vip": p["pid"] == self.vip,
                 "dasher": p["pid"] == self.dasher,
@@ -228,15 +274,27 @@ class Room:
             })
         v = {
             "code": self.code, "phase": self.phase, "round": self.round,
-            "rounds": self.rounds, "mode": self.mode, "players": players,
+            "rounds": self.rounds, "mode": self.mode, "game": self.game, "players": players,
+            "dictionary": dictionary.enabled(),
             "screens": len(self.screens), "minPlayers": MIN_PLAYERS,
             "joinUrl": f"{self.base}/?r={self.code}", "tvUrl": f"{self.base}/tv",
             "host": self.base.split("://", 1)[-1],
             "vipName": self.name(self.vip) if self.vip else None,
             "dasherName": self.name(self.dasher) if self.dasher else None,
         }
-        if self.word and self.phase in ("write", "board", "vote", "reveal"):
+        if self.word and self.phase in ("write", "board", "vote", "reveal", "judge", "results"):
             v["word"] = {"w": self.word["w"], "pos": self.word["pos"]}
+            if self.word.get("src") == "mw" and (done or self.phase in ("judge", "results")):
+                v["credit"] = dictionary.CREDIT
+        if self.phase in ("judge", "results"):
+            v["real"] = self.word["d"]
+            v["judgeName"] = self.name(self.judge_pid())
+            v["guesses"] = [{
+                "text": self.entries[i]["text"],
+                "tier": self.marks.get(i),
+                "by": self.name(self.entries[i]["author"]) if self.phase == "results" else None,
+            } for i in self.order]
+            v["allMarked"] = all(i in self.marks for i in self.order)
         if self.phase in ("board", "vote", "reveal"):
             v["defs"] = [self.entries[i]["text"] for i in self.order]
         if self.phase == "write":
@@ -275,6 +333,9 @@ class Room:
         }
         if pid == self.dasher and self.word:
             me["real"] = self.word["d"]
+        me["judge"] = self.phase == "judge" and pid == self.judge_pid()
+        if self.phase in ("judge", "results") and mine is not None and mine in self.order:
+            me["mine"] = self.order.index(mine)
         v["me"] = me
         return v
 
@@ -381,6 +442,7 @@ def attach_phone(room, name, pid):
     room.ensure_vip()
     emit("joined", {"code": room.code, "pid": p["pid"], "name": p["name"]})
     broadcast(room)
+    schedule_refill(room)
 
 
 def base_url(data):
@@ -388,6 +450,35 @@ def base_url(data):
         return PUBLIC_URL
     b = str((data or {}).get("base") or "").rstrip("/")
     return b if b.startswith(("http://", "https://")) else request.host_url.rstrip("/")
+
+
+def schedule_refill(room):
+    """Look up the next deck words in the background so rounds never wait on the dictionary."""
+    if not room or not dictionary.enabled() or room.mode != "deck" or room.fetching or len(room.ready) >= 2:
+        return
+    room.fetching = True
+    socketio.start_background_task(refill, room.code)
+
+
+def refill(code):
+    try:
+        for _ in range(3):
+            with LOCK:
+                room = ROOMS.get(code)
+                if not room or len(room.ready) >= 2:
+                    return
+                used = set(room.used) | {w["w"] for w in room.ready}
+            w = dictionary.random_word(used)   # network call: done outside the lock
+            if w:
+                with LOCK:
+                    room = ROOMS.get(code)
+                    if room:
+                        room.ready.append(w)
+    finally:
+        with LOCK:
+            room = ROOMS.get(code)
+            if room:
+                room.fetching = False
 
 
 # ---- routes -------------------------------------------------------------
@@ -592,9 +683,12 @@ def on_settings(data):
             return
         if data.get("mode") in ("deck", "dasher"):
             room.mode = data["mode"]
+        if data.get("game") in ("fictionary", "meaning"):
+            room.game = data["game"]
         if data.get("rounds") in (3, 5, 7, 10):
             room.rounds = data["rounds"]
         broadcast(room)
+        schedule_refill(room)
 
 
 @socketio.on("start")
@@ -609,6 +703,7 @@ def on_start():
         room.reset_game()
         room.next_round()
         broadcast(room)
+    schedule_refill(room)
 
 
 @socketio.on("to_lobby")
@@ -625,7 +720,33 @@ def on_dasher_deck():
     with LOCK:
         room, p = current()
         if room and p and room.phase == "dasher" and p["pid"] == room.dasher:
-            emit("deck_word", room.draw())
+            w = room.draw()
+            if w.get("src") == "mw":
+                room.lookups.setdefault(w["w"], set()).add(w["d"])
+            emit("deck_word", w)
+    if room:
+        schedule_refill(room)
+
+
+@socketio.on("lookup")
+def on_lookup(data):
+    """The dasher typed a word and tapped Look up: fetch its real definitions."""
+    word = " ".join(str((data or {}).get("w") or "").split()).lower()[:30]
+    with LOCK:
+        room, p = current()
+        if not room or not p or room.phase != "dasher" or p["pid"] != room.dasher:
+            return
+    if not dictionary.enabled():
+        return fail("The dictionary isn't connected. Type the definition yourself.")
+    if not word or not word.replace("-", "").isalpha():
+        return fail("Type a single word to look up.")
+    found = dictionary.senses(word)      # network call: done outside the lock
+    if not found:
+        return emit("lookup_result", {"w": word, "senses": [],
+                                      "msg": f"{word} isn't in Merriam-Webster's Collegiate Dictionary. Check the spelling or try another word."})
+    with LOCK:
+        room.lookups.setdefault(word, set()).update(s["d"] for s in found)
+    emit("lookup_result", {"w": word, "senses": found})
 
 
 @socketio.on("dasher_word")
@@ -639,7 +760,9 @@ def on_dasher_word(data):
         d = tidy(data.get("d"))
         if not w or len(d) < 4:
             return fail("Enter both the word and its real definition.")
-        room.begin_write({"w": w, "pos": pos, "d": d})
+        # credit Merriam-Webster only if the definition came from a lookup, unedited
+        src = "mw" if d in room.lookups.get(w.lower(), set()) else "player"
+        room.begin_write({"w": w, "pos": pos, "d": d, "src": src})
         broadcast(room)
 
 
@@ -655,6 +778,7 @@ def on_new_word():
         else:
             room.begin_write(room.draw())
         broadcast(room)
+    schedule_refill(room)
 
 
 @socketio.on("submit")
@@ -664,11 +788,12 @@ def on_submit(data):
         if not room or not p or room.phase != "write" or p["pid"] not in room.writers():
             return
         t = tidy((data or {}).get("text"))
-        if len(t) < 4:
-            return fail("Write a definition first.")
-        if t.casefold() == room.word["d"].casefold():
+        meaning = room.game == "meaning"
+        if len(t) < 3:
+            return fail("Write your guess first." if meaning else "Write a definition first.")
+        if not meaning and t.casefold() == room.word["d"].casefold():
             return fail("That's the real definition. Write a fake one.")
-        if any(e["text"].casefold() == t.casefold() and e["author"] != p["pid"] for e in room.entries):
+        if not meaning and any(e["text"].casefold() == t.casefold() and e["author"] != p["pid"] for e in room.entries):
             return fail("Someone already wrote that exact definition. Change a few words.")
         mine = next((e for e in room.entries if e["author"] == p["pid"]), None)
         if mine:
@@ -690,10 +815,43 @@ def on_force():
             room.begin_write(room.draw())
         elif room.phase == "write":
             if len(room.entries) < 2:
-                return fail("Wait for at least one fake definition.")
-            room.to_board()
+                return fail("Wait for at least one guess." if room.game == "meaning" else "Wait for at least one fake definition.")
+            room.to_judge() if room.game == "meaning" else room.to_board()
         elif room.phase == "vote":
             room.to_reveal()
+        elif room.phase == "judge":
+            room.finish_judging()          # anything not rated yet counts as a miss
+        broadcast(room)
+    schedule_refill(room)
+
+
+@socketio.on("mark")
+def on_mark(data):
+    """Guess the Meaning: the judge rates one guess."""
+    with LOCK:
+        room, p = current()
+        if not room or not p or room.phase != "judge" or p["pid"] != room.judge_pid():
+            return
+        try:
+            i = room.order[int((data or {}).get("k"))]
+            tier = int((data or {}).get("tier"))
+        except (TypeError, ValueError, IndexError):
+            return
+        if tier not in TIERS:
+            return
+        room.marks[i] = tier
+        broadcast(room)
+
+
+@socketio.on("finish_judging")
+def on_finish_judging():
+    with LOCK:
+        room, p = current()
+        if not room or not p or room.phase != "judge" or p["pid"] != room.judge_pid():
+            return
+        if not all(i in room.marks for i in room.order):
+            return fail("Rate every guess first.")
+        room.finish_judging()
         broadcast(room)
 
 
@@ -738,9 +896,11 @@ def on_reveal():
 def on_next():
     with LOCK:
         room, _ = as_vip()
-        if room and room.phase == "reveal" and room.step >= len(room.seq):
+        if room and ((room.phase == "reveal" and room.step >= len(room.seq)) or room.phase == "results"):
             room.next_round()
             broadcast(room)
+    if room:
+        schedule_refill(room)
 
 
 @socketio.on("remove")

@@ -44,6 +44,10 @@ textarea{font-family:var(--f-def);font-size:1.15rem;min-height:120px;resize:vert
 .chip{display:inline-block;padding:.2em .7em;border-radius:999px;background:var(--paper-2);color:var(--ink)}
 .chip.real{background:var(--real);color:var(--real-ink)}
 .chip.fake{background:#2a2f52;color:#fff}
+.chip.tier-chip.t3{background:var(--real);color:var(--real-ink)}
+.chip.tier-chip.t2{background:#bfe9d4;color:var(--real-ink)}
+.chip.tier-chip.t1{background:#fde7b0;color:#4a3500}
+.chip.tier-chip.t0{background:#d9d7cb;color:var(--ink)}
 
 /* player chips */
 .people{display:flex;flex-wrap:wrap;gap:.5em}

@@ -66,7 +66,7 @@ const views = {
         <span class="label">Players · ${S.players.length} of 10</span>
         ${S.players.length ? people(S, 'lobby') : '<p class="hint">Nobody yet.</p>'}
         <p class="status">${status}</p>
-        <p class="hint">Words: ${S.mode === 'deck' ? 'drawn from the word deck' : 'a dasher brings a real word each round'} · ${S.rounds} rounds</p>
+        <p class="hint"><b>${S.game === 'meaning' ? 'Guess the Meaning' : 'Fictionary'}</b> · Words: ${S.mode === 'deck' ? 'drawn from the word deck' : `a ${S.game === 'meaning' ? 'judge' : 'dasher'} brings a real word each round`} · ${S.rounds} rounds</p>
       </section>
     </div>`;
   },
@@ -74,14 +74,16 @@ const views = {
     return `${topBar()}<section class="panel big" style="max-width:48rem">
       <span class="label">Round ${S.round}</span>
       <h1 style="font-size:3.6rem">${esc(S.dasherName)} is picking a word</h1>
-      <p class="status">They're finding something obscure in the dictionary and typing its real definition. Nobody peek.</p>
+      <p class="status">They're finding something obscure in the dictionary. Nobody peek.</p>
     </section>`;
   },
   write() {
     return `${topBar()}<section class="panel big">
       <span class="label">${S.mode === 'dasher' ? `${esc(S.dasherName)} found this word` : "Tonight's word is"}</span>
       ${wordBlock('big')}
-      <p class="status">Write a fake definition on your phone that's convincing enough to fool everyone.</p>
+      <p class="status">${S.game === 'meaning'
+        ? `What does it mean? Write your best guess on your phone. ${esc(S.dasherName)} is judging this round.`
+        : "Write a fake definition on your phone that's convincing enough to fool everyone."}</p>
       ${people(S, 'progress')}
     </section>`;
   },
@@ -102,7 +104,7 @@ const views = {
   reveal() {
     return `${topBar()}<div class="cols reveal">
       <section class="panel mid">${wordBlock('mid')}${revealCards(S)}
-        ${S.done ? '' : `<p class="hint">${esc(S.vipName)} reveals the next one.</p>`}</section>
+        ${S.done ? (S.credit ? `<p class="hint">Definition: ${esc(S.credit)}</p>` : '') : `<p class="hint">${esc(S.vipName)} reveals the next one.</p>`}</section>
       <section class="panel">
         <span class="label">Scores</span>
         ${standings(S, { gains: S.done })}
@@ -111,12 +113,30 @@ const views = {
       </section>
     </div>`;
   },
+  judge() {
+    return `${topBar()}<div class="cols reveal">
+      <section class="panel mid">${wordBlock('mid')}${realCard()}${tvGuesses(false)}</section>
+      <section class="panel">
+        <span class="label">Judging</span>
+        <p class="status">${esc(S.judgeName)} is rating each guess on their phone.</p>
+        <div class="board">${[3, 2, 1, 0].map(t => `<div class="score"><span class="rk">${t}</span><span class="nm">${TIERS[t]}</span><span></span><span></span></div>`).join('')}</div>
+        <p class="hint">Any real sense of the word counts. Guesses stay anonymous until the scores.</p>
+      </section>
+    </div>`;
+  },
+  results() {
+    return `${topBar()}<div class="cols reveal">
+      <section class="panel mid">${wordBlock('mid')}${realCard()}${tvGuesses(true)}</section>
+      <section class="panel"><span class="label">Scores</span>${standings(S, { gains: true })}
+        <p class="hint">${esc(S.vipName)} starts the next round.</p></section>
+    </div>`;
+  },
   final() {
     const ranked = S.players.slice().sort((a, b) => b.score - a.score);
     const winners = ranked.filter(p => p.score === ranked[0].score).map(p => esc(p.name));
     return `${topBar()}<div class="cols">
       <section class="panel big">
-        <span class="label">The most convincing liar${winners.length > 1 ? 's are' : ' is'}</span>
+        <span class="label">${S.game === 'meaning' ? `The sharpest guesser${winners.length > 1 ? 's are' : ' is'}` : `The most convincing liar${winners.length > 1 ? 's are' : ' is'}`}</span>
         <div class="winner">${winners.join(' & ')}</div>
         <p class="status">${esc(S.vipName)} can start another game from their phone.</p>
       </section>
@@ -124,6 +144,15 @@ const views = {
     </div>`;
   }
 };
+
+function realCard() {
+  return `<div class="def real"><span class="n">✓</span><span class="t">${esc(S.real)}<span class="tag"><span class="chip real">Real definition</span>${S.credit ? `<span>${esc(S.credit)}</span>` : ''}</span></span></div>`;
+}
+
+function tvGuesses(named) {
+  return `<ol class="defs ${S.guesses.length > 4 ? 'two' : ''}">${S.guesses.map((g, k) => `<li class="def ${g.tier === null || g.tier === undefined ? '' : 'pop'}"><span class="n">${k + 1}</span><span class="t">${esc(g.text)}<span class="tag">${
+    g.tier === null || g.tier === undefined ? '<span>waiting for the judge</span>' : `<span class="chip tier-chip t${g.tier}">${TIERS[g.tier]} · ${g.tier}</span>`}${named && g.by ? `<span class="chip">${esc(g.by)}</span>` : ''}</span></span></li>`).join('')}</ol>`;
+}
 
 function render() {
   $app.innerHTML = (S ? views[S.phase] : views.landing)();

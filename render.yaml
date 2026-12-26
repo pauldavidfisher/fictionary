@@ -15,3 +15,7 @@ services:
       # Optional: set to your custom domain, e.g. https://fictionary.plumdesignbuild.com
       - key: PUBLIC_URL
         sync: false
+      # Merriam-Webster Collegiate Dictionary key (free, non-commercial): https://dictionaryapi.com
+      # Without it the game uses its built-in word deck.
+      - key: MW_API_KEY
+        sync: false

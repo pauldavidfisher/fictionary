@@ -33,6 +33,15 @@ document.addEventListener('visibilitychange', () => {
 });
 sock.on('kicked', e => { S = null; store.del('fx:room'); session.fresh = true; joinErr = e.msg; lastKey = null; render(); });
 sock.on('left', () => { S = null; store.del('fx:room'); session.fresh = true; session.code = ''; lastKey = null; render(); });
+let lookupSenses = [];
+sock.on('lookup_result', r => {
+  const box = $('lookupBox'); if (!box) return;
+  lookupSenses = r.senses || [];
+  if (!lookupSenses.length) { box.innerHTML = `<p class="sub">${esc(r.msg || 'Not found.')}</p>`; return; }
+  box.innerHTML = `<p class="sub">Tap the meaning to use:</p>` + lookupSenses.map((s, i) =>
+    `<button class="opt" data-act="pickSense" data-i="${i}" aria-pressed="${i === 0}"><span class="n">${esc(s.pos)}</span><span>${esc(s.d)}</span></button>`).join('');
+  A.pickSense(box.querySelector('[data-act="pickSense"]'));
+});
 sock.on('deck_word', w => { $('dw').value = w.w; $('dp').value = w.pos; $('dd').value = w.d; });
 sock.on('disconnect', () => { if (S) { S.offline = true; renderMeta(); } });
 
@@ -62,26 +71,33 @@ const views = {
   lobby() {
     const me = S.me, n = S.players.filter(p => p.connected).length;
     let main = `<span class="label">Room ${esc(S.code)}</span><h2>You're in, ${esc(me.name)}</h2>`;
+    const meaning = S.game === 'meaning';
     if (me.vip) {
-      main += `<div class="field"><span>Where the words come from</span><div class="seg">
+      main += `<div class="field"><span>Game</span><div class="seg">
+          <button data-act="game" data-v="fictionary" aria-pressed="${!meaning}"><b>Fictionary</b><small>Write fake definitions and fool everyone.</small></button>
+          <button data-act="game" data-v="meaning" aria-pressed="${meaning}"><b>Guess the Meaning</b><small>Guess what the word means. A judge rates each guess.</small></button></div></div>
+        <div class="field"><span>Where the words come from</span><div class="seg">
           <button data-act="mode" data-v="deck" aria-pressed="${S.mode === 'deck'}"><b>Word deck</b><small>The game draws an obscure word.</small></button>
-          <button data-act="mode" data-v="dasher" aria-pressed="${S.mode === 'dasher'}"><b>Dasher picks</b><small>Players take turns bringing a real word.</small></button></div></div>
+          <button data-act="mode" data-v="dasher" aria-pressed="${S.mode === 'dasher'}"><b>${meaning ? 'Judge picks' : 'Dasher picks'}</b><small>Players take turns bringing a real word.</small></button></div></div>
+        ${S.dictionary ? '<p class="sub">Real definitions come from Merriam-Webster.</p>' : ''}
         <label class="field"><span>Rounds</span><select id="rounds">${[3, 5, 7, 10].map(r => `<option ${r === S.rounds ? 'selected' : ''}>${r}</option>`).join('')}</select></label>
         <button class="btn big" data-act="start" ${n < S.minPlayers ? 'disabled' : ''}>${n < S.minPlayers ? `Need ${S.minPlayers - n} more player${S.minPlayers - n > 1 ? 's' : ''}` : `Start game with ${n} players`}</button>`;
     } else {
-      main += `<p class="sub">${esc(S.vipName)} will start the game. ${S.mode === 'deck' ? 'Words come from the deck' : 'Players take turns as dasher'}, ${S.rounds} rounds.</p>`;
+      main += `<p class="sub">${esc(S.vipName)} will start the game: <b>${meaning ? 'Guess the Meaning' : 'Fictionary'}</b>. ${S.mode === 'deck' ? 'Words come from the deck' : `Players take turns as ${meaning ? 'judge' : 'dasher'}`}, ${S.rounds} rounds.</p>`;
     }
     main += `<button class="ghost" data-act="invite">Invite someone to room ${esc(S.code)}</button>
       <p class="sub">Friends somewhere else can join with code <b>${esc(S.code)}</b> at ${esc(S.host)}. To put the game on another TV, open <b>${esc(S.host)}/tv</b> on it.</p>`;
-    return { key: `lobby${me.vip}${S.mode}${S.rounds}${n}`, main, status: playersBox(me.vip) };
+    return { key: `lobby${me.vip}${S.mode}${S.game}${S.rounds}${n}`, main, status: playersBox(me.vip) };
   },
   dasher() {
     const me = S.me;
+    const role = S.game === 'meaning' ? 'judge' : 'dasher';
     if (me.dasher) return {
       key: 'dasher-me' + S.round,
-      main: `<span class="label">Round ${S.round} · You're the dasher</span><h2>Pick a real word</h2>
-        <p class="sub">Choose a word nobody here knows. Type its true definition in plain dictionary style.</p>
-        <label class="field"><span>Word</span><input id="dw" maxlength="30" autocomplete="off"></label>
+      main: `<span class="label">Round ${S.round} · You're the ${role}</span><h2>Pick a real word</h2>
+        <p class="sub">Choose a word nobody here knows.${S.dictionary ? ' Type it and tap Look up to get its real definition, or write the definition yourself.' : ' Type its true definition in plain dictionary style.'}</p>
+        <label class="field"><span>Word</span><input id="dw" maxlength="30" autocomplete="off" autocapitalize="none"></label>
+        ${S.dictionary ? '<button class="ghost" data-act="lookup">Look up in Merriam-Webster</button><div id="lookupBox" class="stack" style="gap:8px"></div>' : ''}
         <label class="field"><span>Part of speech</span><select id="dp">${['n.', 'v.', 'adj.', 'adv.', 'interj.'].map(p => `<option>${p}</option>`).join('')}</select></label>
         <label class="field"><span>Real definition</span><textarea id="dd" maxlength="160"></textarea></label>
         <button class="btn big" data-act="dasherGo">Use this word</button>
@@ -90,7 +106,7 @@ const views = {
     };
     return {
       key: 'dasher' + S.round,
-      main: `<span class="label">Round ${S.round}</span><h2>${esc(S.dasherName)} is picking a word</h2><p class="sub">Get ready to bluff.</p>`,
+      main: `<span class="label">Round ${S.round}</span><h2>${esc(S.dasherName)} is picking a word</h2><p class="sub">${S.game === 'meaning' ? 'Get ready to guess what it means.' : 'Get ready to bluff.'}</p>`,
       vip: me.vip ? vipBox(`<button class="ghost" data-act="force">${esc(S.dasherName)} is stuck? Use a deck word</button>`) : ''
     };
   },
@@ -98,8 +114,17 @@ const views = {
     const me = S.me;
     let key, main;
     if (!me.playing) { key = 'w-out'; main = `<h2>You're in for the next round</h2><p class="sub">This round started before you joined.</p>`; }
+    else if (me.dasher && S.game === 'meaning') { key = 'w-judge' + S.word.w; main = `<span class="label">You're the judge</span>${word()}<p class="sub">Real definition: <b>${esc(me.real)}</b></p><p class="sub">Everyone else is guessing what it means. Next you'll rate each guess.</p>`; }
     else if (me.dasher) { key = 'w-dash' + S.word.w; main = `<span class="label">You're the dasher</span>${word()}<p class="sub">Real definition: <b>${esc(me.real)}</b></p><p class="sub">Everyone else is writing bluffs. You score 3 if nobody finds the real one.</p>`; }
     else if (me.myText && !editing) { key = 'w-done' + S.word.w + me.myText; main = `<span class="label">Locked in</span>${word()}<div class="locked">${esc(me.myText)}</div><button class="ghost" data-act="edit">Change it</button>`; }
+    else if (S.game === 'meaning') {
+      key = 'w-edit' + S.word.w + S.round;
+      main = `<span class="label">Round ${S.round} · Guess the meaning</span>${word()}
+        <label class="field"><span>What do you think it means?</span><textarea id="fake" maxlength="160" placeholder="a kind of…">${esc(me.myText || '')}</textarea></label>
+        <p class="count" id="cnt">${(me.myText || '').length} / 160</p>
+        <p class="sub">Your best guess. Close counts: the judge gives points for nailing it, getting close, or being in the right area.</p>
+        <button class="btn big" data-act="submit">Lock it in</button>`;
+    }
     else {
       key = 'w-edit' + S.word.w + S.round;
       main = `<span class="label">Round ${S.round} · Write a bluff</span>${word()}
@@ -149,16 +174,50 @@ const views = {
         : `<button class="btn big" data-act="reveal">${S.step === S.steps - 1 ? 'Reveal the real one' : 'Reveal next'}</button>`) : ''
     };
   },
+  judge() {
+    const me = S.me;
+    const real = `<div class="realbox"><span class="label">Real definition</span><p>${esc(S.real)}</p>${S.credit ? `<small>${esc(S.credit)}</small>` : ''}</div>`;
+    if (me.judge) {
+      const marks = S.guesses.map(g => g.tier === null || g.tier === undefined ? '-' : g.tier).join('');
+      return {
+        key: 'judge-me' + S.round + marks,
+        main: `<span class="label">You're the judge</span>${word()}${real}
+          <p class="sub">Rate each guess. Any real sense of the word counts.</p>
+          <div class="stack" style="gap:12px">${S.guesses.map((g, k) => `<div class="guess"><p>${esc(g.text)}</p><div class="tiers">${
+            [3, 2, 1, 0].map(t => `<button class="tier t${t}" data-act="mark" data-k="${k}" data-t="${t}" aria-pressed="${g.tier === t}">${TIERS[t]}<small>${t} pt${t === 1 ? '' : 's'}</small></button>`).join('')}</div></div>`).join('')}</div>
+          <button class="btn big" data-act="finishJudging" ${S.allMarked ? '' : 'disabled'}>${S.allMarked ? 'Show the scores' : 'Rate every guess to finish'}</button>`
+      };
+    }
+    return {
+      key: 'judge' + S.round + S.guesses.map(g => g.tier).join(','),
+      main: `<span class="label">${esc(S.judgeName)} is judging</span>${word()}${real}${guessList(false)}`,
+      vip: me.vip ? vipBox(`<button class="ghost" data-act="force">Finish judging now (unrated guesses score 0)</button>`) : ''
+    };
+  },
+  results() {
+    return {
+      key: 'results' + S.round,
+      main: `<span class="label">Results</span>${word()}<div class="realbox"><span class="label">Real definition</span><p>${esc(S.real)}</p>${S.credit ? `<small>${esc(S.credit)}</small>` : ''}</div>${guessList(true)}`,
+      status: `<div class="card"><span class="label">Scores</span>${standings(S, { gains: true })}</div>`,
+      vip: S.me.vip ? vipBox(`<button class="btn big" data-act="next">${S.round >= S.rounds ? 'Final results' : 'Next round'}</button>`) : ''
+    };
+  },
   final() {
     const ranked = S.players.slice().sort((a, b) => b.score - a.score);
     const winners = ranked.filter(p => p.score === ranked[0].score).map(p => esc(p.name));
     return {
       key: 'final' + S.me.vip,
-      main: `<span class="label">Game over</span><p class="sub">The most convincing liar${winners.length > 1 ? 's are' : ' is'}</p><h2>${winners.join(' & ')}</h2>${standings(S)}`,
+      main: `<span class="label">Game over</span><p class="sub">${S.game === 'meaning' ? `The sharpest guesser${winners.length > 1 ? 's are' : ' is'}` : `The most convincing liar${winners.length > 1 ? 's are' : ' is'}`}</p><h2>${winners.join(' & ')}</h2>${standings(S)}`,
       vip: S.me.vip ? vipBox(`<button class="btn big" data-act="start">Play again, same players</button><button class="ghost" data-act="toLobby">Change settings</button>`) : ''
     };
   }
 };
+
+function guessList(named) {
+  return `<ol class="defs">${S.guesses.map((g, k) => `<li class="def ${k === S.me.mine ? 'mine' : ''}"><span class="n">${k + 1}</span><span class="t">${esc(g.text)}<span class="tag">${
+    g.tier === null || g.tier === undefined ? '<span>not rated yet</span>' : `<span class="chip tier-chip t${g.tier}">${TIERS[g.tier]} · ${g.tier}</span>`}${
+    named && g.by ? `<span>${esc(g.by)}</span>` : (k === S.me.mine ? '<span>Yours</span>' : '')}</span></span></li>`).join('')}</ol>`;
+}
 
 function defList() {
   return `<ol class="defs">${S.defs.map((t, k) => `<li class="def ${k === S.me.mine ? 'mine' : ''}"><span class="n">${k + 1}</span><span class="t">${esc(t)}${k === S.me.mine ? '<span class="tag">Yours</span>' : ''}</span></li>`).join('')}</ol>`;
@@ -201,6 +260,20 @@ const A = {
     joinErr = ''; session = { code: '', name }; sock.emit('create', { kind: 'phone', name, pid, base: BASE });
   },
   mode(b) { sock.emit('settings', { mode: b.dataset.v }); },
+  game(b) { sock.emit('settings', { game: b.dataset.v }); },
+  lookup() {
+    const w = $('dw').value.trim();
+    if (!w) return toast('Type a word first.');
+    $('lookupBox').innerHTML = '<p class="sub">Looking it up…</p>';
+    sock.emit('lookup', { w });
+  },
+  pickSense(b) {
+    const s = lookupSenses[+b.dataset.i];
+    $('dw').value = s.w; $('dp').value = s.pos; $('dd').value = s.d;
+    document.querySelectorAll('[data-act="pickSense"]').forEach(x => x.setAttribute('aria-pressed', x === b));
+  },
+  mark(b) { sock.emit('mark', { k: +b.dataset.k, tier: +b.dataset.t }); },
+  finishJudging() { sock.emit('finish_judging'); },
   start() { sock.emit('start'); },
   toLobby() { sock.emit('to_lobby'); },
   leave() { sock.emit('leave'); },

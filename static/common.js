@@ -36,3 +36,5 @@ function revealCards(S) {
 }
 
 const RULES = '2 points for finding the real definition. 1 point for every player your bluff fools.';
+
+const TIERS = { 3: 'Nailed it', 2: 'Close', 1: 'Right area', 0: 'Miss' };

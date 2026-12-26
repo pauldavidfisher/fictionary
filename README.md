@@ -19,10 +19,26 @@ The bluffing dictionary game, played Jackbox-style. Everyone plays on their own 
 
 **Dropped phones:** if a phone locks or loses signal, reopen the page and it rejoins automatically with the same score. On a different phone, joining with the same name takes the old seat back.
 
+## Games and words
+
+**Two games**, chosen in the lobby by the ★ player:
+- **Fictionary:** everyone writes a fake definition, then votes for the real one.
+- **Guess the Meaning:** everyone guesses what the word means. Each round one player is the **judge** (it rotates); the judge sees the real definition and rates each guess on their phone: **Nailed it** 3 · **Close** 2 · **Right area** 1 · **Miss** 0. Guesses stay anonymous until the scores. If the judge drops out, the ★ player can finish the judging.
+
+**Where words come from:**
+- **Word deck:** the game picks an uncommon word from `candidates.txt` (about 12,000 real English words, filtered for rarity) and looks up its real definition in Merriam-Webster as the round needs it. If the dictionary isn't connected or can't find a word, it uses the built-in deck in `words.py`.
+- **Dasher / Judge picks:** that player types a word and taps **Look up in Merriam-Webster**, then picks which meaning to use. They can also type a definition themselves.
+
+**Merriam-Webster setup:** get a free key at dictionaryapi.com (Collegiate Dictionary), then in Render add an environment variable `MW_API_KEY` with the key. Never put the key in the code or GitHub.
+
+**Merriam-Webster's terms:** the free key is for non-commercial use, up to 1,000 lookups a day, and their terms don't allow automated or bulk querying. So the game only looks words up as play needs them (a few per round), never in bulk, and doesn't store definitions. When a definition came from Merriam-Webster, the reveal credits "Merriam-Webster's Collegiate® Dictionary". If Fictionary ever becomes a paid product, Merriam-Webster requires a commercial license.
+
+**Rebuilding the word list:** `tools/make_candidates.py` regenerates `candidates.txt` from a public-domain word list, keeping words that are rare (by `wordfreq`) and not guessable from their parts. It makes no dictionary lookups.
+
 ## Run it locally
 
 ```bash
-cd ~/Downloads/local-repos/fictionary-3
+cd ~/Downloads/local-repos/fictionary-7
 python3 -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
 python app.py
@@ -91,7 +107,9 @@ Edit `words.py`: each row is `("word", "part of speech", "real definition")`. Wr
 | File | What it does |
 |---|---|
 | `app.py` | Server: rooms, game rules, scoring, real-time updates |
-| `words.py` | The word deck |
+| `words.py` | The built-in word deck (used when the dictionary isn't connected) |
+| `candidates.txt` | Uncommon words the deck draws from, defined live by Merriam-Webster |
+| `dictionary.py` | Merriam-Webster lookups |
 | `templates/tv.html`, `static/tv.js` | The TV screen |
 | `templates/phone.html`, `static/phone.js` | The phone controller |
 | `static/common.js`, `static/style.css` | Shared pieces and styling |
