@@ -563,7 +563,7 @@ def robots():
 def sitemap():
     b = site_base()
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-           f"<url><loc>{b}/</loc></url><url><loc>{b}/tv</loc></url><url><loc>{b}/daily</loc></url></urlset>")
+           f"<url><loc>{b}/</loc></url><url><loc>{b}/tv</loc></url><url><loc>{b}/daily</loc></url><url><loc>{b}/sprint</loc></url></urlset>")
     return Response(xml, mimetype="application/xml")
 
 
@@ -597,6 +597,8 @@ def firetv_app():
 
 import daily  # noqa: E402  (Daily Word pages; needs page_meta and tidy defined above)
 daily.register(app, page_meta, tidy)
+import sprint  # noqa: E402  (Synonym Sprint)
+sprint.register(app, page_meta)
 
 
 @app.route("/health")

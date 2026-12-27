@@ -157,7 +157,9 @@ function renderDone() {
       <button class="btn big" id="mkclub">Start or join a club</button></section>`;
   }
   extra += `<div class="how"><span>Next word in <b>${untilNext()}</b> (midnight Eastern).</span>
-    <span>Want to play live together? <a href="/" style="color:#fff">Start a party game</a> on a TV and phones.</span></div>`;
+    <span>Want to play live together? <a href="/" style="color:#fff">Start a party game</a> on a TV and phones.</span></div>
+    <a class="crosslink" href="/sprint${club ? '/' + club : ''}"><b>Also today: Synonym Sprint →</b>
+    <span>One word, 60 seconds. How many synonyms can you find?</span></a>`;
   $('extra').innerHTML = extra;
   if ($('refresh')) $('refresh').onclick = () => load().then(() => toast('Updated.', true));
   if ($('mkclub')) $('mkclub').onclick = () => { editing = true; render(); window.scrollTo(0, 0); };

@@ -24,6 +24,9 @@ services:
       # Without it the game uses its built-in word deck.
       - key: MW_API_KEY
         sync: false
+      # Merriam-Webster Collegiate Thesaurus key (separate from the dictionary key), for Synonym Sprint
+      - key: MW_THESAURUS_KEY
+        sync: false
       # Where the Daily Word database is kept (the disk above)
       - key: DATA_DIR
         value: /var/data

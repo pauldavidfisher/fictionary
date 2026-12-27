@@ -66,7 +66,7 @@ const views = {
         <button class="btn big" data-act="join">Join</button>
         <p class="sub">The code is on the TV. No TV yet? Start a game here and anyone can join with the code, from anywhere.</p>
         <button class="ghost" data-act="create">Start a new game</button>
-        <p class="sub" style="border-top:1.5px solid #e2e0d4;padding-top:12px">No time for a full game? <a href="/daily" style="color:var(--ink-gold);font-weight:800">Play today's Daily Word</a>: one strange word, two minutes, a family scoreboard.</p>`
+        <p class="sub" style="border-top:1.5px solid #e2e0d4;padding-top:12px">No time for a full game? Play today's <a href="/daily" style="color:var(--ink-gold);font-weight:800">Daily Word</a> or <a href="/sprint" style="color:var(--ink-gold);font-weight:800">Synonym Sprint</a>: two minutes each, with a family scoreboard.</p>`
     };
   },
   lobby() {

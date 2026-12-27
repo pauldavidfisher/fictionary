@@ -48,6 +48,21 @@ Leave the club blank to play solo (just pick the real definition). Clubs have no
 
 The word comes from Merriam-Webster with one lookup per day (the built-in deck if no key is set). Results are kept for 14 days in `DATA_DIR/daily.sqlite3`. On Render this is the 1 GB disk in `render.yaml`; without a disk the day's results are lost whenever the app redeploys.
 
+## Synonym Sprint (daily, 60 seconds)
+
+`/sprint` (or `/sprint/FISHER` for a club): one everyday word a day, with a hint for which meaning ("as in: feeling or displaying no fear"). Players type as many synonyms as they can in 60 seconds and see each answer scored instantly by the Merriam-Webster Collegiate Thesaurus:
+
+| Answer | Points |
+|---|---|
+| Synonym for today's meaning | 3 🟩 |
+| Close word, or a synonym for another meaning | 2 🟨 |
+| Related word for another meaning | 1 🟧 |
+| Not listed, an opposite, or the word itself | 0 ⬜ |
+
+Plurals, -ed/-ing/-ly endings, hyphens and small typos still match. In a club, each scoring word nobody else in the club found earns +1. Afterwards the page reveals the thesaurus lists and a club board, and "Share result to WhatsApp" sends an emoji grid like `🟩🟩🟨🟩⬜🟩`.
+
+Needs a **Collegiate Thesaurus** key from dictionaryapi.com (separate from the dictionary key) in `MW_THESAURUS_KEY`. Without it the page says it's coming soon. One lookup a day; the day's lists are stored with the day's results and deleted after 14 days. Words come from `sprint_words.txt`.
+
 ## Run it locally
 
 ```bash
@@ -123,7 +138,8 @@ Edit `words.py`: each row is `("word", "part of speech", "real definition")`. Wr
 | `words.py` | The built-in word deck (used when the dictionary isn't connected) |
 | `candidates.txt` | Uncommon words the deck draws from, defined live by Merriam-Webster |
 | `dictionary.py` | Merriam-Webster lookups |
-- `daily.py`, `templates/daily.html`, `static/daily.js`: the Daily Word (one word a day, family clubs, WhatsApp sharing)
+- `sprint.py`, `thesaurus.py`, `sprint_words.txt`, `templates/sprint.html`, `static/sprint.js`: Synonym Sprint
+- `daily.py`, `templates/daily.html`, `static/daily.js`, `static/daily.css`: the Daily Word (one word a day, family clubs, WhatsApp sharing)
 | `templates/tv.html`, `static/tv.js` | The TV screen |
 | `templates/phone.html`, `static/phone.js` | The phone controller |
 | `static/common.js`, `static/style.css` | Shared pieces and styling |
