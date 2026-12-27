@@ -35,6 +35,19 @@ The bluffing dictionary game, played Jackbox-style. Everyone plays on their own 
 
 **Rebuilding the word list:** `tools/make_candidates.py` regenerates `candidates.txt` from a public-domain word list, keeping words that are rare (by `wordfreq`) and not guessable from their parts. It makes no dictionary lookups.
 
+## Daily Word (play anytime, share to WhatsApp)
+
+`/daily` is a two-minute game for family group chats. Everyone gets the same strange word each day (it changes at midnight Eastern).
+
+1. **Write a bluff.** Players in a *family club* (any name, e.g. `FISHER`) write a fake definition.
+2. **Spot the real one.** Five definitions: the real one, up to three bluffs from club members who already played, and "house" decoys (real definitions of other words), so the first player still has a game.
+3. **Score.** 2 points for finding the real one, plus 1 for each club member your bluff fools. Points keep rising as more of the family plays.
+4. **Share.** "Share result to WhatsApp" opens WhatsApp with a spoiler-free message and the club link (`/daily/FISHER`). "Invite to club" posts the link for new players.
+
+Leave the club blank to play solo (just pick the real definition). Clubs have no passwords: anyone with the club name can join, so pick something your family will recognise.
+
+The word comes from Merriam-Webster with one lookup per day (the built-in deck if no key is set). Results are kept for 14 days in `DATA_DIR/daily.sqlite3`. On Render this is the 1 GB disk in `render.yaml`; without a disk the day's results are lost whenever the app redeploys.
+
 ## Run it locally
 
 ```bash
@@ -110,6 +123,7 @@ Edit `words.py`: each row is `("word", "part of speech", "real definition")`. Wr
 | `words.py` | The built-in word deck (used when the dictionary isn't connected) |
 | `candidates.txt` | Uncommon words the deck draws from, defined live by Merriam-Webster |
 | `dictionary.py` | Merriam-Webster lookups |
+- `daily.py`, `templates/daily.html`, `static/daily.js`: the Daily Word (one word a day, family clubs, WhatsApp sharing)
 | `templates/tv.html`, `static/tv.js` | The TV screen |
 | `templates/phone.html`, `static/phone.js` | The phone controller |
 | `static/common.js`, `static/style.css` | Shared pieces and styling |

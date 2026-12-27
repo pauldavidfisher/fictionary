@@ -36,6 +36,7 @@
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data android:scheme="https" android:host="${gameHost}" android:path="/" />
                 <data android:scheme="https" android:host="${gameHost}" android:path="/tv" />
+                <data android:scheme="https" android:host="${gameHost}" android:pathPrefix="/daily" />
             </intent-filter>
         </activity>
     </application>

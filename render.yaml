@@ -7,6 +7,11 @@ services:
     # ONE worker only: game rooms live in that worker's memory. Threads handle the sockets.
     startCommand: gunicorn -w 1 --threads 100 --timeout 120 -b 0.0.0.0:$PORT app:app
     healthCheckPath: /health
+    # Daily Word results (SQLite) live here so they survive redeploys. Needs a paid plan (Starter is fine).
+    disk:
+      name: fictionary-data
+      mountPath: /var/data
+      sizeGB: 1
     envVars:
       - key: PYTHON_VERSION
         value: 3.12.7
@@ -19,3 +24,6 @@ services:
       # Without it the game uses its built-in word deck.
       - key: MW_API_KEY
         sync: false
+      # Where the Daily Word database is kept (the disk above)
+      - key: DATA_DIR
+        value: /var/data

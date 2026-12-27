@@ -555,7 +555,7 @@ def manifest():
 
 @app.route("/robots.txt")
 def robots():
-    return Response(f"User-agent: *\nAllow: /\nDisallow: /qr/\n\nSitemap: {site_base()}/sitemap.xml\n",
+    return Response(f"User-agent: *\nAllow: /\nDisallow: /qr/\nDisallow: /api/\n\nSitemap: {site_base()}/sitemap.xml\n",
                     mimetype="text/plain")
 
 
@@ -563,7 +563,7 @@ def robots():
 def sitemap():
     b = site_base()
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-           f"<url><loc>{b}/</loc></url><url><loc>{b}/tv</loc></url></urlset>")
+           f"<url><loc>{b}/</loc></url><url><loc>{b}/tv</loc></url><url><loc>{b}/daily</loc></url></urlset>")
     return Response(xml, mimetype="application/xml")
 
 
@@ -593,6 +593,10 @@ def assetlinks():
 def firetv_app():
     """Short address for installing the app: Downloader on Fire TV, Chrome on Android phones."""
     return redirect(FIRETV_APK_URL, code=302)
+
+
+import daily  # noqa: E402  (Daily Word pages; needs page_meta and tidy defined above)
+daily.register(app, page_meta, tidy)
 
 
 @app.route("/health")

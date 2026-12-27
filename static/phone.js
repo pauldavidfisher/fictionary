@@ -65,7 +65,8 @@ const views = {
         ${joinErr ? `<p class="sub" style="color:#c0392b;font-weight:600">${esc(joinErr)}</p>` : ''}
         <button class="btn big" data-act="join">Join</button>
         <p class="sub">The code is on the TV. No TV yet? Start a game here and anyone can join with the code, from anywhere.</p>
-        <button class="ghost" data-act="create">Start a new game</button>`
+        <button class="ghost" data-act="create">Start a new game</button>
+        <p class="sub" style="border-top:1.5px solid #e2e0d4;padding-top:12px">No time for a full game? <a href="/daily" style="color:var(--ink-gold);font-weight:800">Play today's Daily Word</a>: one strange word, two minutes, a family scoreboard.</p>`
     };
   },
   lobby() {
