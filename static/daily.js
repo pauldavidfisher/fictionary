@@ -51,7 +51,7 @@ function resultText() {
 }
 
 function inviteText() {
-  return `Join our Fictionary family club *${club}* 📖\nOne strange word a day: write a fake definition to fool the family, then try to spot the real one. Takes 2 minutes.\n${clubUrl()}`;
+  return `Join our Fictionary family club *${club}* 📖\nThree quick daily word games: Daily Word (fool the family with a fake definition), Synonym Sprint and Word Bridge.\n${clubUrl()}`;
 }
 
 const wordBlock = () => `<div><div class="headword">${esc(S.word.w)}</div><div class="pos">${esc(S.word.pos)}</div></div>`;
@@ -159,7 +159,9 @@ function renderDone() {
   extra += `<div class="how"><span>Next word in <b>${untilNext()}</b> (midnight Eastern).</span>
     <span>Want to play live together? <a href="/" style="color:#fff">Start a party game</a> on a TV and phones.</span></div>
     <a class="crosslink" href="/sprint${club ? '/' + club : ''}"><b>Also today: Synonym Sprint →</b>
-    <span>One word, 60 seconds. How many synonyms can you find?</span></a>`;
+    <span>One word, 60 seconds. How many synonyms can you find?</span></a>
+    <a class="crosslink" href="/bridge${club ? '/' + club : ''}"><b>Also today: Word Bridge →</b>
+    <span>Find the one word that links two clues. Five rounds.</span></a>`;
   $('extra').innerHTML = extra;
   if ($('refresh')) $('refresh').onclick = () => load().then(() => toast('Updated.', true));
   if ($('mkclub')) $('mkclub').onclick = () => { editing = true; render(); window.scrollTo(0, 0); };

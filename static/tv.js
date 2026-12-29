@@ -4,10 +4,12 @@ const sock = io({ transports: ['websocket', 'polling'] });
 let S = null;
 let code = (params.get('r') || store.get('fx:tv') || '').toUpperCase();
 let landingErr = '';
+// "Today's daily games" screen (no room needed): QR codes plus the family club's scoreboards
+let mode = params.get('daily') !== null ? 'daily' : '', T = null, tvClub = (store.get('fx:tvclub') || '').toUpperCase(), askClub = false, pollT = null;
 
-sock.on('connect', () => { if (code) sock.emit('join_tv', { code }); else render(); });
+sock.on('connect', () => { if (code && mode !== 'daily') sock.emit('join_tv', { code }); else render(); });
 sock.on('joined', d => { code = d.code; store.set('fx:tv', code); history.replaceState(null, '', `/tv?r=${code}`); });
-sock.on('state', st => { S = st; render(); });
+sock.on('state', st => { S = st; if (mode === 'daily') { mode = ''; clearInterval(pollT); } render(); });
 sock.on('err', e => {
   if (e.noRoom) { code = ''; S = null; store.del('fx:tv'); history.replaceState(null, '', '/tv'); }
   landingErr = e.msg; render();
@@ -36,6 +38,7 @@ const views = {
       <div class="brand">Fiction<span>ary</span></div>
       <p class="status">The bluffing dictionary game. Everyone plays on their phone. Every house can have its own TV.</p>
       <button class="btn" id="host" data-act="host" autofocus>Host a new game</button>
+      <button class="ghost" id="dailyBtn" data-act="daily">Today's daily games</button>
       <div class="stack">
         <span class="label">Or show a game that's already running</span>
         <div class="row"><input id="code" maxlength="4" placeholder="CODE" autocomplete="off" aria-label="Room code" value="${esc(code)}">
@@ -154,7 +157,64 @@ function tvGuesses(named) {
     g.tier === null || g.tier === undefined ? '<span>waiting for the judge</span>' : `<span class="chip tier-chip t${g.tier}">${TIERS[g.tier]} · ${g.tier}</span>`}${named && g.by ? `<span class="chip">${esc(g.by)}</span>` : ''}</span></span></li>`).join('')}</ol>`;
 }
 
+const GAMES = [
+  {key: 'daily', title: 'Daily Word', blurb: 'Write a fake definition to fool the family, then spot the real one.'},
+  {key: 'sprint', title: 'Synonym Sprint', blurb: 'One word, 60 seconds. How many synonyms can you find?'},
+  {key: 'bridge', title: 'Word Bridge', blurb: 'Find the one word that links two clues. Five rounds.'},
+];
+function dailyView() {
+  const c = tvClub, host = BASE.replace(/^https?:\/\//, '');
+  const head = `<header class="top"><div class="brand">Fiction<span>ary</span></div>
+    <div class="meta">Today's word games${c ? ` · Club <b>${esc(c)}</b>` : ''}</div></header>`;
+  if (askClub || (!c && !store.get('fx:tvsolo'))) {
+    return `${head}<section class="landing" style="margin-top:2vh">
+      <h2 style="font-size:2.4rem">Which family club?</h2>
+      <p class="status">Everyone in a club shares a scoreboard. Use the same name your family typed on their phones (like FISHER).</p>
+      <div class="row"><input id="clubIn" maxlength="16" placeholder="CLUB" autocomplete="off" aria-label="Club name" value="${esc(c)}" style="max-width:16rem">
+      <button class="btn" data-act="setclub">Show our club</button></div>
+      <button class="ghost" data-act="noclub">No club, just show the games</button>
+      <button class="ghost" data-act="home">Back</button></section>`;
+  }
+  const g = T || {};
+  const cols = GAMES.map(x => {
+    const info = g[x.key] || {}, board = (info.board || []).slice(0, 6);
+    const path = `/${x.key}${c ? '/' + c : ''}`;
+    return `<section class="panel daily-card">
+      <div><span class="label">${x.title} · #${info.num || ''}</span>
+        ${x.key === 'daily' && info.word ? `<div class="headword" style="font-size:2rem">${esc(info.word.w)}</div><div class="pos" style="font-size:1.1rem">${esc(info.word.pos)}</div>` : `<h2 style="font-size:1.8rem">${x.title}</h2>`}
+        <p class="hint" style="margin-top:.4rem">${x.blurb}</p></div>
+      <div class="row" style="gap:1rem;align-items:center"><img class="qr" style="width:6.5rem;height:6.5rem" src="/qr/play/${x.key}${c ? '/' + c : ''}.svg" alt="QR code for ${x.title}">
+        <div class="hint">Scan to play on your phone<br><b style="color:#fff">${esc(host + path)}</b></div></div>
+      ${x.key === 'sprint' && info.ready === false ? '<p class="hint">Needs the thesaurus key to be set up.</p>' : ''}
+      ${c ? `<div><span class="label">${board.length ? `${(info.board || []).length} played today` : 'Nobody has played yet'}</span>
+        <ol class="tvboard">${board.map((r, k) => `<li><span class="rk">${k + 1}</span><span class="nm">${esc(r.name)}</span><span class="pt">${r.points.toLocaleString('en-US')}</span></li>`).join('')}</ol></div>` : ''}
+    </section>`;
+  }).join('');
+  const s = (g.secondsLeft || 0), h = Math.floor(s / 3600), m = Math.floor(s % 3600 / 60);
+  return `${head}<div class="daily-cols">${cols}</div>
+    <div class="row" style="justify-content:space-between;align-items:center;margin-top:1rem">
+      <span class="hint">New games in ${h ? h + 'h ' : ''}${m}m (midnight Eastern). Scores update every 30 seconds.</span>
+      <div class="row" style="gap:.8rem"><button class="ghost" data-act="askclub">${c ? 'Change club' : 'Pick a club'}</button>
+      <button class="btn" data-act="home">Play a live party game</button></div></div>`;
+}
+async function loadToday() {
+  try {
+    const r = await fetch(`/api/today?club=${encodeURIComponent(tvClub)}`);
+    if (r.ok) { T = await r.json(); if (mode === 'daily') render(); }
+  } catch (e) {}
+}
+function openDaily() {
+  mode = 'daily'; history.replaceState(null, '', '/tv?daily');
+  loadToday(); clearInterval(pollT); pollT = setInterval(loadToday, 30000); render();
+}
+
 function render() {
+  if (mode === 'daily') {
+    $app.innerHTML = dailyView();
+    const f = document.getElementById('clubIn') || document.querySelector('[data-act="askclub"]');
+    f && f.focus();
+    return;
+  }
   $app.innerHTML = (S ? views[S.phase] : views.landing)();
   if (!S) { const b = document.getElementById(code ? 'code' : 'host'); b && b.focus(); }
 }
@@ -162,6 +222,15 @@ function render() {
 $app.addEventListener('click', e => {
   const b = e.target.closest('[data-act]'); if (!b) return;
   if (b.dataset.act === 'host') { landingErr = ''; sock.emit('create', { kind: 'tv', base: BASE }); }
+  if (b.dataset.act === 'daily') openDaily();
+  if (b.dataset.act === 'askclub') { askClub = true; render(); }
+  if (b.dataset.act === 'setclub') {
+    const v = document.getElementById('clubIn').value.toUpperCase().replace(/[^A-Z0-9]/g, '');
+    if (!v) return;
+    tvClub = v; store.set('fx:tvclub', v); store.del('fx:tvsolo'); askClub = false; T = null; loadToday(); render();
+  }
+  if (b.dataset.act === 'noclub') { tvClub = ''; store.del('fx:tvclub'); store.set('fx:tvsolo', '1'); askClub = false; T = null; loadToday(); render(); }
+  if (b.dataset.act === 'home') { mode = ''; askClub = false; clearInterval(pollT); history.replaceState(null, '', '/tv'); render(); }
   if (b.dataset.act === 'show') {
     code = document.getElementById('code').value.trim().toUpperCase();
     landingErr = code.length === 4 ? '' : 'Enter the 4-letter room code.';
@@ -171,6 +240,7 @@ $app.addEventListener('click', e => {
 });
 $app.addEventListener('keydown', e => {
   if (e.target.id === 'code' && e.key === 'Enter') document.querySelector('[data-act="show"]').click();
+  if (e.target.id === 'clubIn' && e.key === 'Enter') { e.preventDefault(); document.querySelector('[data-act="setclub"]').click(); }
 });
 
 // TV remotes send arrow keys: move focus between controls
@@ -190,4 +260,4 @@ let lock = null;
 async function wake() { try { if (!lock && navigator.wakeLock) { lock = await navigator.wakeLock.request('screen'); lock.addEventListener('release', () => lock = null); } } catch (e) {} }
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') wake(); });
 wake();
-render();
+if (mode === 'daily') openDaily(); else render();

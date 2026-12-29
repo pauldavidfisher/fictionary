@@ -73,3 +73,26 @@ body{font-size:16px;padding:env(safe-area-inset-top,0px) 16px calc(env(safe-area
 .crosslink{background:transparent;border:1.5px solid var(--line);border-radius:18px;padding:14px;color:#fff;display:flex;flex-direction:column;gap:6px;text-decoration:none}
 .crosslink b{font-family:var(--f-display);font-size:1.3rem;font-weight:400}
 .crosslink span{color:var(--muted);font-size:.9rem}
+
+/* Word Bridge */
+.clues{display:flex;align-items:stretch;justify-content:center;gap:8px;flex-wrap:wrap}
+.cluecard{flex:1 1 0;min-width:0;background:#fff;border:1.5px solid #e2e0d4;border-radius:16px;padding:16px 8px;text-align:center;
+  font-family:var(--f-display);font-size:clamp(1.3rem,7vw,2.1rem);line-height:1.1;overflow-wrap:anywhere;box-shadow:0 3px 0 #e2e0d4}
+.clues.n3 .cluecard{font-size:clamp(1.05rem,5.4vw,1.6rem)}
+.plus{align-self:center;color:var(--ink-soft);font-weight:800}
+.bridge{display:block;width:100%;height:auto}
+.bridge .plank{fill:#e6e3d6;transition:fill .25s ease}
+.bridge .plank.on{fill:var(--ink-gold)}
+.bridge .rope{stroke:#c9c5b4;stroke-width:2;fill:none}
+.linkword{font-family:var(--f-display);color:var(--ink-gold);font-size:2.1rem;text-align:center;line-height:1}
+.pts{display:flex;justify-content:center;align-items:baseline;gap:8px}
+.pts b{font-family:var(--f-display);font-size:3rem;line-height:1}
+.rankline{text-align:center;color:var(--ink-soft);font-size:.92rem}
+.links{display:flex;flex-wrap:wrap;gap:6px;justify-content:center}
+.roundtag{display:flex;justify-content:space-between;align-items:baseline}
+.dots{display:flex;gap:5px}.dots i{width:9px;height:9px;border-radius:50%;background:#dcdacd}.dots i.done{background:var(--ink-gold)}.dots i.now{background:var(--ink)}
+.rgrid{display:grid;grid-template-columns:auto 1fr auto;gap:6px 10px;align-items:baseline;font-size:.95rem}
+.rgrid .c{color:var(--ink-soft)}
+.rgrid .g{font-weight:800}
+.rgrid .p{font-family:var(--f-display);font-size:1.15rem;text-align:right}
+.board .rds{grid-column:2 / 4;font-size:.85rem;color:var(--ink-soft)}

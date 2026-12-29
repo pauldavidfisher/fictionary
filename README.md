@@ -63,6 +63,18 @@ Plurals, -ed/-ing/-ly endings, hyphens and small typos still match. In a club, e
 
 Needs a **Collegiate Thesaurus** key from dictionaryapi.com (separate from the dictionary key) in `MW_THESAURUS_KEY`. Without it the page says it's coming soon. One lookup a day; the day's lists are stored with the day's results and deleted after 14 days. Words come from `sprint_words.txt`.
 
+## Word Bridge (daily, five rounds)
+
+`/bridge` (or `/bridge/FISHER`): each round shows clue words; players type one word that belongs with all of them. Three two-word bridges, one three-word bridge, then the closest word to a single clue. One guess a round, up to 1,000 points each.
+
+Scoring uses meaning vectors for ~30,000 everyday words (ConceptNet Numberbatch, in `bridge_data/`). For each clue every word is ranked by closeness; a guess's closeness to the puzzle is its *weakest* closeness to any clue, so it must fit them all. Points come from where it ranks: the strongest link scores 1,000, the 10th best about 730, the 100th about 460. Unknown words and clue look-alikes don't use up the guess. No API key needed.
+
+A year of puzzles is in `bridge_data/puzzles.json` (made by the scripts in `tools/bridge/`; they repeat after 366 days). Data credits and licence: `bridge_data/LICENSE.md`.
+
+## Daily games on the TV
+
+On the TV page (and the Fire TV / Google TV app), **Today's daily games** shows the three daily games side by side, each with a QR code for phones, plus the family club's scoreboards (no answers). It refreshes every 30 seconds. The TV remembers the club.
+
 ## Run it locally
 
 ```bash
@@ -138,6 +150,7 @@ Edit `words.py`: each row is `("word", "part of speech", "real definition")`. Wr
 | `words.py` | The built-in word deck (used when the dictionary isn't connected) |
 | `candidates.txt` | Uncommon words the deck draws from, defined live by Merriam-Webster |
 | `dictionary.py` | Merriam-Webster lookups |
+- `wordbridge.py`, `bridge_data/`, `templates/bridge.html`, `static/bridge.js`, `tools/bridge/`: Word Bridge
 - `sprint.py`, `thesaurus.py`, `sprint_words.txt`, `templates/sprint.html`, `static/sprint.js`: Synonym Sprint
 - `daily.py`, `templates/daily.html`, `static/daily.js`, `static/daily.css`: the Daily Word (one word a day, family clubs, WhatsApp sharing)
 | `templates/tv.html`, `static/tv.js` | The TV screen |

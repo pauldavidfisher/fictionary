@@ -37,6 +37,15 @@ body{min-height:100vh;padding:4vh 5vw}
 .err{color:var(--danger);font-weight:700}
 .winner{font-family:var(--f-display);font-size:5rem;line-height:1;color:var(--accent)}
 .status{font-size:1.15rem}
+.daily-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;align-items:start}
+.daily-card{gap:.8rem;padding:1.1rem 1.3rem}
+.daily-card .hint{font-size:.9rem}
+.tvboard{list-style:none;margin:.5rem 0 0;padding:0;display:flex;flex-direction:column;gap:.35rem}
+.tvboard li{display:grid;grid-template-columns:1.6rem 1fr auto;gap:.6rem;align-items:baseline;background:var(--ground);border-radius:10px;padding:.4rem .7rem}
+.tvboard .rk{color:var(--muted);font-family:var(--f-display)}
+.tvboard .nm{font-weight:800}
+.tvboard .pt{font-family:var(--f-display);font-size:1.3rem;color:var(--accent)}
+button:focus-visible,button:focus,input:focus{outline:4px solid var(--accent);outline-offset:3px}
 </style>
 </head>
 <body>

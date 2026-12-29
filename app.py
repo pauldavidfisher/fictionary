@@ -563,7 +563,7 @@ def robots():
 def sitemap():
     b = site_base()
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-           f"<url><loc>{b}/</loc></url><url><loc>{b}/tv</loc></url><url><loc>{b}/daily</loc></url><url><loc>{b}/sprint</loc></url></urlset>")
+           f"<url><loc>{b}/</loc></url><url><loc>{b}/tv</loc></url><url><loc>{b}/daily</loc></url><url><loc>{b}/sprint</loc></url><url><loc>{b}/bridge</loc></url></urlset>")
     return Response(xml, mimetype="application/xml")
 
 
@@ -599,6 +599,40 @@ import daily  # noqa: E402  (Daily Word pages; needs page_meta and tidy defined 
 daily.register(app, page_meta, tidy)
 import sprint  # noqa: E402  (Synonym Sprint)
 sprint.register(app, page_meta)
+import wordbridge  # noqa: E402  (Word Bridge)
+wordbridge.register(app, page_meta)
+
+
+@app.route("/api/today")
+def today_summary():
+    """For the TV's daily-games screen: today's numbers and the club's scoreboards (no answers)."""
+    club = daily.clean_club(request.args.get("club"))
+    d = daily.today()
+    out = {"club": club, "secondsLeft": daily.seconds_to_next()}
+    dd = daily.get_day(d)
+    sday = sprint.get_day(d)
+    with daily._lock, daily.db() as con:
+        rows = daily.board(con, d.isoformat(), club)[0] if club else []
+        out["daily"] = {"num": daily.day_number(d), "word": {"w": dd["word"], "pos": dd["pos"]},
+                        "board": [{"name": r["name"], "points": r["points"]} for r in rows]}
+        srows = sprint.club_board(con, d.isoformat(), club) if (club and sday) else []
+        out["sprint"] = {"num": daily.day_number(d), "ready": bool(sday),
+                         "board": [{"name": r["name"], "points": r["points"]} for r in srows]}
+        out["bridge"] = wordbridge.summary(con, d, club)
+    return out
+
+
+@app.route("/qr/play/<game>.svg")
+@app.route("/qr/play/<game>/<club>.svg")
+def qr_play(game, club=""):
+    """QR code for a daily game page (optionally a club's), shown on the TV."""
+    if game not in ("daily", "sprint", "bridge"):
+        abort(404)
+    club = daily.clean_club(club)
+    buf = io.BytesIO()
+    segno.make(f"{site_base()}/{game}{'/' + club if club else ''}", error="m").save(
+        buf, kind="svg", scale=10, border=2, dark="#1b1d2e", light="#fbfaf5")
+    return Response(buf.getvalue(), mimetype="image/svg+xml", headers={"Cache-Control": "public, max-age=86400"})
 
 
 @app.route("/health")
