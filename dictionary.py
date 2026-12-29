@@ -9,6 +9,9 @@ import os
 import random
 import urllib.parse
 import urllib.request
+from concurrent.futures import ThreadPoolExecutor
+
+_POOL = ThreadPoolExecutor(max_workers=4)
 
 API_KEY = os.environ.get("MW_API_KEY", "").strip()
 URL = "https://www.dictionaryapi.com/api/v3/references/collegiate/json/{}?key={}"
@@ -50,6 +53,12 @@ def _fetch(word, timeout=6):
         return _FAKE.get(word, ["suggestion", "another"])
     url = URL.format(urllib.parse.quote(word.strip().lower()), API_KEY)
     req = urllib.request.Request(url, headers={"User-Agent": "FictionaryParty/1.0 (family game)"})
+    # hard deadline: a slow or unreachable Merriam-Webster must never hang the game
+    fut = _POOL.submit(_get, req, timeout)
+    return fut.result(timeout=timeout + 2)
+
+
+def _get(req, timeout):
     with urllib.request.urlopen(req, timeout=timeout) as r:
         return json.loads(r.read().decode("utf-8"))
 

@@ -9,6 +9,7 @@ import json
 import os
 import random
 import secrets
+import threading
 import time
 
 from flask import jsonify, render_template, request
@@ -35,29 +36,46 @@ def init_db():
         """)
 
 
+_fetch_lock = threading.Lock()
+_failed_until = 0.0
+
+
+def _stored(key):
+    with _lock, db() as con:
+        row = con.execute("SELECT * FROM sprint_days WHERE day=?", (key,)).fetchone()
+        return dict(row) if row else None
+
+
 def get_day(d):
-    """Today's word and its thesaurus lists (one lookup a day, retrying a couple of words if thin)."""
+    """Today's word and its thesaurus lists (one lookup a day, retrying a couple of words if thin).
+    The lookup runs outside the shared lock, so a slow thesaurus never freezes the other games."""
+    global _failed_until
     key = d.isoformat()
-    with _lock:
-        with db() as con:
-            row = con.execute("SELECT * FROM sprint_days WHERE day=?", (key,)).fetchone()
-            if row:
-                return dict(row)
-        if not thesaurus.enabled():
-            return None
+    row = _stored(key)
+    if row or not thesaurus.enabled() or time.time() < _failed_until:
+        return row
+    with _fetch_lock:
+        row = _stored(key)
+        if row:
+            return row
         rng = random.Random(f"sprint-{key}")
         chosen = None
+        start = time.monotonic()
         for w in rng.sample(WORDS, min(3, len(WORDS))):
+            if time.monotonic() - start > 15:
+                break
             info = thesaurus.lookup(w)
             k = thesaurus.pick_sense(info)
             if k is not None:
                 chosen = (info, k)
                 break
         if not chosen:
-            return None                         # try again on the next visit
-        info, k = chosen
-        sense = info["senses"][k]
-        data = {"info": info, "sense": k}
+            _failed_until = time.time() + 300   # try again in 5 minutes
+            return None
+    info, k = chosen
+    sense = info["senses"][k]
+    data = {"info": info, "sense": k}
+    with _lock:
         with db() as con:
             con.execute("INSERT OR IGNORE INTO sprint_days VALUES (?,?,?,?,?)",
                         (key, info["w"], sense["pos"], sense["d"], json.dumps(data)))

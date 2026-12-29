@@ -13,6 +13,7 @@ import re
 import secrets
 import sqlite3
 import threading
+import time
 from zoneinfo import ZoneInfo
 
 from flask import jsonify, render_template, request
@@ -85,7 +86,10 @@ def pick_word(d):
     """Today's word: one Merriam-Webster lookup a day (a few retries), else the built-in deck."""
     rng = random.Random(f"fictionary-daily-{d.isoformat()}")
     if dictionary.enabled() and dictionary.CANDIDATES:
+        start = time.monotonic()
         for w in rng.sample(dictionary.CANDIDATES, min(5, len(dictionary.CANDIDATES))):
+            if time.monotonic() - start > 15:      # give up and use the built-in deck
+                break
             found = dictionary.senses(w)
             if found:
                 return dict(found[0], src="mw")
@@ -104,15 +108,27 @@ def house_decoys(d, word, n=OPTIONS):
     return [dictionary._tidy(w[2]) for w in (same + rest)[:n]]
 
 
+_fetch_lock = threading.Lock()     # one dictionary lookup at a time, without blocking other games
+
+
+def _stored_day(key):
+    with _lock, db() as con:
+        row = con.execute("SELECT * FROM days WHERE day=?", (key,)).fetchone()
+        return dict(row) if row else None
+
+
 def get_day(d):
     key = d.isoformat()
-    with _lock:
-        with db() as con:
-            row = con.execute("SELECT * FROM days WHERE day=?", (key,)).fetchone()
-            if row:
-                return dict(row)
-        word = pick_word(d)                       # network: at most once a day
+    row = _stored_day(key)
+    if row:
+        return row
+    with _fetch_lock:
+        row = _stored_day(key)                    # another request may have just fetched it
+        if row:
+            return row
+        word = pick_word(d)                       # network (outside the shared lock): once a day
         decoys = house_decoys(d, word)
+    with _lock:
         with db() as con:
             con.execute("INSERT OR IGNORE INTO days VALUES (?,?,?,?,?,?)",
                         (key, word["w"], word["pos"], word["d"], word["src"], json.dumps(decoys)))
