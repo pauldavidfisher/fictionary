@@ -635,6 +635,22 @@ def qr_play(game, club=""):
     return Response(buf.getvalue(), mimetype="image/svg+xml", headers={"Cache-Control": "public, max-age=86400"})
 
 
+@app.route("/health/threads")
+def health_threads():
+    """Diagnostics: what every server thread is doing right now (code locations only, no data)."""
+    import sys, threading, traceback
+    names = {t.ident: t.name for t in threading.enumerate()}
+    out = [f"{len(names)} threads; bridge data loaded: {bool(wordbridge._data)}", ""]
+    for ident, frame in sys._current_frames().items():
+        stack = traceback.extract_stack(frame)
+        mine = [f for f in stack if "/fictionary" in f.filename or f.filename.startswith(os.path.dirname(os.path.abspath(__file__)))]
+        if not mine:
+            continue
+        out.append(f"-- {names.get(ident, ident)}")
+        out += [f"   {os.path.basename(f.filename)}:{f.lineno} in {f.name}" for f in (stack[-6:])]
+    return Response("\n".join(out), mimetype="text/plain", headers={"Cache-Control": "no-store"})
+
+
 @app.route("/health")
 def health():
     return {"ok": True, "rooms": len(ROOMS)}
