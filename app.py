@@ -611,6 +611,7 @@ def today_summary():
     out = {"club": club, "secondsLeft": daily.seconds_to_next()}
     dd = daily.get_day(d)
     sday = sprint.get_day(d)
+    wordbridge.data()                    # never wait for the word data while holding the shared lock
     with daily._lock, daily.db() as con:
         rows = daily.board(con, d.isoformat(), club)[0] if club else []
         out["daily"] = {"num": daily.day_number(d), "word": {"w": dd["word"], "pos": dd["pos"]},
@@ -1002,7 +1003,24 @@ def sweeper():
                             socketio.emit("ended", {"msg": f"Game {code} has ended. Start a new one to keep playing."}, to=sid)
 
 
-socketio.start_background_task(sweeper)
+_bg_pid = None
+_bg_lock = threading.Lock()
+
+
+@app.before_request
+def start_background_work():
+    """Start background threads in the process that serves requests. (Render's gunicorn loads the app
+    before forking the worker; threads started at import would not exist in the worker, and any lock
+    they held would stay locked forever.)"""
+    global _bg_pid
+    if _bg_pid == os.getpid():
+        return
+    with _bg_lock:
+        if _bg_pid == os.getpid():
+            return
+        _bg_pid = os.getpid()
+        socketio.start_background_task(sweeper)
+        threading.Thread(target=wordbridge.data, daemon=True, name="bridge-data").start()
 
 if __name__ == "__main__":
     socketio.run(app, host="0.0.0.0", port=int(os.environ.get("PORT", 5000)),

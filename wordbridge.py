@@ -175,7 +175,6 @@ def summary(con, d, club):
 
 def register(app, page_meta):
     init_db()
-    threading.Thread(target=data, daemon=True).start()     # warm up in the background
 
     def load(src):
         d = today()
@@ -198,6 +197,7 @@ def register(app, page_meta):
     @app.route("/api/bridge")
     def bridge_state():
         d, club, name, play = load(request.args)
+        data()                                   # load outside the shared lock
         with _lock, db() as con:
             return jsonify(state(con, d, club, play))
 
@@ -207,7 +207,7 @@ def register(app, page_meta):
         d, club, name, play = load(body)
         if not name:
             return jsonify({"error": "Enter your name first."}), 400
-        num, puz = todays(d)
+        num, puz = todays(d)                     # loads the word data outside the shared lock
         done = json.loads(play["guesses"]) if play else []
         if len(done) >= 5:
             return jsonify({"error": "You've played all five rounds today."}), 409
