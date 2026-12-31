@@ -1,0 +1,3701 @@
+0|a bad penny always turns up
+1|a bad tree does not yield good apples
+2|a bird in the hand is worth two in the bush
+3|a bridge too far
+4|a buck's a buck
+5|a camel is a horse designed by a committee
+6|a cat in gloves catches no mice
+7|a cat may look at a king
+8|a change is as good as a rest
+9|a closed mouth catches no flies
+10|a cold day in July
+11|a day late and a dollar short
+12|a dime a dozen
+13|a fool and his money are soon parted
+14|a friend in need is a friend indeed
+15|a golden key can open any door
+16|a good beginning makes a good ending
+17|a good deal
+18|a good deed is its own reward
+19|a great deal
+20|a house divided against itself cannot stand
+21|a house is not a home
+22|a hundred and ten percent
+23|a leopard cannot change its spots
+24|a lie has no legs
+25|a little bird told me
+26|a little from column A, a little from column B
+27|a little knowledge is a dangerous thing
+28|a man is known by the company he keeps
+29|a man's home is his castle
+30|a mind is a terrible thing to waste
+31|a miss is as good as a mile
+32|a new broom sweeps clean
+33|a nod is as good as a wink
+34|a notch above
+35|a penny saved is a penny earned
+36|a picture is worth a thousand words
+37|a promise is a promise
+38|a promise made is a promise kept
+39|a revolution is not a dinner party
+40|a rising tide lifts all boats
+41|a Roland for an Oliver
+42|a smooth sea never made a skilled sailor
+43|a stitch in time saves nine
+44|a stopped clock is right twice a day
+45|a week from next Tuesday
+46|a week is a long time in politics
+47|a wild goose never laid a tame egg
+48|above the curve
+49|above the salt
+50|abuse of distress
+51|accident of birth
+52|accident waiting to happen
+53|accidentally on purpose
+54|ace up your sleeve
+55|across the board
+56|act of Congress
+57|act your age
+58|actions speak louder than words
+59|add fuel to the fire
+60|add insult to injury
+61|afraid of your own shadow
+62|after your own heart
+63|against all odds
+64|against the grain
+65|against the law
+66|against the run of play
+67|against the world
+68|age before beauty
+69|agree to disagree
+70|ahead of the curve
+71|ahead of the game
+72|ahead of your time
+73|air your dirty laundry in public
+74|alive and kicking
+75|all at once
+76|all bark and no bite
+77|all bets are off
+78|all cats are gray in the dark
+79|all dressed up and nowhere to go
+80|all duck or no dinner
+81|all eyes and ears
+82|all good things come to an end
+83|all hat and no cattle
+84|all it's cracked up to be
+85|all kidding aside
+86|all over but the shouting
+87|all over the board
+88|all over the map
+89|all over the place
+90|all over with
+91|all rights reserved
+92|all roads lead to Rome
+93|all systems go
+94|all talk and no cider
+95|all the rage
+96|all the same
+97|all the tea in China
+98|all the while
+99|all the world's a stage
+100|all things considered
+101|all things to all people
+102|all to smash
+103|all very well
+104|all work and no play makes Jack a dull boy
+105|all your base are belong to us
+106|all your life's worth
+107|all your taste is in your mouth
+108|all's fair in love and war
+109|all's well that ends well
+110|American as apple pie
+111|an apple a day keeps the doctor away
+112|an arm and a leg
+113|an army marches on its stomach
+114|an eye for an eye makes the whole world blind
+115|an eye for an eye, a tooth for a tooth
+116|and all this
+117|and his mother
+118|and so forth
+119|and so on
+120|and the like
+121|and then some
+122|another day, another dollar
+123|another nail in someone's coffin
+124|another string to your bow
+125|answer on a postcard
+126|answer the call of nature
+127|ants in your pants
+128|any more for any more
+129|any port in a storm
+130|any press is good press
+131|any time now
+132|any way one slices it
+133|anybody who is anybody
+134|appearances are deceptive
+135|apple of someone's eye
+136|apples and oranges
+137|April showers bring May flowers
+138|are you deaf
+139|are your ears burning
+140|arm to the teeth
+141|around Robin Hood's barn
+142|around the clock
+143|around the corner
+144|around the Horn
+145|art is long, life is short
+146|as a rule
+147|as a whole
+148|as all get-out
+149|as best you can
+150|as far as one knows
+151|as good as new
+152|as I was saying
+153|as if there were no tomorrow
+154|as it happens
+155|as luck would have it
+156|as of late
+157|as often as not
+158|as the crow flies
+159|as the day is long
+160|as the wind blows
+161|as you know
+162|as you sow, so shall you reap
+163|ask for it
+164|ask for the moon
+165|asking for a friend
+166|asleep at the switch
+167|at a glance
+168|at a loss
+169|at a loss for words
+170|at a moment's notice
+171|at a stand
+172|at all events
+173|at all hours
+174|at arm's length
+175|at each other's throats
+176|at first blush
+177|at full tilt
+178|at long last
+179|at loose ends
+180|at someone's disposal
+181|at the best of times
+182|at the drop of a hat
+183|at the end of the day
+184|at the helm
+185|at the high port
+186|at the ready
+187|at the top of your lungs
+188|at the very least
+189|at the wheel
+190|at this point in time
+191|avoid like the plague
+192|away with the fairies
+193|ax to grind
+194|aye aye, sir
+195|babe in arms
+196|babe in the woods
+197|baby elephant in the room
+198|back at you
+199|back in the day
+200|back in the game
+201|back of your hand
+202|back the right horse
+203|back to back
+204|back to the drawing board
+205|back to the wall
+206|bad hair day
+207|bad money drives out good
+208|bad news travels fast
+209|bad old days
+210|bad taste in your mouth
+211|bag of bones
+212|bail out on
+213|baker's half dozen
+214|balance the books
+215|ball of fire
+216|balloon goes up
+217|bang for the buck
+218|bang to rights
+219|bang your head against a brick wall
+220|bare your soul
+221|bare your teeth
+222|barking dogs seldom bite
+223|barrel of laughs
+224|barrel of monkeys
+225|base over apex
+226|bat a thousand
+227|bat five hundred
+228|bat for the other team
+229|bat your eyes
+230|be a hundred years too early
+231|be a man
+232|be cruel to be kind
+233|be in and out
+234|be in for
+235|be in luck
+236|be it as it may
+237|be left holding the baby
+238|be my guest
+239|be on to
+240|be out for
+241|be still my heart
+242|be taken ill
+243|be that as it may
+244|be your own worst enemy
+245|be-all and end-all
+246|bear a hand
+247|bear in mind
+248|beard the lion in his den
+249|beat a retreat
+250|beat around the bush
+251|beat as one
+252|beat someone's brains out
+253|beat the bishop
+254|beat the clock
+255|beat the dust
+256|beat the pants off
+257|beat the stuffing out of
+258|beat to the punch
+259|beat your brain
+260|beauty is only skin deep
+261|become one flesh
+262|bee in your bonnet
+263|been there, done that, bought the T-shirt
+264|been to the rodeo
+265|before it was cool
+266|before someone's time
+267|beg to differ
+268|behind closed doors
+269|behind its time
+270|behind someone's back
+271|behind the bit
+272|behind the counter
+273|behind the eight-ball
+274|behind the scenes
+275|behind the times
+276|believe it or not
+277|believe you me
+278|believe your ears
+279|believe your eyes
+280|bell the cat
+281|bells and whistles
+282|belly up to the bar
+283|below the belt
+284|below the salt
+285|bend over backwards
+286|bend someone's ear
+287|bend the knee
+288|bend the truth
+289|beneath the surface
+290|beside the point
+291|best laid plans
+292|best of both worlds
+293|best of the bunch
+294|bet the farm
+295|bet your boots
+296|bet your bottom dollar
+297|better an egg today than a hen tomorrow
+298|better late than never
+299|better safe than sorry
+300|between a rock and a hard place
+301|between the pipes
+302|beware of Greeks bearing gifts
+303|beyond a shadow of a doubt
+304|beyond the pale
+305|beyond your pay grade
+306|big as a barn
+307|big fish in a small pond
+308|big things come in small packages
+309|bigger fish to fry
+310|bill of goods
+311|bird in the hand
+312|bird of your own brain
+313|birds of a feather
+314|bit by bit
+315|bite of the cherry
+316|bite off more than you can chew
+317|bite someone's head off
+318|bite the big one
+319|bite the dust
+320|bite the hand that feeds one
+321|bite to eat
+322|bite your lip
+323|bite your tongue
+324|black as a dog's guts
+325|black as coal
+326|black as night
+327|black as thunder
+328|black over Bill's mother's
+329|blast from the past
+330|blaze a trail
+331|bleed like a stuck pig
+332|bleed red ink
+333|blind as a bat
+334|blind leading the blind
+335|blind with science
+336|blink of an eye
+337|blocking and tackling
+338|blood and guts
+339|blood in the water
+340|blood is thicker than water
+341|blood, sweat and tears
+342|bloom is off the rose
+343|blow a fuse
+344|blow hot and cold
+345|blow me down
+346|blow off steam
+347|blow out of proportion
+348|blow out of the water
+349|blow someone's cover
+350|blow someone's mind
+351|blow the lid off
+352|blow the whistle
+353|blow this pop stand
+354|blow to kingdom come
+355|blow up in your face
+356|blow your chance
+357|bold as brass
+358|bolt from the blue
+359|bolt to the bran
+360|bone in her teeth
+361|bone in the throat
+362|bone of contention
+363|bone to pick
+364|boogie on down
+365|bored out of your mind
+366|boring as beans
+367|born and bred
+368|born in a barn
+369|born with a silver spoon in your mouth
+370|bottom of the line
+371|bottom of the ninth
+372|bounce off the walls
+373|bow and scrape
+374|bow-legged wi' brass
+375|box someone's ears
+376|box the compass
+377|box yourself into a corner
+378|boy in the boat
+379|boys and girls
+380|boys and their toys
+381|boys will be boys
+382|brace of shakes
+383|brave as a lion
+384|bread and butter
+385|break a leg
+386|break a sweat
+387|break someone's heart
+388|break the back of
+389|break the bank
+390|break the buck
+391|break the cycle
+392|break the fourth wall
+393|break the ice
+394|break the mold
+395|break the Sabbath
+396|break the seal
+397|break your lance
+398|breath of fresh air
+399|breathe a sigh of relief
+400|breathe a word
+401|breathe down someone's neck
+402|breed in the bone
+403|breed like rabbits
+404|bridge the gap
+405|bright and early
+406|bright as a button
+407|bright young thing
+408|bring down the hammer
+409|bring down the house
+410|bring home the bacon
+411|bring out in a rash
+412|bring owls to Athens
+413|bring to bear
+414|bring to heel
+415|bring to justice
+416|bring to light
+417|bring to the hammer
+418|bring to the table
+419|bring up the rear
+420|broad in the beam
+421|broaden someone's horizons
+422|brown as a berry
+423|buck the trend
+424|bucket of bolts
+425|build castles in the air
+426|build on sand
+427|built like a tank
+428|bull in a china shop
+429|bump and grind
+430|bump in the road
+431|bundle of energy
+432|bundle of joy
+433|bundle of laughs
+434|burn a hole in someone's pocket
+435|burn the midnight oil
+436|burn your bridges
+437|burn your fingers
+438|burst into tears
+439|burst out laughing
+440|burst someone's bubble
+441|bury your head in the sand
+442|business as usual
+443|business before pleasure
+444|bust a move
+445|bust the dust
+446|bust your chops
+447|busy as a beaver
+448|busy as a bee
+449|but seriously folks
+450|butter your bread on both sides
+451|button your lip
+452|buy a dog and bark yourself
+453|buy cheap, buy twice
+454|buy straw hats in winter
+455|by a hair's breadth
+456|by a landslide
+457|by all accounts
+458|by and large
+459|by any means
+460|by any stretch of the imagination
+461|by guess or by gosh
+462|by hook or by crook
+463|by no means
+464|by the book
+465|by the numbers
+466|by the same token
+467|by the skin of your teeth
+468|by the way
+469|by your lights
+470|Caesar's wife must be above suspicion
+471|call a spade a spade
+472|call an audible
+473|call it a day
+474|call it as one sees it
+475|call off the dogs
+476|call someone's bluff
+477|call someone's number
+478|call to account
+479|call to the bar
+480|calm before the storm
+481|camel through the eye of a needle
+482|can of corn
+483|can of worms
+484|can't carry a tune in a bucket
+485|can't get enough
+486|can't live with them, can't live without them
+487|Canadian as maple syrup
+488|canary in a coal mine
+489|candle in the wind
+490|cap in hand
+491|cap it all off
+492|carrot and stick
+493|carry a torch
+494|carry someone's water
+495|carry the mail
+496|carry the torch
+497|carry your weight
+498|carved in stone
+499|cash in your chips
+500|cast a chill
+501|cast a shadow
+502|cast in concrete
+503|cast pearls before swine
+504|cast the first stone
+505|castle in the air
+506|cat and dog life
+507|cat got someone's tongue
+508|cat in the meal-tub
+509|cat that ate the canary
+510|catch a cold
+511|catch a falling knife
+512|catch as catch can
+513|catch big air
+514|catch of the day
+515|catch sight of
+516|catch some rays
+517|catch some z's
+518|catch someone's eye
+519|catch the eye
+520|catch the sun
+521|caught with your pants down
+522|chalk up to
+523|change of heart
+524|change of pace
+525|change of tack
+526|change someone's mind
+527|change the channel
+528|change the game
+529|change your mind
+530|change your tune
+531|charity begins at home
+532|charm the birds from the trees
+533|chase a rainbow
+534|chase the dragon
+535|chase your tail
+536|cheaper by the dozen
+537|cheats never prosper
+538|check and balance
+539|check is in the mail
+540|chew the meat and spit out the bones
+541|chew the scenery
+542|children should be seen and not heard
+543|chip off the old block
+544|chip on your shoulder
+545|Christmas comes but once a year
+546|Christmas tree bill
+547|circle the drain
+548|circle the wagons
+549|circular firing squad
+550|claim to fame
+551|clamp down on
+552|clean as a hound's tooth
+553|clean as a new penny
+554|clean as a whistle
+555|clean someone's clock
+556|clean up your act
+557|clear as a bell
+558|clear as crystal
+559|clear as day
+560|clear as mud
+561|clear your lines
+562|climb the walls
+563|clip someone's wings
+564|close as wax
+565|close enough for government work
+566|close in on
+567|close the door
+568|close the face
+569|close to home
+570|close to the vest
+571|close your eyes
+572|close, but no cigar
+573|clothes don't make the man
+574|cold as ice
+575|cold hands, warm heart
+576|cold hard cash
+577|collect your thoughts
+578|come a long way
+579|come and go
+580|come down to
+581|come down to earth
+582|come down to us
+583|come from a good place
+584|come full circle
+585|come in from the cold
+586|come in handy
+587|come into being
+588|come into your own
+589|come of age
+590|come on over
+591|come out in the wash
+592|come out of the closet
+593|come out of your shell
+594|come out swinging
+595|come thick and fast
+596|come to a close
+597|come to a head
+598|come to an end
+599|come to blows
+600|come to grief
+601|come to grips with
+602|come to life
+603|come to light
+604|come to mention it
+605|come to mind
+606|come to nothing
+607|come to papa
+608|come to pass
+609|come to power
+610|come to someone's rescue
+611|come to terms
+612|come to terms with
+613|come to think of it
+614|come to time
+615|come to your senses
+616|come to yourself
+617|come up roses
+618|come up with
+619|come up with snake eyes
+620|come up with the goods
+621|come what may
+622|come with the territory
+623|comedy of errors
+624|comfortable as an old shoe
+625|comfortable in your own skin
+626|coming and going
+627|common as dirt
+628|common as pig tracks
+629|common or garden variety
+630|confront your demons
+631|connect the dots
+632|cook someone's goose
+633|cook the books
+634|cook up a storm
+635|cooking with gas
+636|cool as a cucumber
+637|cool your heels
+638|cool your jets
+639|cooler heads will prevail
+640|corner the market
+641|cost the earth
+642|count to ten
+643|count your blessings
+644|courage of your convictions
+645|cover your bases
+646|crack a smile
+647|crack of dawn
+648|crank the handle
+649|crawl before one walks
+650|crawl over each other
+651|crazy as a soup sandwich
+652|crazy like a fox
+653|cream of the crop
+654|creature of habit
+655|creature of the night
+656|cross my heart
+657|cross of gold
+658|cross someone's palm
+659|cross someone's path
+660|cross that bridge when one comes to it
+661|cross the line
+662|crowd in on
+663|cry all the way to the bank
+664|cry for help
+665|cry like a baby
+666|cry like a little girl
+667|cry someone a river
+668|cry the blues
+669|cry your eyes out
+670|cup of joe
+671|cup of tea
+672|curl someone's hair
+673|cut a dash
+674|cut a figure
+675|cut a rug
+676|cut and dried
+677|cut and thrust
+678|cut both ways
+679|cut from the same cloth
+680|cut like a knife
+681|cut off your nose to spite your face
+682|cut red tape
+683|cut someone cold
+684|cut someone loose
+685|cut someone some slack
+686|cut the mustard
+687|cut to pieces
+688|cut to the chase
+689|cut up nasty
+690|cut up rough
+691|cut your coat according to your cloth
+692|cut your teeth
+693|cute as a bug's ear
+694|cute as a button
+695|cute as a pin
+696|daft as a brush
+697|dance with the one that brought you
+698|Daniel come to judgement
+699|date with destiny
+700|daughter of Eve
+701|dawn of a new day
+702|day after day
+703|day and age
+704|day at the beach
+705|day in the sun
+706|day in, day out
+707|day of days
+708|day or night
+709|deaf as a post
+710|deer in the headlights
+711|deliver the goods
+712|desperate times call for desperate measures
+713|diamonds are a girl's best friend
+714|dictated but not read
+715|different strokes for different folks
+716|dig in your heels
+717|dig out of a hole
+718|dig up dirt
+719|dig yourself in a hole
+720|dish the dirt
+721|divide and conquer
+722|do a number on
+723|do a slow burn
+724|do as I say and not as I do
+725|do away with
+726|do by halves
+727|do right by
+728|do the honors
+729|do the math
+730|do the right thing
+731|do the trick
+732|do unto others as you would have them do unto you
+733|do well by doing good
+734|do well for yourself
+735|do with mirrors
+736|do your best
+737|do your business
+738|do your utmost
+739|doctors make the worst patients
+740|dog and pony show
+741|dog eat dog
+742|dog in the hunt
+743|dog my cats
+744|don't buy green bananas
+745|don't call us, we'll call you
+746|don't get someone started
+747|don't give up your day job
+748|don't go there
+749|don't hate the player, hate the game
+750|don't hold your breath
+751|don't keep a dog and bark yourself
+752|don't knock yourself out
+753|don't look a gift horse in the mouth
+754|don't put all your eggs in one basket
+755|don't sweat it
+756|don't sweat the small stuff
+757|don't tell me
+758|don't try to teach grandma how to suck eggs
+759|done up like a dog's dinner
+760|dot the i's and cross the t's
+761|down and out
+762|down at heel
+763|down but not out
+764|down for the count
+765|down in the dumps
+766|down in the mouth
+767|down on your luck
+768|down the drain
+769|down the line
+770|down the road
+771|down the toilet
+772|down the track
+773|down to a fine art
+774|down to the short strokes
+775|drag the chain
+776|drag through the mud
+777|drag your feet
+778|draw a blank
+779|draw a line
+780|draw a long bow
+781|draw the line
+782|draw the short straw
+783|dream come true
+784|drive a hard bargain
+785|drive someone crazy
+786|drive someone up the wall
+787|drop a dime
+788|drop a hint
+789|drop in the bucket
+790|drop in the ocean
+791|drop like a hot potato
+792|drop off the radar
+793|drop someone a line
+794|drop the ball
+795|drop the bomb
+796|drop the gloves
+797|drop the mic
+798|drop the topic
+799|drop the writ
+800|dry as a bone
+801|dry behind the ears
+802|dry up and blow away
+803|dry your eyes
+804|dumb as a bag of hammers
+805|dumb as a box of rocks
+806|dumb as a post
+807|dumb as an ox
+808|dumb as dirt
+809|dust off a batter
+810|dwarf standing on the shoulders of giants
+811|ear to the ground
+812|earn your keep
+813|ears are burning
+814|easier said than done
+815|easy as ABC
+816|easy as falling off a log
+817|easy as pie
+818|easy come, easy go
+819|easy does it
+820|easy on the eyes
+821|eat an elephant one bite at a time
+822|eat for two
+823|eat humble pie
+824|eat like a bird
+825|eat like a horse
+826|eat like a pig
+827|eat my shorts
+828|eat out of someone's hand
+829|eat someone out of house and home
+830|eat someone's dust
+831|eat someone's lunch
+832|eat to live, not live to eat
+833|eat your hat
+834|eat your heart out
+835|eat your own
+836|eat your own dog food
+837|eat your seed corn
+838|eat, breathe, and sleep
+839|economical with the truth
+840|element of surprise
+841|elephant in the room
+842|Elvis has left the building
+843|embarrassment of riches
+844|embrace the penguin
+845|emperor's new clothes
+846|empty the tank
+847|empty vessels make the most sound
+848|end in tears
+849|end of the world
+850|enough is as good as a feast
+851|enough to choke a horse
+852|enough to make the angels weep
+853|err on the side of
+854|err on the side of caution
+855|even Homer nods
+856|even the score
+857|every cloud has a silver lining
+858|every dog has its day
+859|every Jack has his Jill
+860|every man has a price
+861|every rose has its thorn
+862|every silver lining has a cloud
+863|every which where
+864|everybody who is anybody
+865|everything but the kitchen sink
+866|exit stage left
+867|experience is the best teacher
+868|extract the urine
+869|eye for an eye
+870|eye of the storm
+871|eyes on the ground
+872|eyes on the prize
+873|face that would stop a clock
+874|face the music
+875|fact of life
+876|facts on the ground
+877|fail at life
+878|failure to launch
+879|fair exchange is no robbery
+880|fall at the last hurdle
+881|fall between the cracks
+882|fall from grace
+883|fall in line
+884|fall into the wrong hands
+885|fall off a truck
+886|fall off the back of a truck
+887|fall off the wagon
+888|fall on your face
+889|fall on your sword
+890|fall through the cracks
+891|familiarity breeds contempt
+892|fan the flames
+893|fancy your chances
+894|far and away
+895|far be it
+896|fare thee well
+897|fast and furious
+898|fat of the land
+899|feast or famine
+900|feather in your cap
+901|feed a cold, starve a fever
+902|feed the dragon
+903|feed the meter
+904|feed the troll
+905|feel the pinch
+906|feet of clay
+907|fertile as a turtle
+908|few and far between
+909|few cards shy of a full deck
+910|few sandwiches short of a picnic
+911|fiddle while Rome burns
+912|fight a losing battle
+913|file off the serial numbers
+914|fill in the blank
+915|fill your boots
+916|fill your face
+917|fill your hand
+918|final nail in the coffin
+919|find another gear
+920|find it in your heart
+921|find the net
+922|find your feet
+923|find your voice
+924|fine as frog hair
+925|fine feathers make fine birds
+926|finger on the pulse
+927|finger to the wind
+928|fire in the belly
+929|fire on all cylinders
+930|first among equals
+931|first and last
+932|first catch your hare
+933|first come, first served
+934|first of all
+935|first of never
+936|first port of call
+937|fish and company stink after three days
+938|fish in troubled waters
+939|fish or cut bait
+940|fish out of water
+941|fish to fry
+942|fit as a fiddle
+943|fit for a king
+944|fit like a glove
+945|fit the bill
+946|fit to be tied
+947|fits and starts
+948|five will get you ten
+949|fix someone's wagon
+950|fix the roof while the sun is shining
+951|flat as a pancake
+952|flavor of the week
+953|flea in your ear
+954|flight of fancy
+955|flip the bird
+956|flip your lid
+957|flip your wig
+958|float like a butterfly
+959|float someone's boat
+960|fly by the seat of your pants
+961|fly in the face of
+962|fly like a rock
+963|fly off the handle
+964|fly off the shelves
+965|fly on the wall
+966|fly out of the traps
+967|fly the flag
+968|fly too close to the sun
+969|fly under the radar
+970|fold your tent
+971|follow someone off a cliff
+972|follow the crowd
+973|food for thought
+974|fools rush in where angels fear to tread
+975|for a change
+976|for a fact
+977|for a song
+978|for all the world
+979|for all you is worth
+980|for crying out loud
+981|for dear life
+982|for good and all
+983|for good measure
+984|for goodness' sake
+985|for mercy's sake
+986|for my money
+987|for old times' sake
+988|for one thing
+989|for pity's sake
+990|for real and for true
+991|for that matter
+992|for the ages
+993|for the asking
+994|for the birds
+995|for the love of me
+996|for the most part
+997|for the record
+998|for the taking
+999|for the time being
+1000|for your life
+1001|forbidden fruit is the sweetest
+1002|force of habit
+1003|force someone's hand
+1004|forever and a day
+1005|forgive and forget
+1006|fortune favors the bold
+1007|fountain of youth
+1008|four score and seven years ago
+1009|free as a bird
+1010|fresh as a daisy
+1011|fresh as a rose
+1012|fresh out of
+1013|friend of Bill W.
+1014|friends in high places
+1015|frog in your throat
+1016|from a mile away
+1017|from A to Z
+1018|from can see to can't see
+1019|from cover to cover
+1020|from here to Sunday
+1021|from stem to stern
+1022|from the get-go
+1023|from the ground up
+1024|from the word go
+1025|from time to time
+1026|front and center
+1027|fruit of the poisonous tree
+1028|fruit of the union
+1029|fudge the issue
+1030|full of beans
+1031|full of yourself
+1032|full speed ahead
+1033|full tilt boogie
+1034|fun and games
+1035|game, set, match
+1036|gang up on
+1037|garbage in, garbage out
+1038|gas and air
+1039|get a charge out of
+1040|get a grip
+1041|get a kick out of
+1042|get a leg up
+1043|get a move on
+1044|get a rise out of
+1045|get a room
+1046|get ahead of yourself
+1047|get amongst it
+1048|get away with
+1049|get back at
+1050|get bent out of shape
+1051|get blood out of a stone
+1052|get down to business
+1053|get in the boat and row
+1054|get in the way
+1055|get into the act
+1056|get into the wrong hands
+1057|get it how one lives
+1058|get it on
+1059|get off lightly
+1060|get off someone's back
+1061|get off the ground
+1062|get off your chest
+1063|get off your high horse
+1064|get on like a house on fire
+1065|get on someone's nerves
+1066|get on the end of
+1067|get on the stick
+1068|get out of Dodge
+1069|get out of here
+1070|get out of someone's hair
+1071|get out while the getting's good
+1072|get outta here
+1073|get over yourself
+1074|get past yourself
+1075|get rid of
+1076|get some air
+1077|get someone's back up
+1078|get someone's goat
+1079|get something over with
+1080|get taken in
+1081|get the ball rolling
+1082|get the better of
+1083|get the boot
+1084|get the chop
+1085|get the drift
+1086|get the goods on
+1087|get the hang of
+1088|get the memo
+1089|get the point
+1090|get the show on the road
+1091|get the word out
+1092|get thee behind me
+1093|get through your head
+1094|get to first base
+1095|get to the bottom of
+1096|get to the fireworks factory
+1097|get to the point
+1098|get to your feet
+1099|get under someone's skin
+1100|get up the yard
+1101|get up with the chickens
+1102|get what's coming to one
+1103|get wind of
+1104|get with the program
+1105|get with the times
+1106|get your act together
+1107|get your claws into
+1108|get your claws out
+1109|get your feet wet
+1110|get your fill
+1111|get your finger out
+1112|get your foot in the door
+1113|get your freak on
+1114|get your hands dirty
+1115|get your hopes up
+1116|get your juices flowing
+1117|get your marching orders
+1118|get your shine box
+1119|get your way
+1120|get your wires crossed
+1121|ghost at the feast
+1122|ghost from your past
+1123|gift that keeps on giving
+1124|gimme a five
+1125|give a good account of yourself
+1126|give a man a fish
+1127|give and take
+1128|give as good as one gets
+1129|give away the farm
+1130|give away the store
+1131|give it your best shot
+1132|give me a break
+1133|give someone a bloody nose
+1134|give someone a break
+1135|give someone a hand
+1136|give someone a hard time
+1137|give someone a piece of your mind
+1138|give someone a ring
+1139|give someone enough rope
+1140|give someone grief
+1141|give someone Hail Columbia
+1142|give someone the brush-off
+1143|give someone the chair
+1144|give someone the cold shoulder
+1145|give someone the creeps
+1146|give someone the eye
+1147|give someone the slip
+1148|give someone their head
+1149|give someone what for
+1150|give someone what-for
+1151|give something a go
+1152|give something a miss
+1153|give something a try
+1154|give the axe
+1155|give the lie
+1156|give the lie to
+1157|give the royal treatment
+1158|give the time of day
+1159|give them an inch and they'll take a mile
+1160|give up the ghost
+1161|give what for
+1162|give your all
+1163|give your head a shake
+1164|give yourself airs
+1165|gloves are off
+1166|go a long way
+1167|go against the grain
+1168|go all out
+1169|go all the way
+1170|go along for the ride
+1171|go along to get along
+1172|go along with
+1173|go along with the gag
+1174|go around the houses
+1175|go back in time
+1176|go back to the drawing board
+1177|go big or go home
+1178|go by the board
+1179|go down in flames
+1180|go down like a lead balloon
+1181|go down that road
+1182|go down the road
+1183|go down the toilet
+1184|go down the wrong way
+1185|go fly a kite
+1186|go for a song
+1187|go for broke
+1188|go for it
+1189|go for the gold
+1190|go from strength to strength
+1191|go from zero to hero
+1192|go hard or go home
+1193|go in one ear and out the other
+1194|go in with
+1195|go into your shell
+1196|go like a dream
+1197|go nowhere fast
+1198|go off at score
+1199|go off into the weeds
+1200|go out like a light
+1201|go out of your way
+1202|go out with a bang
+1203|go over like a lead balloon
+1204|go over someone's head
+1205|go round in circles
+1206|go so far as
+1207|go the distance
+1208|go the extra mile
+1209|go the way of
+1210|go the way of the dinosaurs
+1211|go the whole hog
+1212|go through the mill
+1213|go through the motions
+1214|go through with
+1215|go to great lengths
+1216|go to ground
+1217|go to sea
+1218|go to sleep
+1219|go to someone's head
+1220|go to the dogs
+1221|go to the ends of the earth
+1222|go to the mat
+1223|go to the wall
+1224|go to town
+1225|go to work
+1226|go too far
+1227|go up in flames
+1228|go with the flow
+1229|go without saying
+1230|good as your word
+1231|good enough for jazz
+1232|good enough to eat
+1233|good fences make good neighbors
+1234|good head on your shoulders
+1235|good things come to those who wait
+1236|gorilla in the room
+1237|got it going on
+1238|grab and go
+1239|grapes of wrath
+1240|grasp all, lose all
+1241|grease someone's palm
+1242|grease the wheels
+1243|great haste makes great waste
+1244|great minds think alike
+1245|greatest thing since sliced bread
+1246|green with envy
+1247|grin and bear it
+1248|grin like a Cheshire cat
+1249|grind your gears
+1250|grit your teeth
+1251|ground ball with eyes
+1252|grow out of
+1253|guilty as sin
+1254|hale and hearty
+1255|half a loaf is better than none
+1256|half a mind
+1257|ham it up
+1258|hand in glove
+1259|hand over fist
+1260|hand someone their hat
+1261|hand someone their head
+1262|handle with kid gloves
+1263|handsome is as handsome does
+1264|hang a leg
+1265|hang a Louie
+1266|hang a Ralph
+1267|hang by a thread
+1268|hang in the balance
+1269|hang on every word
+1270|hang out to dry
+1271|hang the moon
+1272|hang up your boots
+1273|hang up your hat
+1274|hang your hat
+1275|happily ever after
+1276|happy as a pig in mud
+1277|happy as a prince
+1278|happy as Larry
+1279|hard as iron
+1280|hard as nails
+1281|hard nut to crack
+1282|hard of hearing
+1283|hard on the eyes
+1284|harp on one string
+1285|haste makes waste
+1286|hat in hand
+1287|hate someone's guts
+1288|haters gonna hate
+1289|have a ball
+1290|have a bone to pick
+1291|have a crack at
+1292|have a finger in
+1293|have a fit
+1294|have a good one
+1295|have a good time
+1296|have a handle on
+1297|have a head for
+1298|have a heart
+1299|have a mind of your own
+1300|have a mountain to climb
+1301|have a quiet word
+1302|have a say
+1303|have a seat
+1304|have a stab
+1305|have a tiger by the tail
+1306|have a way with
+1307|have a whale of a time
+1308|have a word
+1309|have a word in someone's ear
+1310|have an easy time of it
+1311|have an eye for
+1312|have another think coming
+1313|have been around
+1314|have blood on your hands
+1315|have done with
+1316|have eyes bigger than your stomach
+1317|have eyes in the back of your head
+1318|have had it
+1319|have had it up to here
+1320|have in mind
+1321|have it coming
+1322|have it going on
+1323|have it large
+1324|have it made
+1325|have it your way
+1326|have no time for
+1327|have one foot on a banana peel
+1328|have other fish to fry
+1329|have second thoughts
+1330|have seen this movie
+1331|have seen your day
+1332|have someone by the short hairs
+1333|have someone on toast
+1334|have someone's back
+1335|have someone's head
+1336|have someone's hide
+1337|have someone's number
+1338|have the blues
+1339|have the floor
+1340|have the last laugh
+1341|have the tiger by the tail
+1342|have the wolf by the ear
+1343|have the world by the tail
+1344|have time on your side
+1345|have truck with
+1346|have your act together
+1347|have your cake and eat it too
+1348|have your ducks in a row
+1349|have your fingers in many pies
+1350|have your hand out
+1351|have your hands full
+1352|have your hands tied
+1353|have your heart in the right place
+1354|have your mind about one
+1355|have your name on
+1356|have your name taken
+1357|have your number on it
+1358|have your way
+1359|have your wits about one
+1360|have your work cut out for one
+1361|hazard a guess
+1362|he who digs a pit for others falls in himself
+1363|he who laughs last laughs best
+1364|head and shoulders
+1365|head for the hills
+1366|head of steam
+1367|head to toe
+1368|heads or tails
+1369|heads will roll
+1370|hear the end of it
+1371|hear the grass grow
+1372|heart of glass
+1373|heart of gold
+1374|heart of hearts
+1375|heart to heart
+1376|hearts and flowers
+1377|hearty as a buck
+1378|hedge your bets
+1379|here goes nothing
+1380|here to stay
+1381|here we go again
+1382|here you are
+1383|hidden in plain sight
+1384|hide in plain sight
+1385|hide nor hair
+1386|high and dry
+1387|high and low
+1388|high and mighty
+1389|high as a kite
+1390|high on the hog
+1391|higher than a kite
+1392|history repeats itself
+1393|hit it big
+1394|hit it up
+1395|hit one out of the ballpark
+1396|hit rock bottom
+1397|hit someone for six
+1398|hit the big time
+1399|hit the bricks
+1400|hit the fan
+1401|hit the gas
+1402|hit the ground running
+1403|hit the high notes
+1404|hit the jackpot
+1405|hit the nail on the head
+1406|hit the pavement
+1407|hit the road
+1408|hit the rocks
+1409|hit the roof
+1410|hit the shelves
+1411|hit the spot
+1412|hit the wall
+1413|hitch your wagon to a star
+1414|hive of activity
+1415|hold a grudge
+1416|hold onto your hat
+1417|hold over someone's head
+1418|hold someone's feet to the fire
+1419|hold that thought
+1420|hold the cards
+1421|hold the line
+1422|hold the phone
+1423|hold the purse strings
+1424|hold the reins
+1425|hold up your end
+1426|hold your breath
+1427|hold your fire
+1428|hold your head high
+1429|hold your horses
+1430|hold your liquor
+1431|hold your nerve
+1432|hold your own
+1433|hold your peace
+1434|hold your tongue
+1435|hold your water
+1436|hole in one
+1437|home away from home
+1438|home is where the heart is
+1439|home is where you hang your hat
+1440|home sweet home
+1441|honesty is the best policy
+1442|honor in the breach
+1443|hope against hope
+1444|hope springs eternal
+1445|horse and rabbit stew
+1446|horse of a different color
+1447|hot and bothered
+1448|hot and cold
+1449|hot and heavy
+1450|hot as fire
+1451|hot off the presses
+1452|hot on someone's heels
+1453|hot under the collar
+1454|hotter than a pistol
+1455|house cooling party
+1456|house of cards
+1457|house of ill fame
+1458|how goes it
+1459|how's the weather
+1460|hugs and kisses
+1461|hunger is the best sauce
+1462|hunger is the best spice
+1463|hungry as a hog
+1464|hungry like the wolf
+1465|hunt where the ducks are
+1466|hurt a fly
+1467|hurt someone's feelings
+1468|I can tell you
+1469|I can't hear you over the sound of
+1470|I could eat a horse
+1471|I don't fancy yours
+1472|I just work here
+1473|I rest my case
+1474|I see, said the blind man
+1475|I'll be a monkey's uncle
+1476|I'll be bound
+1477|icing on the cake
+1478|if at first you don't succeed
+1479|if at first you don't succeed, try try again
+1480|if I'm honest
+1481|if it ain't broke, don't fix it
+1482|if it looks like a duck
+1483|if it's all the same
+1484|if need be
+1485|if needs be
+1486|if nothing else
+1487|if pigs had wings
+1488|if pigs had wings, they would fly
+1489|if the mountain won't come to Muhammad
+1490|if the shoe fits
+1491|if the shoe fits, wear it
+1492|if you can't beat them, join them
+1493|if you want a thing done well, do it yourself
+1494|ignorance is bliss
+1495|ignore all rules
+1496|improve the occasion
+1497|in a bake
+1498|in a bind
+1499|in a flash
+1500|in a heartbeat
+1501|in a league of your own
+1502|in a nutshell
+1503|in a pickle
+1504|in a pig's eye
+1505|in a pinch
+1506|in a state
+1507|in a walk
+1508|in all honesty
+1509|in any case
+1510|in any event
+1511|in any way, shape, or form
+1512|in at the deep end
+1513|in bad odor
+1514|in cold blood
+1515|in for an inch, in for a mile
+1516|in for it
+1517|in front of your nose
+1518|in full force
+1519|in full gear
+1520|in high gear
+1521|in hot pursuit
+1522|in living memory
+1523|in no small measure
+1524|in no time
+1525|in no uncertain terms
+1526|in no way, shape, or form
+1527|in nothing flat
+1528|in other words
+1529|in plain sight
+1530|in plain view
+1531|in rare form
+1532|in recent memory
+1533|in safe hands
+1534|in short trousers
+1535|in someone's face
+1536|in someone's shoes
+1537|in the act
+1538|in the air
+1539|in the bag
+1540|in the black
+1541|in the blink of an eye
+1542|in the books
+1543|in the can
+1544|in the cards
+1545|in the clear
+1546|in the dark
+1547|in the dock
+1548|in the driver's seat
+1549|in the fast lane
+1550|in the final analysis
+1551|in the first place
+1552|in the flower of your youth
+1553|in the front row
+1554|in the game
+1555|in the here and now
+1556|in the hole
+1557|in the hopper
+1558|in the hospital
+1559|in the hot seat
+1560|in the interest of justice
+1561|in the know
+1562|in the land of the blind, the one-eyed man is king
+1563|in the lead
+1564|in the least
+1565|in the long run
+1566|in the long term
+1567|in the making
+1568|in the money
+1569|in the nick of time
+1570|in the pink of health
+1571|in the post
+1572|in the raw
+1573|in the red
+1574|in the running
+1575|in the same boat
+1576|in the same breath
+1577|in the short run
+1578|in the soup
+1579|in the swim
+1580|in the tank
+1581|in the thick of it
+1582|in the toilet
+1583|in the way
+1584|in the wind
+1585|in the wink of an eye
+1586|in the works
+1587|in the world
+1588|in the worst way
+1589|in the wrong place at the wrong time
+1590|in the zone
+1591|in this day and age
+1592|in too deep
+1593|in unity, there is strength
+1594|in with a chance
+1595|in words of one syllable
+1596|in your dreams
+1597|in your face
+1598|in your head
+1599|in your right mind
+1600|inch by inch
+1601|innocent as the babe unborn
+1602|innocent as the child unborn
+1603|ins and outs
+1604|inside the box
+1605|into thin air
+1606|it ain't over 'til the fat lady sings
+1607|it can't be helped
+1608|it is a wise child that knows his own father
+1609|it is what it is
+1610|it pays to advertise
+1611|it takes a heap of living to make a house a home
+1612|it takes all kinds
+1613|it takes all kinds to make a world
+1614|it takes two to make a quarrel
+1615|it takes two to tango
+1616|it's a long road that has no turning
+1617|it's about time
+1618|it's all fun and games until someone loses an eye
+1619|it's all good
+1620|it's all Greek to me
+1621|it's an ill wind
+1622|it's an ill wind that blows nobody any good
+1623|it's better to ask forgiveness than permission
+1624|it's never too late to mend
+1625|it's not even funny
+1626|it's not the whistle that pulls the train
+1627|it's not what you know but who you know
+1628|it's someone's funeral
+1629|it's the thought that counts
+1630|itch the ditch
+1631|itchy trigger finger
+1632|jack of all trades
+1633|jack of all trades, master of none
+1634|Jedi mind trick
+1635|jill of all trades
+1636|John Q. Public
+1637|join the club
+1638|joined at the hip
+1639|judge not, that ye be not judged
+1640|jump at the chance
+1641|jump before you is pushed
+1642|jump down someone's throat
+1643|jump for joy
+1644|jump in your skin
+1645|jump the queue
+1646|jump the shark
+1647|jump through hoops
+1648|jump to conclusions
+1649|jury is out
+1650|just a minute
+1651|just a second
+1652|just like that
+1653|just the same
+1654|justice delayed is justice denied
+1655|justice is blind
+1656|keen as mustard
+1657|keep a civil tongue in your head
+1658|keep a close watch
+1659|keep a cool head
+1660|keep a lid on
+1661|keep a low profile
+1662|keep a weather eye open
+1663|keep an eye on
+1664|keep an eye open
+1665|keep an eye out
+1666|keep an eye peeled
+1667|keep it real
+1668|keep it together
+1669|keep it up
+1670|keep someone company
+1671|keep someone in the loop
+1672|keep someone on ice
+1673|keep someone on their toes
+1674|keep someone posted
+1675|keep tabs on
+1676|keep the ball rolling
+1677|keep the home fires burning
+1678|keep the peace
+1679|keep the wolf from the door
+1680|keep up appearances
+1681|keep your cards close to your chest
+1682|keep your chin up
+1683|keep your cool
+1684|keep your eye on the ball
+1685|keep your eyes peeled
+1686|keep your fingers crossed
+1687|keep your friends close, and your enemies closer
+1688|keep your head
+1689|keep your head above water
+1690|keep your head down
+1691|keep your lips sealed
+1692|keep your mouth shut
+1693|keep your nose clean
+1694|keep your options open
+1695|keep your pants on
+1696|keep your powder dry
+1697|kernel of truth
+1698|kettle of fish
+1699|keys to the kingdom
+1700|kick at the can
+1701|kick in the teeth
+1702|kick like a mule
+1703|kick some tires
+1704|kick someone when they are down
+1705|kick the bucket
+1706|kick the can down the road
+1707|kick the habit
+1708|kick the tires
+1709|kick to the curb
+1710|kick up a fuss
+1711|kick up your heels
+1712|kick your heels
+1713|kicks and giggles
+1714|kids will be kids
+1715|king of beasts
+1716|king of the hill
+1717|knee-deep in the Big Muddy
+1718|knock for a loop
+1719|knock it off
+1720|knock on wood
+1721|knock out of the box
+1722|knock some sense into
+1723|knock someone over with a feather
+1724|knock someone's block off
+1725|knock someone's socks off
+1726|knock yourself out
+1727|know beans about
+1728|know every trick in the book
+1729|know how many beans make five
+1730|know inside and out
+1731|know like a book
+1732|know like the back of your hand
+1733|know someone from Adam
+1734|know the score
+1735|know what is what
+1736|know which end is up
+1737|know your own mind
+1738|knowledge is power
+1739|labor of love
+1740|lady or tiger
+1741|land on your feet
+1742|land the plane
+1743|lap of luxury
+1744|large and in charge
+1745|larger than life
+1746|last burst of fire
+1747|last thing one needs
+1748|late to the party
+1749|laugh a minute
+1750|laugh all the way to the bank
+1751|laugh in your sleeve
+1752|laugh out of court
+1753|laugh your head off
+1754|laughter is the best medicine
+1755|lay a finger on
+1756|lay an egg
+1757|lay down the marker
+1758|lay eyes on
+1759|lay hands on
+1760|lay it on thick
+1761|lay of the land
+1762|lay on the line
+1763|lead by the nose
+1764|lead someone up the garden path
+1765|lead the line
+1766|lead up to
+1767|lead with your chin
+1768|leap to mind
+1769|leaps and bounds
+1770|leave a sour taste in your mouth
+1771|leave it at that
+1772|leave someone holding the baby
+1773|leave someone out in the cold
+1774|leave the nest
+1775|leave to the imagination
+1776|leaves of three, let it be
+1777|legend in your own lunchtime
+1778|lend an ear
+1779|lend itself to
+1780|less is more
+1781|lesser of two evils
+1782|let a thousand flowers bloom
+1783|let it be
+1784|let nature take its course
+1785|let sleeping dogs lie
+1786|let someone down gently
+1787|let someone go
+1788|let someone have it
+1789|let something slip
+1790|let the buyer beware
+1791|let the cat out of the bag
+1792|let the chips fall where they may
+1793|let the grass grow under your feet
+1794|let the perfect be the enemy of the good
+1795|let well alone
+1796|let your hair down
+1797|let yourself go
+1798|let's get the party started
+1799|let's not and say we did
+1800|letters after your name
+1801|licence to print money
+1802|lick and a promise
+1803|lick into shape
+1804|lick the pants off
+1805|lick your chops
+1806|lick your wounds
+1807|lie ill in your mouth
+1808|lie in wait
+1809|lie through your teeth
+1810|life is like a box of chocolates
+1811|life is too short
+1812|life of its own
+1813|life of the party
+1814|lift someone's spirits
+1815|light a fire under
+1816|light as a feather
+1817|light at the end of the tunnel
+1818|lighten someone's purse
+1819|lightning in a bottle
+1820|lightning never strikes twice in the same place
+1821|like a bear with a sore head
+1822|like a bull at a gate
+1823|like a bull in a china shop
+1824|like a bump on a log
+1825|like a cat on a hot tin roof
+1826|like a charm
+1827|like a chicken on a June bug
+1828|like a dog with a bone
+1829|like a dose of salts
+1830|like a duck takes to water
+1831|like a hawk
+1832|like a kid in a candy store
+1833|like a knife through butter
+1834|like a lamb to the slaughter
+1835|like a man
+1836|like a million bucks
+1837|like a million dollars
+1838|like a moth to the flame
+1839|like a phoenix from the ashes
+1840|like a stuck pig
+1841|like a ton of bricks
+1842|like father, like son
+1843|like feeding time at the zoo
+1844|like it or lump it
+1845|like it's going out of style
+1846|like mother, like daughter
+1847|like nobody's business
+1848|like one needs a hole in the head
+1849|like one owns the place
+1850|like peas and carrots
+1851|like rats from a sinking ship
+1852|like riding a bike
+1853|like taking candy from a baby
+1854|like talking to a wall
+1855|like the cat that got the cream
+1856|like the wind
+1857|like two peas in a pod
+1858|like water off a duck's back
+1859|like white on rice
+1860|like your life depended on it
+1861|line in the sand
+1862|line your pockets
+1863|little pitchers have big ears
+1864|little strokes fell great oaks
+1865|live a lie
+1866|live and let live
+1867|live beyond your means
+1868|live in sin
+1869|live it up
+1870|live like a king
+1871|live on the edge
+1872|live over the brush
+1873|live paycheck to paycheck
+1874|live the dream
+1875|loaded for bear
+1876|location, location, location
+1877|long absent, soon forgotten
+1878|long arm of the law
+1879|long as your arm
+1880|long in the tooth
+1881|long story short
+1882|long time no hear
+1883|long time no see
+1884|long ways, long lies
+1885|look before one leaps
+1886|look down on
+1887|look down your nose
+1888|look for a dog to kick
+1889|look forward to
+1890|look on the bright side
+1891|look out for number one
+1892|look the other way
+1893|look the part
+1894|look up to
+1895|look what the cat's dragged in
+1896|loose as a goose
+1897|loose lips sink ships
+1898|loosen the apron strings
+1899|loosen the purse strings
+1900|lose sight of
+1901|lose your cool
+1902|lose your head
+1903|lose your mind
+1904|lose your shirt
+1905|lose your temper
+1906|lose your touch
+1907|loss of face
+1908|lost in the shuffle
+1909|lost in translation
+1910|love at first sight
+1911|love is blind
+1912|love of your life
+1913|love the sinner, hate the sin
+1914|lower than a snake's belly
+1915|lower the boom
+1916|luck of the draw
+1917|mad as a bear with a sore head
+1918|mad as a March hare
+1919|made for each other
+1920|made in China
+1921|made in the shade
+1922|mail it in
+1923|make a better door than a window
+1924|make a big thing out of
+1925|make a break for it
+1926|make a career of
+1927|make a clean breast
+1928|make a difference
+1929|make a fist of
+1930|make a go of
+1931|make a light
+1932|make a meal of
+1933|make a monkey out of
+1934|make a name for yourself
+1935|make a night of it
+1936|make a noise in the world
+1937|make a pig of yourself
+1938|make a point
+1939|make a run for it
+1940|make a scene
+1941|make a silk purse of a sow's ear
+1942|make a spectacle of yourself
+1943|make a splash
+1944|make a stick for your own back
+1945|make a virtue of necessity
+1946|make all the difference
+1947|make an appearance
+1948|make an example of
+1949|make beautiful music together
+1950|make bricks without straw
+1951|make ends meet
+1952|make fun of
+1953|make game of
+1954|make good on
+1955|make haste slowly
+1956|make hay while the sun shines
+1957|make head or tail of
+1958|make heavy going of
+1959|make heavy weather
+1960|make it do or do without
+1961|make it rain
+1962|make it up as one goes along
+1963|make it up to
+1964|make light of
+1965|make light work of
+1966|make like a banana and split
+1967|make like a tree and leave
+1968|make matters worse
+1969|make no bones about
+1970|make out like a bandit
+1971|make quick work of
+1972|make short work of
+1973|make someone's blood boil
+1974|make someone's day
+1975|make someone's jaw drop
+1976|make someone's skin crawl
+1977|make someone's teeth itch
+1978|make something of yourself
+1979|make the cut
+1980|make the grade
+1981|make the most of
+1982|make the world go around
+1983|make tracks for
+1984|make up the numbers
+1985|make up your mind
+1986|make your bow
+1987|make your mark
+1988|make your way
+1989|make yourself at home
+1990|man about town
+1991|man among men
+1992|man is a wolf to man
+1993|man of few words
+1994|man of parts
+1995|man of the hour
+1996|man of the people
+1997|man on the street
+1998|man the fort
+1999|many hands make light work
+2000|many happy returns
+2001|march to the beat of a different drum
+2002|mark my words
+2003|marry in haste, repent at leisure
+2004|Master of the Universe
+2005|matter of course
+2006|matter of time
+2007|may as well
+2008|may the Force be with you
+2009|may the Force not be with you
+2010|mean the world to
+2011|measure swords with
+2012|measure twice and cut once
+2013|meat on your bones
+2014|meeting of the minds
+2015|melt in the mouth
+2016|mend your ways
+2017|middle of nowhere
+2018|middle of the road
+2019|might as well
+2020|might makes right
+2021|Miller of Dee
+2022|mind like a steel trap
+2023|mind the store
+2024|mind your language
+2025|mind your own business
+2026|mind your ps and qs
+2027|misery loves company
+2028|miss the memo
+2029|mix apples and oranges
+2030|mix it up
+2031|mocking is catching
+2032|moment in the sun
+2033|moment of truth
+2034|money can't buy happiness
+2035|money for jam
+2036|money for old rope
+2037|money is the root of all evil
+2038|month of Sundays
+2039|moral high ground
+2040|moral low ground
+2041|more haste, less speed
+2042|more often than not
+2043|more than meets the eye
+2044|more's the pity
+2045|mother of all
+2046|mouth of a sailor
+2047|move the needle
+2048|move through the gears
+2049|move your body
+2050|muddy the waters
+2051|mum's the word
+2052|murder will out
+2053|music to someone's ears
+2054|my way or the highway
+2055|name and shame
+2056|name of the game
+2057|name your poison
+2058|nature of the beast
+2059|nearest and dearest
+2060|neat and tidy
+2061|necessity is the mother of invention
+2062|necessity knows no law
+2063|neck and neck
+2064|neck of the woods
+2065|needless to say
+2066|neither here nor there
+2067|nerves of steel
+2068|nervous as a cat
+2069|never change a running system
+2070|never fight a land war in Asia
+2071|never in a million years
+2072|never in a month of Sundays
+2073|never put off until tomorrow what you can do today
+2074|never the twain shall meet
+2075|never you mind
+2076|new kid on the block
+2077|next thing one knows
+2078|nice as pie
+2079|nice guys finish last
+2080|nickel and dime
+2081|nine times out of ten
+2082|nip and tuck
+2083|nip in the bud
+2084|Nixon in China
+2085|no bones about it
+2086|no bucks, no Buck Rogers
+2087|no flies on
+2088|no great shakes
+2089|no guts, no glory
+2090|no hard feelings
+2091|no harm, no foul
+2092|no horse in this race
+2093|no love lost
+2094|no man is an island
+2095|no news is good news
+2096|no pain, no gain
+2097|no plan survives contact with the enemy
+2098|no prize for guessing
+2099|no rest for the weary
+2100|no rest for the wicked
+2101|no rose without a thorn
+2102|no skin off your back
+2103|no skin off your nose
+2104|no strings attached
+2105|no time like the present
+2106|no two ways about it
+2107|no you is born a master
+2108|none of someone's business
+2109|none the wiser
+2110|nose out of joint
+2111|not a chance
+2112|not a minute too soon
+2113|not a pretty sight
+2114|not as black as you is painted
+2115|not as green as you is cabbage-looking
+2116|not be able to hit the broad side of a barn
+2117|not by any means
+2118|not do someone any favors
+2119|not for the world
+2120|not half bad
+2121|not have a leg to stand on
+2122|not in Kansas anymore
+2123|not in the least
+2124|not in the slightest
+2125|not invented here
+2126|not know what hit one
+2127|not know whether you is coming or going
+2128|not know which way to turn
+2129|not know you is born
+2130|not leave your thoughts
+2131|not long for this world
+2132|not much of anything
+2133|not on your life
+2134|not see someone for dust
+2135|not so fast
+2136|not the end of the world
+2137|not to put too fine a point on it
+2138|not touch with a ten-foot pole
+2139|not win for losing
+2140|not worth a Continental
+2141|not worth a dime
+2142|not worth a plug nickel
+2143|not worth a whistle
+2144|not worth writing home about
+2145|not your father's
+2146|not your first rodeo
+2147|nothing for it
+2148|nothing succeeds like success
+2149|nothing to it
+2150|nothing to write home about
+2151|now or never
+2152|now you mention it
+2153|now you're cooking
+2154|now you're talking
+2155|nowhere to be found
+2156|null and void
+2157|nuts and bolts
+2158|odd and curious
+2159|odds and ends
+2160|of a kind
+2161|of a piece
+2162|of all people
+2163|of all things
+2164|of one mind
+2165|of the same stripe
+2166|of two minds
+2167|off and running
+2168|off like a prom dress
+2169|off the back foot
+2170|off the bat
+2171|off the beaten path
+2172|off the beaten track
+2173|off the deep end
+2174|off the grid
+2175|off the hook
+2176|off the radar
+2177|off the rails
+2178|off the reservation
+2179|off the top of your head
+2180|off the wagon
+2181|off to the races
+2182|off your feed
+2183|off your game
+2184|off your own bat
+2185|off your tree
+2186|off your trolley
+2187|offer you can't refuse
+2188|offer your condolences
+2189|oh dark hundred
+2190|oh dark thirty
+2191|oil and water
+2192|oil and water don't mix
+2193|old as the hills
+2194|old as time
+2195|old head on young shoulders
+2196|old sins have long shadows
+2197|older than dirt
+2198|on a dime
+2199|on a first-name basis
+2200|on a full stomach
+2201|on a kick
+2202|on a losing wicket
+2203|on a regular basis
+2204|on a tear
+2205|on an irregular basis
+2206|on and off
+2207|on cloud nine
+2208|on good terms
+2209|on in years
+2210|on its merits
+2211|on pins and needles
+2212|on second thought
+2213|on someone's hands
+2214|on someone's mind
+2215|on talking terms
+2216|on the back burner
+2217|on the back foot
+2218|on the ball
+2219|on the brain
+2220|on the bubble
+2221|on the button
+2222|on the cards
+2223|on the clock
+2224|on the cuff
+2225|on the cutting room floor
+2226|on the dot
+2227|on the double
+2228|on the down-low
+2229|on the edge of your seat
+2230|on the face of
+2231|on the face of it
+2232|on the flip side
+2233|on the fly
+2234|on the front foot
+2235|on the go
+2236|on the gripping hand
+2237|on the high rope
+2238|on the hook
+2239|on the horn
+2240|on the horns of a dilemma
+2241|on the Internet, nobody knows you're a dog
+2242|on the level
+2243|on the loose
+2244|on the mark
+2245|on the money
+2246|on the move
+2247|on the nose
+2248|on the one hand
+2249|on the other hand
+2250|on the outs
+2251|on the outside, looking in
+2252|on the pill
+2253|on the plus side
+2254|on the Q.T.
+2255|on the radar
+2256|on the rampage
+2257|on the receiving end
+2258|on the rise
+2259|on the run
+2260|on the same page
+2261|on the same wavelength
+2262|on the shelf
+2263|on the side of the angels
+2264|on the sly
+2265|on the spectrum
+2266|on the spot
+2267|on the square
+2268|on the street
+2269|on the table
+2270|on the toss of a coin
+2271|on the up
+2272|on the way
+2273|on the whole
+2274|on thin ice
+2275|on top of the world
+2276|on your bill
+2277|on your feet
+2278|on your high horse
+2279|on your last legs
+2280|on your mind
+2281|on your toes
+2282|on your watch
+2283|once a man, twice a child
+2284|once and for all
+2285|once bitten, twice shy
+2286|once in a blue moon
+2287|once in a while
+2288|once or twice
+2289|one after another
+2290|one and only
+2291|one big happy family
+2292|one brick short of a full load
+2293|one could do it in your sleep
+2294|one could hear a pin drop
+2295|one good turn deserves another
+2296|one in the eye for
+2297|one man and his dog
+2298|one man's meat is another man's poison
+2299|one man's trash is another man's treasure
+2300|one may as well hang for a sheep as a lamb
+2301|one nail drives out another
+2302|one of a kind
+2303|one of those things
+2304|one small step for man, one giant leap for mankind
+2305|one step ahead
+2306|one step forward, two steps back
+2307|one swallow does not a summer make
+2308|one thing led to another
+2309|one too many
+2310|only fools and horses work
+2311|only game in town
+2312|only Nixon could go to China
+2313|onwards and upwards
+2314|open someone's eyes
+2315|open the batting
+2316|opening of an envelope
+2317|opportunity knocks at every man's door
+2318|opportunity seldom knocks twice
+2319|or words to that effect
+2320|original as sin
+2321|other days, other ways
+2322|other fish in the sea
+2323|out and about
+2324|out like a light
+2325|out of a nightmare
+2326|out of bounds
+2327|out of central casting
+2328|out of character
+2329|out of date
+2330|out of fix
+2331|out of gas
+2332|out of house and home
+2333|out of line
+2334|out of luck
+2335|out of nowhere
+2336|out of order
+2337|out of place
+2338|out of pocket
+2339|out of proportion
+2340|out of season
+2341|out of shape
+2342|out of sight, out of mind
+2343|out of someone's way
+2344|out of sorts
+2345|out of the blue
+2346|out of the frying pan, into the fire
+2347|out of the loop
+2348|out of the mouths of babes
+2349|out of the ordinary
+2350|out of the question
+2351|out of the running
+2352|out of the way
+2353|out of the woods
+2354|out of thin air
+2355|out of this world
+2356|out of touch
+2357|out of whack
+2358|out of your box
+2359|out of your depth
+2360|out of your element
+2361|out of your league
+2362|out of your mind
+2363|out on a limb
+2364|out on your feet
+2365|out the window
+2366|out to lunch
+2367|outside the box
+2368|over a barrel
+2369|over and out
+2370|over and over again
+2371|over nine thousand
+2372|over the hill
+2373|over the hills and far away
+2374|over the line
+2375|over the moon
+2376|over the top
+2377|over your head
+2378|ox is in the ditch
+2379|pack of lies
+2380|paddle your own canoe
+2381|pain in the neck
+2382|paint the town red
+2383|paint the wagon
+2384|paint with a broad brush
+2385|paint yourself into a corner
+2386|pale in comparison
+2387|par for the course
+2388|parade passed someone by
+2389|paradise on earth
+2390|pardon my French
+2391|park the bus
+2392|parting of the ways
+2393|party in your mouth
+2394|pass the buck
+2395|pass the hat
+2396|pat on the back
+2397|patience is a virtue
+2398|patience of Job
+2399|pay a visit
+2400|pay off old scores
+2401|pay the bills
+2402|pay the freight
+2403|pay the penalty
+2404|pay the piper
+2405|pay the price
+2406|pay through the nose
+2407|pay your dues
+2408|peace of mind
+2409|peaches and cream
+2410|pearl of wisdom
+2411|pearls before swine
+2412|pedal to the metal
+2413|penny for your thoughts
+2414|penny wise and pound foolish
+2415|perfect is the enemy of good
+2416|phony as a three-dollar bill
+2417|pick a fight
+2418|pick of the litter
+2419|pick on someone your own size
+2420|pick someone's brain
+2421|pick up on
+2422|pick up stitches
+2423|pick up the pieces
+2424|pick up the tab
+2425|pick up what someone is putting down
+2426|pick your battles
+2427|pick your nose
+2428|pie in the sky
+2429|piece of cake
+2430|piece of the action
+2431|piece of the pie
+2432|pig in a poke
+2433|pigs might fly
+2434|pill in the pocket
+2435|pip to the post
+2436|place of business
+2437|place to be
+2438|plain as day
+2439|plant a seed
+2440|play a part
+2441|play both sides against the middle
+2442|play by ear
+2443|play fast and loose
+2444|play first fiddle
+2445|play for love
+2446|play for time
+2447|play hard to get
+2448|play it cool
+2449|play it straight
+2450|play on words
+2451|play one against another
+2452|play second fiddle
+2453|play someone like a fiddle
+2454|play someone like a violin
+2455|play the angles
+2456|play the field
+2457|play the fool
+2458|play the hand you is dealt
+2459|play the same tape
+2460|play to the gallery
+2461|play to win
+2462|play well with others
+2463|play with a full deck
+2464|play with fire
+2465|play with house money
+2466|play your cards right
+2467|poetry in motion
+2468|point the finger at
+2469|poke someone's eye out
+2470|poke the bear
+2471|pony in the barn
+2472|poor as Job
+2473|poor little rich girl
+2474|pop the cherry
+2475|pop the question
+2476|pop your cork
+2477|pound of flesh
+2478|pound the pavement
+2479|pour honey in your ear
+2480|pour oil on troubled waters
+2481|pour your heart out
+2482|power behind the throne
+2483|powers that be
+2484|practice makes perfect
+2485|praise to the skies
+2486|preach to deaf ears
+2487|preach to the choir
+2488|press into service
+2489|press the flesh
+2490|press the panic button
+2491|pressed for time
+2492|pressure makes diamonds
+2493|pretty as a picture
+2494|prevention is better than cure
+2495|price is right
+2496|price of tea in China
+2497|pride comes before a fall
+2498|prime of life
+2499|prime the pump
+2500|prophet of doom
+2501|protest too much
+2502|proud as a peacock
+2503|proud as Punch
+2504|pull a face
+2505|pull a fast one
+2506|pull a rabbit out of a hat
+2507|pull in your horns
+2508|pull out all the stops
+2509|pull out of the fire
+2510|pull out of the hat
+2511|pull someone's leg
+2512|pull the other leg
+2513|pull the rug out from under
+2514|pull the trigger
+2515|pull the wool over someone's eyes
+2516|pull up stakes
+2517|pull your finger out
+2518|pull your socks up
+2519|pull your weight
+2520|pull yourself together
+2521|pulling the plug
+2522|pump someone's tires
+2523|punch above your weight
+2524|punch below your weight
+2525|punch someone's lights out
+2526|pure as the driven snow
+2527|push against an open door
+2528|push the envelope
+2529|push your luck
+2530|put a foot wrong
+2531|put a lid on it
+2532|put a stop to
+2533|put all your eggs in one basket
+2534|put an end to
+2535|put butter on your bread
+2536|put down for
+2537|put down roots
+2538|put food on the table
+2539|put hair on someone's chest
+2540|put in the ground
+2541|put in with
+2542|put into practice
+2543|put it past
+2544|put it there
+2545|put lipstick on a pig
+2546|put on a brave face
+2547|put on a clinic
+2548|put on a pedestal
+2549|put on the map
+2550|put on the red light
+2551|put on your dancing shoes
+2552|put one foot in front of the other
+2553|put one over
+2554|put one past
+2555|put out a fire
+2556|put pen to paper
+2557|put someone in mind of
+2558|put someone in their place
+2559|put someone on blast
+2560|put someone out of their misery
+2561|put someone's lights out
+2562|put something behind one
+2563|put something into perspective
+2564|put the boot in
+2565|put the bottom rail on top
+2566|put the brakes on
+2567|put the cart before the horse
+2568|put the clock back
+2569|put the clock forward
+2570|put the hammer down
+2571|put the pedal to the metal
+2572|put the plug in the jug
+2573|put the same shoe on every foot
+2574|put the wood in the hole
+2575|put to good use
+2576|put to the sword
+2577|put to the test
+2578|put to use
+2579|put to work
+2580|put two and two together
+2581|put up or shut up
+2582|put up to
+2583|put up with
+2584|put words in someone's mouth
+2585|put your affairs in order
+2586|put your best foot forward
+2587|put your cards on the table
+2588|put your feet up
+2589|put your finger in the dyke
+2590|put your finger on
+2591|put your foot down on
+2592|put your foot in it
+2593|put your foot in your mouth
+2594|put your house in order
+2595|put your mind to it
+2596|put your money where your mouth is
+2597|put your name in the hat
+2598|put your pants on one leg at a time
+2599|put yourself across
+2600|quake in your boots
+2601|queen of beasts
+2602|quick as a flash
+2603|quick off the mark
+2604|quick on the draw
+2605|quick on your feet
+2606|quiet as a grave
+2607|quiet as a mouse
+2608|quite a bit
+2609|race out of the traps
+2610|rack and ruin
+2611|rain cats and dogs
+2612|rain on someone's parade
+2613|rain or shine
+2614|rain stopped play
+2615|raise the bar
+2616|raise the roof
+2617|raise the stakes
+2618|raise your voice
+2619|rank and file
+2620|rare as a four-leaf clover
+2621|rare as hen's teeth
+2622|ray of light
+2623|reach for the sky
+2624|reach for the stars
+2625|read between the lines
+2626|read like a book
+2627|read someone to filth
+2628|read someone's lips
+2629|read someone's mind
+2630|read the room
+2631|ready as Freddy
+2632|ready, fire, aim
+2633|reality distortion field
+2634|reap the harvest
+2635|red face test
+2636|red letter day
+2637|red rag to a bull
+2638|reduce someone to tears
+2639|remain to be seen
+2640|remember like it was yesterday
+2641|render unto Caesar
+2642|render unto Caesar the things which are Caesar's
+2643|rest his soul
+2644|return to form
+2645|returns to scale
+2646|revenge is a dish best served cold
+2647|revolving door syndrome
+2648|rhyme or reason
+2649|ridden hard and put away wet
+2650|riddle me that, Batman
+2651|ride herd on
+2652|ride on a rail
+2653|ride tall in the saddle
+2654|ride the pine
+2655|ride the rails
+2656|ride the wave
+2657|ride your luck
+2658|right as rain
+2659|ring a bell
+2660|ring down the curtain
+2661|ring of truth
+2662|ring off the hook
+2663|ring someone's bell
+2664|ring your bell
+2665|ripe old age
+2666|rise and shine
+2667|rise to the challenge
+2668|rise to the occasion
+2669|risk it for the biscuit
+2670|road to Damascus
+2671|rob Peter to pay Paul
+2672|rob the cradle
+2673|rock the boat
+2674|rod for your back
+2675|roll back the years
+2676|roll in wealth
+2677|roll off the tongue
+2678|roll out the red carpet
+2679|roll up on
+2680|roll up the sidewalks
+2681|roll up your sleeves
+2682|roll your eyes
+2683|roll your own
+2684|rolling in it
+2685|roof over your head
+2686|room for doubt
+2687|rope of sand
+2688|rough and ready
+2689|rough around the edges
+2690|round of applause
+2691|round the bend
+2692|round the clock
+2693|rub it in
+2694|rub off on
+2695|rub salt in someone's wounds
+2696|rub salt in the wound
+2697|rub someone the wrong way
+2698|rub up the wrong way
+2699|rub your hands together
+2700|rue the day
+2701|rule of thumb
+2702|rule the day
+2703|rule the school
+2704|rules are made to be broken
+2705|rules are rules
+2706|run around after
+2707|run around like a chicken with its head cut off
+2708|run around with
+2709|run down the clock
+2710|run for the hills
+2711|run for the roses
+2712|run for your life
+2713|run hot and cold
+2714|run into the ground
+2715|run like a top
+2716|run of play
+2717|run off with
+2718|run on empty
+2719|run out of steam
+2720|run out of town
+2721|run out on
+2722|run out the clock
+2723|run the clock down
+2724|run the rule over
+2725|run the show
+2726|run with scissors
+2727|safe and sound
+2728|safe as houses
+2729|safe in the knowledge
+2730|salt in the wound
+2731|salt of the earth
+2732|same old story
+2733|same, same, but different
+2734|save something for a rainy day
+2735|save the day
+2736|save your breath
+2737|say it all
+2738|say no more
+2739|scare the pants off
+2740|scholar and gentleman
+2741|school of hard knocks
+2742|scrape the bottom of the barrel
+2743|scratch an itch
+2744|scratch beneath the surface
+2745|scratch the surface
+2746|scratch your head
+2747|scratch your own itch
+2748|scream bloody murder
+2749|scream your head off
+2750|seal the deal
+2751|second Tuesday of the week
+2752|see a man about a horse
+2753|see eye to eye
+2754|see past the end of your nose
+2755|see the dark side of the moon
+2756|see the forest for the trees
+2757|see the light
+2758|see the light of day
+2759|see which way the cat jumps
+2760|see you later
+2761|see your way clear to
+2762|seeing is believing
+2763|seek and ye shall find
+2764|seize the day
+2765|sell down the river
+2766|sell like hot cakes
+2767|sell someone a bill of goods
+2768|sell the pass
+2769|sell your soul
+2770|send away for
+2771|send someone packing
+2772|send someone to the showers
+2773|send to Coventry
+2774|send to the glue factory
+2775|sense of craft
+2776|serve someone right
+2777|serve two masters
+2778|set a spell
+2779|set by the ears
+2780|set eyes on
+2781|set for life
+2782|set in motion
+2783|set in stone
+2784|set in your ways
+2785|set of pipes
+2786|set of wheels
+2787|set pulses racing
+2788|set store by
+2789|set the bar
+2790|set the pace
+2791|set the record straight
+2792|set the stage
+2793|set the Thames on fire
+2794|set the wheels in motion
+2795|set the world on fire
+2796|set to work
+2797|set up shop
+2798|set your cap at
+2799|set your hair on fire
+2800|set your heart on
+2801|settle someone's hash
+2802|shake a leg
+2803|shake like a leaf
+2804|shallow brooks are noisy
+2805|shape up or ship out
+2806|share and share alike
+2807|sharp as a tack
+2808|shed a tear
+2809|shed light upon
+2810|ships that pass in the night
+2811|short end of the stick
+2812|short of a length
+2813|short on looks
+2814|shot across the bow
+2815|shot in the dark
+2816|shoulder to cry on
+2817|show a clean pair of heels
+2818|show someone the door
+2819|show the flag
+2820|show who's boss
+2821|show your butt
+2822|show your cards
+2823|show your true colors
+2824|show your true stripes
+2825|shut your face
+2826|shut your mouth
+2827|shut your trap
+2828|sick and tired
+2829|sick as a dog
+2830|sigh of relief
+2831|sight for sore eyes
+2832|sight to behold
+2833|sign of the times
+2834|sign on the dotted line
+2835|silence is golden
+2836|silent as the grave
+2837|sing a different tune
+2838|sing like a bird
+2839|sing the praises of
+2840|sing the same tune
+2841|sink like a stone
+2842|sink or swim
+2843|sit in for
+2844|sit on the fence
+2845|sit on your hands
+2846|six of one, half a dozen of the other
+2847|six of the best
+2848|six ways to Sunday
+2849|skate on thin ice
+2850|skate your lane
+2851|skeleton at the feast
+2852|skeleton in the closet
+2853|skin in the game
+2854|skinny as a rail
+2855|skip a beat
+2856|slave to fashion
+2857|sleep a wink
+2858|sleep like a baby
+2859|sleep like a log
+2860|sleeves from your vest
+2861|slip it to
+2862|slip of the pen
+2863|slip of the tongue
+2864|slip someone's mind
+2865|slip through the cracks
+2866|slow and steady wins the race
+2867|slow as a snail
+2868|slow as tar
+2869|slug it out
+2870|sly as a fox
+2871|smart as a whip
+2872|smart as paint
+2873|smell a rat
+2874|smell like a rose
+2875|smell the barn
+2876|smile from ear to ear
+2877|smooth as a baby's bottom
+2878|smooth as silk
+2879|snap out of
+2880|snap someone's head off
+2881|snatch defeat from the jaws of victory
+2882|snatch the pebble
+2883|snatch victory from the jaws of defeat
+2884|snow on the rooftop
+2885|so be it
+2886|so far so good
+2887|so much for
+2888|soaked to the skin
+2889|sober as a judge
+2890|soft as a baby's bottom
+2891|soft as silk
+2892|soften the ground
+2893|solid as a rock
+2894|someone's goose is cooked
+2895|someone's jaw dropped
+2896|something is better than nothing
+2897|something is rotten in the state of Denmark
+2898|somewhere along the line
+2899|somewhere over the rainbow
+2900|son of Adam
+2901|son of the morning
+2902|sort yourself out
+2903|sound as a bell
+2904|sound as a roach
+2905|sounds like a plan
+2906|sow your wild oats
+2907|spare no effort
+2908|spare the rod and spoil the child
+2909|speak for yourself
+2910|speak softly and carry a big stick
+2911|speak someone's language
+2912|speak your mind
+2913|speech is silver, silence is golden
+2914|spill the beans
+2915|spill your guts
+2916|spill your seed
+2917|spin a yarn
+2918|spin your wheels
+2919|spit in the ocean
+2920|split the difference
+2921|split your sides
+2922|spoil someone rotten
+2923|spot of bother
+2924|spread like wildfire
+2925|spread yourself thin
+2926|spring in your step
+2927|spring to life
+2928|spring to mind
+2929|spur of the moment
+2930|square peg in a round hole
+2931|stab in the back
+2932|staff of life
+2933|stage of the game
+2934|stall for time
+2935|stand a chance
+2936|stand and deliver
+2937|stand in for
+2938|stand in someone's shoes
+2939|stand in your own light
+2940|stand on ceremony
+2941|stand on its own
+2942|stand on your own two feet
+2943|stand the test of time
+2944|stand to reason
+2945|stand up with
+2946|stand your ground
+2947|stare like a stuck pig
+2948|stars are aligned
+2949|stars in your eyes
+2950|start a family
+2951|start from where you are
+2952|start with a clean sheet
+2953|state of affairs
+2954|stay in your lane
+2955|stay the course
+2956|steady as a rock
+2957|steady the ship
+2958|steal a glance
+2959|steal a march
+2960|steal someone's heart
+2961|steal someone's thunder
+2962|steal the show
+2963|stem the tide
+2964|step on a rake
+2965|step on it
+2966|step on someone's toes
+2967|step up your game
+2968|stew in your juices
+2969|stick out like a sore thumb
+2970|stick the knife in
+2971|stick the landing
+2972|stick to someone's ribs
+2973|stick to your knitting
+2974|stick your neck out
+2975|stick your nose into
+2976|sticks and stones
+2977|stiff as a board
+2978|stiff as a poker
+2979|still waters run deep
+2980|sting like a bee
+2981|stink on ice
+2982|stop and smell the roses
+2983|stop at nothing
+2984|stop someone in their tracks
+2985|stop the presses
+2986|storm out of the blocks
+2987|straight and narrow
+2988|straight as a soldier
+2989|straight as an arrow
+2990|straight from the horse's mouth
+2991|straight from the shoulder
+2992|strain a point
+2993|stretch the truth
+2994|stretch your legs
+2995|strike a blow
+2996|strike a chord
+2997|strike a light
+2998|strike it lucky
+2999|strike it rich
+3000|strike while the iron is hot
+3001|strike your flag
+3002|string to your bow
+3003|stroke of work
+3004|strong as an ox
+3005|stubborn as a mule
+3006|stuff the ballot box
+3007|stuff your face
+3008|stuffed like a turkey
+3009|stupid is as stupid does
+3010|success has many fathers, failure is an orphan
+3011|suck it up
+3012|suffer fools gladly
+3013|sufficient unto the day is the evil thereof
+3014|sugar and spice
+3015|suit down to the ground
+3016|summer and winter
+3017|sure as eggs
+3018|sure as eggs is eggs
+3019|sure as fate
+3020|sure as sugar
+3021|suspend your disbelief
+3022|swallow a bitter pill
+3023|swallow the dictionary
+3024|swallow your pride
+3025|swear like a trooper
+3026|sweat like a pig
+3027|sweat of your brow
+3028|sweat the small stuff
+3029|sweep someone off their feet
+3030|sweep something under the rug
+3031|sweep the board
+3032|sweep the deck
+3033|sweet as pie
+3034|sweet young thing
+3035|sweetness and light
+3036|swim like a fish
+3037|swim with sharks
+3038|swing and a miss
+3039|swing both ways
+3040|swing for the fences
+3041|swing of things
+3042|swing round the circle
+3043|take a back seat
+3044|take a bath
+3045|take a bite
+3046|take a bow
+3047|take a breath
+3048|take a chance
+3049|take a dim view of
+3050|take a dive
+3051|take a flyer
+3052|take a gamble
+3053|take a hike
+3054|take a joke
+3055|take a leaf out of someone's book
+3056|take a licking and keep on ticking
+3057|take a liking to
+3058|take a load off
+3059|take a look
+3060|take a nap
+3061|take a picture
+3062|take a powder
+3063|take a risk
+3064|take a run at
+3065|take a shine to
+3066|take a shot in the dark
+3067|take a stab at
+3068|take a tumble
+3069|take a turn
+3070|take a turn for the better
+3071|take a turn for the worse
+3072|take a wrong turn at Albuquerque
+3073|take an axe to
+3074|take by storm
+3075|take delight in
+3076|take for a ride
+3077|take for a spin
+3078|take into account
+3079|take into consideration
+3080|take it away
+3081|take it easy
+3082|take it or leave it
+3083|take it out on
+3084|take it outside
+3085|take its toll
+3086|take leave of your senses
+3087|take matters into your own hands
+3088|take no for an answer
+3089|take no notice of
+3090|take no prisoners
+3091|take on faith
+3092|take on the chin
+3093|take on water
+3094|take one for the team
+3095|take out an onion
+3096|take out of context
+3097|take out the trash
+3098|take someone's breath away
+3099|take someone's head off
+3100|take someone's word for it
+3101|take something as it comes
+3102|take something in stride
+3103|take the bitter with the sweet
+3104|take the Browns to the Super Bowl
+3105|take the cake
+3106|take the cash and let the credit go
+3107|take the count
+3108|take the cure
+3109|take the fall
+3110|take the fifth
+3111|take the game to
+3112|take the hint
+3113|take the law into your own hands
+3114|take the lead
+3115|take the liberty
+3116|take the meaning
+3117|take the offensive
+3118|take the plunge
+3119|take the point
+3120|take the rap
+3121|take the red pill
+3122|take the shadow for the substance
+3123|take the stand
+3124|take the veil
+3125|take the wind out of someone's sails
+3126|take to heart
+3127|take to task
+3128|take to the bank
+3129|take to the cleaners
+3130|take to the grave
+3131|take to the hills
+3132|take to your heels
+3133|take up a collection
+3134|take your ball and go home
+3135|take your chance
+3136|take your eye off the ball
+3137|take your hat off to
+3138|take your leave
+3139|take your pick
+3140|take your time
+3141|talk a blue streak
+3142|talk a good game
+3143|talk a mile a minute
+3144|talk in circles
+3145|talk is cheap
+3146|talk like a book
+3147|talk out of turn
+3148|talk over someone's head
+3149|talk someone under the table
+3150|talk someone's ear off
+3151|talk the talk
+3152|talk through your hat
+3153|talk to yourself
+3154|tall in the saddle
+3155|tan someone's hide
+3156|taste of your own medicine
+3157|teach grandma how to suck eggs
+3158|teach someone a lesson
+3159|tear up the pea patch
+3160|tear your hair out
+3161|tell it like it is
+3162|tell it to the judge
+3163|tell it to the marines
+3164|tell tales out of school
+3165|ten to one
+3166|test the waters
+3167|thank your lucky stars
+3168|thanks a bunch
+3169|thanks for nothing
+3170|that does it
+3171|that's all she wrote
+3172|that's just me
+3173|that's the ticket
+3174|that's the way life is
+3175|that's the way the mop flops
+3176|the apple does not fall far from the tree
+3177|the ball is in someone's court
+3178|the best things in life are free
+3179|the bigger they are, the harder they fall
+3180|the buck stops here
+3181|the cat's out of the bag
+3182|the coast is clear
+3183|the course of true love never did run smooth
+3184|the customer is always right
+3185|the darkest hour is just before the dawn
+3186|the dogs bark, but the caravan goes on
+3187|the dose makes the poison
+3188|the early bird gets the worm
+3189|the end of your rope
+3190|the enemy of my enemy is my friend
+3191|the eyes are the window to the soul
+3192|the feathers fly
+3193|the fewer the better fare
+3194|the genie is out of the bottle
+3195|the good doctor
+3196|the good doctors
+3197|the grey mare is the better horse
+3198|the hand that rocks the cradle rules the world
+3199|the heart wants what it wants
+3200|the house always wins
+3201|the jug goes to the well until it breaks
+3202|the map is not the territory
+3203|the mills of the gods grind slowly
+3204|the moon on a stick
+3205|the nose knows
+3206|the other day
+3207|the pants off
+3208|the proof of the pudding is in the eating
+3209|the rubber meets the road
+3210|the shoe is on the other foot
+3211|the show must go on
+3212|the sky is the limit
+3213|the spirit is willing, but the flesh is weak
+3214|the straw that broke the camel's back
+3215|the streets are paved with gold
+3216|the terrorists will have won
+3217|the thing is
+3218|the thing of it
+3219|the tongue wounds more than a lance
+3220|the way to a man's heart is through his stomach
+3221|the wheel turns
+3222|the wheels fell off
+3223|the word is go
+3224|the world is someone's oyster
+3225|the world over
+3226|them's the breaks
+3227|them's the facts
+3228|then and there
+3229|there and back
+3230|there are bad apples in every orchard
+3231|there are none so blind as those who will not see
+3232|there are plenty of fish in the sea
+3233|there are two sides to every question
+3234|there for everyone to see
+3235|there is a new sheriff in town
+3236|there is a time and place for everything
+3237|there is an exception to every rule
+3238|there is no there there
+3239|there is nothing new under the sun
+3240|there is reason in the roasting of eggs
+3241|there is safety in numbers
+3242|there is strength in numbers
+3243|there must be something in the water
+3244|there we go
+3245|there you go
+3246|there you have it
+3247|there's a rotten apple in every barrel
+3248|there's a sucker born every minute
+3249|there's always a bigger fish
+3250|there's more than one way to skin a cat
+3251|there's no accounting for taste
+3252|there's no fool like an old fool
+3253|there's no I in team
+3254|there's no place like home
+3255|there's no time like the present
+3256|therein lies the rub
+3257|thick and thin
+3258|thick as a brick
+3259|thick as a plank
+3260|thick as thieves
+3261|thick of things
+3262|thin as a rake
+3263|thin end of the wedge
+3264|think of England
+3265|think on your feet
+3266|think the world of
+3267|this is where we came in
+3268|this too shall pass
+3269|thorn in someone's side
+3270|thorn in the flesh
+3271|those that have, get
+3272|thread the needle
+3273|three guys in a garage
+3274|through the roof
+3275|through thick and thin
+3276|throw a fit
+3277|throw an eye
+3278|throw caution to the wind
+3279|throw cold water on
+3280|throw dirt enough, and some will stick
+3281|throw good money after bad
+3282|throw in at the deep end
+3283|throw in the towel
+3284|throw in with
+3285|throw money away
+3286|throw off balance
+3287|throw off the trail
+3288|throw stones in a glass house
+3289|throw the book at
+3290|throw things at the wall and see what sticks
+3291|throw to the dogs
+3292|throw to the wind
+3293|throw to the wolves
+3294|throw up your hands
+3295|throw your hat in the ring
+3296|throw your hat over the fence
+3297|throw your hat over the wall
+3298|throw your weight around
+3299|thumb a ride
+3300|thumb on the scale
+3301|thus and so
+3302|thus and such
+3303|tick all the boxes
+3304|tie someone's hands
+3305|tie the knot
+3306|tie up loose ends
+3307|tie yourself in knots
+3308|tight as a drum
+3309|tighten the purse strings
+3310|time after time
+3311|time and material
+3312|time and tide
+3313|time and tide wait for no man
+3314|time flies when you're having fun
+3315|time heals all wounds
+3316|time is money
+3317|time of your life
+3318|time out of mind
+3319|time will tell
+3320|timing is everything
+3321|tip of the hat
+3322|tip of the iceberg
+3323|tip the scale
+3324|tip the scales
+3325|tip your hat
+3326|to a fare-thee-well
+3327|to a fault
+3328|to a hair
+3329|to a T
+3330|to a turn
+3331|to and fro
+3332|to be honest
+3333|to beat the band
+3334|to each his own
+3335|to err is human
+3336|to little avail
+3337|to no avail
+3338|to say the least
+3339|to speak of
+3340|to that end
+3341|to the backbone
+3342|to the bone
+3343|to the fore
+3344|to the letter
+3345|to the max
+3346|to the moon and back
+3347|to the point
+3348|to the victor belong the spoils
+3349|to thine own self be true
+3350|to your heart's content
+3351|to your mind
+3352|today we are all
+3353|toe the line
+3354|tomorrow is another day
+3355|tomorrow never comes
+3356|too big for your boots
+3357|too clever by half
+3358|too cool for school
+3359|too good for this world
+3360|too little, too late
+3361|too many cooks spoil the broth
+3362|too rich for your blood
+3363|toothpaste is out of the tube
+3364|top it off
+3365|top of mind
+3366|top of the hour
+3367|top of the line
+3368|touch a nerve
+3369|tough as nails
+3370|tough as old boots
+3371|toys in the attic
+3372|treat like dirt
+3373|treat them mean, keep them keen
+3374|trial by fire
+3375|trial by media
+3376|trick of the trade
+3377|trouble at mill
+3378|trouble in paradise
+3379|true as I stand here
+3380|true to form
+3381|trust everybody, but cut the cards
+3382|truth be told
+3383|truth will out
+3384|try your hand
+3385|tug of war
+3386|turn a blind eye
+3387|turn a hair
+3388|turn a phrase
+3389|turn a profit
+3390|turn back the clock
+3391|turn in your grave
+3392|turn of events
+3393|turn on its head
+3394|turn on your heel
+3395|turn over a new leaf
+3396|turn someone's head
+3397|turn the air blue
+3398|turn the boat
+3399|turn the corner
+3400|turn the other cheek
+3401|turn the page
+3402|turn the scale
+3403|turn the tables
+3404|turn the tide
+3405|turn up for the book
+3406|turn up trumps
+3407|turn up your nose
+3408|turn upside down
+3409|turn your coat
+3410|turn your nose up
+3411|twenty to the dozen
+3412|twist in the wind
+3413|twist of fate
+3414|two birds with one stone
+3415|two can play that game
+3416|two for two
+3417|two heads are better than one
+3418|two lamps burning and no ship at sea
+3419|two left feet
+3420|two pennies to rub together
+3421|two steps ahead
+3422|two tears in a bucket
+3423|two thumbs up
+3424|two wrongs don't make a right
+3425|two wrongs make a right
+3426|two's company, three's a crowd
+3427|under a cloud
+3428|under a spell
+3429|under lock and key
+3430|under no circumstances
+3431|under someone's nose
+3432|under the carpet
+3433|under the covers
+3434|under the hammer
+3435|under the microscope
+3436|under the radar
+3437|under the rose
+3438|under the sun
+3439|under the weather
+3440|under your hat
+3441|under your own steam
+3442|under your thumb
+3443|under your very eyes
+3444|under your wing
+3445|uneasy lies the head that wears a crown
+3446|united we stand, divided we fall
+3447|unity is strength
+3448|until the cows come home
+3449|until the last dog is hung
+3450|until you is blue in the face
+3451|unto the ages of ages
+3452|up against it
+3453|up and at 'em
+3454|up and down
+3455|up and running
+3456|up for grabs
+3457|up hill and down dale
+3458|up in the air
+3459|up the ante
+3460|up the creek
+3461|up the wall
+3462|up to eleven
+3463|up to here
+3464|up to no good
+3465|up to scratch
+3466|up to speed
+3467|up to your ears
+3468|up your sleeve
+3469|ups and downs
+3470|use your head
+3471|vale of tears
+3472|variety is the spice of life
+3473|victory at sea
+3474|wait for it
+3475|wait for the other shoe to drop
+3476|wait in the wings
+3477|wait on someone hand and foot
+3478|wait till the clouds roll by
+3479|wake up and smell the coffee
+3480|walk a mile in someone's shoes
+3481|walk all over
+3482|walk and chew gum at the same time
+3483|walk away from
+3484|walk in on
+3485|walk in the park
+3486|walk in the snow
+3487|walk like an Egyptian
+3488|walk of life
+3489|walk off with
+3490|walk on sunshine
+3491|walk on the wild side
+3492|walk on water
+3493|walk the dog
+3494|walk the floor
+3495|walk the line
+3496|walk the plank
+3497|walk the talk
+3498|walk the walk
+3499|wall of silence
+3500|walls have ears
+3501|war of nerves
+3502|war of words
+3503|warm as life
+3504|warm as toast
+3505|waste not, want not
+3506|waste of space
+3507|watch like a hawk
+3508|watch this space
+3509|watch your language
+3510|watch your step
+3511|water over the dam
+3512|water to your mill
+3513|water under the bridge
+3514|wave of the hand
+3515|way back when
+3516|way out of a paper bag
+3517|wear out your welcome
+3518|wear rose-colored glasses
+3519|wear too many hats
+3520|wear two hats
+3521|wear your heart on your sleeve
+3522|weather the storm
+3523|welcome to my world
+3524|well and good
+3525|well and truly
+3526|well begun is half done
+3527|well, I never
+3528|were you born in a tent
+3529|wet behind the ears
+3530|wet your pants
+3531|what are the odds
+3532|what can I say
+3533|what do you say
+3534|what goes around comes around
+3535|what goes up must come down
+3536|what has been seen cannot be unseen
+3537|what is more
+3538|what it takes
+3539|what of it
+3540|what someone said
+3541|what the doctor ordered
+3542|what was someone smoking
+3543|what was someone thinking
+3544|what you see is what you get
+3545|what's done is done
+3546|what's eating you
+3547|what's going on
+3548|what's in it for me
+3549|what's the beef
+3550|what's the difference
+3551|what's the good of
+3552|what's the matter
+3553|what's up Doc
+3554|what, me worry
+3555|whatever floats your boat
+3556|whatever it takes
+3557|wheel within a wheel
+3558|when all is said and done
+3559|when in Rome
+3560|when in Rome, do as the Romans do
+3561|when one door closes, another opens
+3562|when pigs fly
+3563|when push comes to shove
+3564|when the cat's away
+3565|when the cat's away the mice will play
+3566|when the chips are down
+3567|when the going gets tough, the tough get going
+3568|when you mess with the bull, you get the horns
+3569|where there is a will
+3570|where there is a will there is a way
+3571|where's the beef
+3572|where's the fire
+3573|wherever you go, there you are
+3574|which foot the shoe is on
+3575|which way the wind is blowing
+3576|while we're young
+3577|whip into shape
+3578|whistle in the dark
+3579|whistle past the graveyard
+3580|white as a ghost
+3581|white as a sheet
+3582|white as driven snow
+3583|white as snow
+3584|white coat hypertension
+3585|white on rice
+3586|who pays the piper calls the tune
+3587|who shot John
+3588|whole ball of wax
+3589|why keep a dog and bark yourself
+3590|why on Earth
+3591|wide of the mark
+3592|willow in the wind
+3593|win by a nose
+3594|win the battle, but lose the war
+3595|wind at your back
+3596|wind back the clock
+3597|wind tunnel testing
+3598|window on the world
+3599|wipe someone's eye
+3600|wipe the slate clean
+3601|with a grain of salt
+3602|with a vengeance
+3603|with all due respect
+3604|with bells on
+3605|with both hands
+3606|with flying colors
+3607|with one voice
+3608|with open arms
+3609|with your bare hands
+3610|with your head held high
+3611|with your jaw in your lap
+3612|within an ace of
+3613|within living memory
+3614|without a hitch
+3615|without a trace
+3616|without batting an eye
+3617|wolf in sheep's clothing
+3618|woman among women
+3619|woman of few words
+3620|woman of the hour
+3621|woman of the people
+3622|woman on the street
+3623|word is bond
+3624|word of finger
+3625|word of mouth
+3626|word on the street
+3627|word to the wise
+3628|words of one syllable
+3629|work like a dog
+3630|work like a dream
+3631|work like a horse
+3632|work like a Trojan
+3633|work of art
+3634|work smarter, not harder
+3635|work the crowd
+3636|work the room
+3637|work to rule
+3638|work your fingers to the bone
+3639|work your magic
+3640|worse for wear
+3641|worse things happen at sea
+3642|worship the ground someone walks on
+3643|worst comes to worst
+3644|worst of both worlds
+3645|worth every penny
+3646|worth your salt
+3647|worth your weight in gold
+3648|worth your while
+3649|wrap around your little finger
+3650|wrap in the flag
+3651|wrestle with a pig
+3652|write the book
+3653|write your own ticket
+3654|writing on the wall
+3655|written all over someone's face
+3656|wrong side of the tracks
+3657|X marks the spot
+3658|X's and O's
+3659|year in, year out
+3660|yellow brick road
+3661|yesterday is gone
+3662|yield the ghost
+3663|you are what you eat
+3664|you can run but you can't hide
+3665|you can say that again
+3666|you can't be half pregnant
+3667|you can't fight City Hall
+3668|you can't judge a book by its cover
+3669|you can't keep a good man down
+3670|you can't make a silk purse of a sow's ear
+3671|you can't put an old head on young shoulders
+3672|you can't teach an old dog new tricks
+3673|you cannot please everyone
+3674|you cannot put the same shoe on every foot
+3675|you get what you pay for
+3676|you know it
+3677|you know what
+3678|you knows it
+3679|you never know what you've got till it's gone
+3680|you only get what you give
+3681|you pays your money and you takes your chances
+3682|you pays your money and you takes your choice
+3683|you scratch my back and I'll scratch yours
+3684|you win some, you lose some
+3685|you'll never guess
+3686|you're never too old to learn
+3687|you're telling me
+3688|you've got to be in it to win it
+3689|your back is up
+3690|your bark is worse than your bite
+3691|your blood is up
+3692|your days are numbered
+3693|your guess is as good as mine
+3694|your heart in your mouth
+3695|your lips are sealed
+3696|your mileage may vary
+3697|your ship comes in
+3698|your socks off
+3699|your word is law
+3700|zip your lip

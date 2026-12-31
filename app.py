@@ -563,7 +563,7 @@ def robots():
 def sitemap():
     b = site_base()
     xml = ('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'
-           f"<url><loc>{b}/</loc></url><url><loc>{b}/tv</loc></url><url><loc>{b}/daily</loc></url><url><loc>{b}/sprint</loc></url><url><loc>{b}/bridge</loc></url></urlset>")
+           f"<url><loc>{b}/</loc></url><url><loc>{b}/tv</loc></url><url><loc>{b}/daily</loc></url><url><loc>{b}/sprint</loc></url><url><loc>{b}/bridge</loc></url><url><loc>{b}/idiom</loc></url></urlset>")
     return Response(xml, mimetype="application/xml")
 
 
@@ -601,6 +601,8 @@ import sprint  # noqa: E402  (Synonym Sprint)
 sprint.register(app, page_meta)
 import wordbridge  # noqa: E402  (Word Bridge)
 wordbridge.register(app, page_meta)
+import idiomgame  # noqa: E402  (Finish the Idiom)
+idiomgame.register(app, page_meta)
 
 
 @app.route("/api/today")
@@ -612,6 +614,7 @@ def today_summary():
     dd = daily.get_day(d)
     sday = sprint.get_day(d)
     wordbridge.data()                    # never wait for the word data while holding the shared lock
+    idiomgame.data()
     with daily._lock, daily.db() as con:
         rows = daily.board(con, d.isoformat(), club)[0] if club else []
         out["daily"] = {"num": daily.day_number(d), "word": {"w": dd["word"], "pos": dd["pos"]},
@@ -620,6 +623,7 @@ def today_summary():
         out["sprint"] = {"num": daily.day_number(d), "ready": bool(sday),
                          "board": [{"name": r["name"], "points": r["points"]} for r in srows]}
         out["bridge"] = wordbridge.summary(con, d, club)
+        out["idiom"] = idiomgame.summary(con, d, club)
     return out
 
 
@@ -627,7 +631,7 @@ def today_summary():
 @app.route("/qr/play/<game>/<club>.svg")
 def qr_play(game, club=""):
     """QR code for a daily game page (optionally a club's), shown on the TV."""
-    if game not in ("daily", "sprint", "bridge"):
+    if game not in ("daily", "sprint", "bridge", "idiom"):
         abort(404)
     club = daily.clean_club(club)
     buf = io.BytesIO()
@@ -1021,6 +1025,7 @@ def start_background_work():
         _bg_pid = os.getpid()
         socketio.start_background_task(sweeper)
         threading.Thread(target=wordbridge.data, daemon=True, name="bridge-data").start()
+        threading.Thread(target=idiomgame.data, daemon=True, name="idiom-data").start()
 
 if __name__ == "__main__":
     socketio.run(app, host="0.0.0.0", port=int(os.environ.get("PORT", 5000)),

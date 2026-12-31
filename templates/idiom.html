@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1c2a6b">
+<title>{{ meta.title }}</title>
+{% include '_meta.html' %}
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Figtree:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<link rel="stylesheet" href="{{ url_for('static', filename='daily.css') }}">
+</head>
+<body>
+<div class="wrap">
+  <header class="top"><a class="brand" href="/">Fiction<span>ary</span></a><div class="meta" id="meta">Finish the Idiom</div></header>
+  <div id="toast"></div>
+  <section class="card pop" id="main"><p class="sub">Loading today's idioms…</p></section>
+  <section id="extra" class="stack"></section>
+  <p class="quiet" id="foot"></p>
+</div>
+<script>window.DAILY_CLUB = {{ club|tojson }};</script>
+<script src="{{ url_for('static', filename='common.js') }}"></script>
+<script src="{{ url_for('static', filename='idiom.js') }}"></script>
+</body>
+</html>

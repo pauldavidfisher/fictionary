@@ -71,9 +71,15 @@ Scoring uses meaning vectors for ~30,000 everyday words (ConceptNet Numberbatch,
 
 A year of puzzles is in `bridge_data/puzzles.json` (made by the scripts in `tools/bridge/`; they repeat after 366 days). Data credits and licence: `bridge_data/LICENSE.md`.
 
+## Finish the Idiom (daily, five sayings)
+
+`/idiom` (or `/idiom/FISHER`): five familiar idioms a day, each with a word or two missing ("Rule of ___"). Players type the ending. The exact words score 1,000 (case, punctuation, a/the and my/your/his don't matter); a spelling slip 900; a *different real idiom* 700 ("break the bank" for "break the ice", shown with its meaning); otherwise up to 600 for closeness in meaning. Showing the meaning as a hint makes that idiom score 70%.
+
+About 1,900 hand-picked, family-friendly idioms from Wiktionary (`idiom_data/`, CC BY-SA, see its LICENSE.md), enough for over a year before repeating. `all_idioms.json` (7,300 idioms) is used to recognise other real idioms. The scripts and hand-picked list are in `tools/idioms/`.
+
 ## Daily games on the TV
 
-On the TV page (and the Fire TV / Google TV app), **Today's daily games** shows the three daily games side by side, each with a QR code for phones, plus the family club's scoreboards (no answers). It refreshes every 30 seconds. The TV remembers the club.
+On the TV page (and the Fire TV / Google TV app), **Today's daily games** shows the four daily games side by side, each with a QR code for phones, plus the family club's scoreboards (no answers). It refreshes every 30 seconds. The TV remembers the club.
 
 ## Run it locally
 
@@ -150,6 +156,7 @@ Edit `words.py`: each row is `("word", "part of speech", "real definition")`. Wr
 | `words.py` | The built-in word deck (used when the dictionary isn't connected) |
 | `candidates.txt` | Uncommon words the deck draws from, defined live by Merriam-Webster |
 | `dictionary.py` | Merriam-Webster lookups |
+- `idiomgame.py`, `idiom_data/`, `templates/idiom.html`, `static/idiom.js`, `tools/idioms/`: Finish the Idiom
 - `wordbridge.py`, `bridge_data/`, `templates/bridge.html`, `static/bridge.js`, `tools/bridge/`: Word Bridge
 - `sprint.py`, `thesaurus.py`, `sprint_words.txt`, `templates/sprint.html`, `static/sprint.js`: Synonym Sprint
 - `daily.py`, `templates/daily.html`, `static/daily.js`, `static/daily.css`: the Daily Word (one word a day, family clubs, WhatsApp sharing)

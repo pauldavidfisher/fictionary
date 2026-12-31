@@ -161,6 +161,7 @@ const GAMES = [
   {key: 'daily', title: 'Daily Word', blurb: 'Write a fake definition to fool the family, then spot the real one.'},
   {key: 'sprint', title: 'Synonym Sprint', blurb: 'One word, 60 seconds. How many synonyms can you find?'},
   {key: 'bridge', title: 'Word Bridge', blurb: 'Find the one word that links two clues. Five rounds.'},
+  {key: 'idiom', title: 'Finish the Idiom', blurb: 'Five familiar sayings with the ending missing.'},
 ];
 function dailyView() {
   const c = tvClub, host = BASE.replace(/^https?:\/\//, '');
@@ -177,14 +178,14 @@ function dailyView() {
   }
   const g = T || {};
   const cols = GAMES.map(x => {
-    const info = g[x.key] || {}, board = (info.board || []).slice(0, 6);
+    const info = g[x.key] || {}, board = (info.board || []).slice(0, 5);
     const path = `/${x.key}${c ? '/' + c : ''}`;
     return `<section class="panel daily-card">
       <div><span class="label">${x.title} · #${info.num || ''}</span>
         ${x.key === 'daily' && info.word ? `<div class="headword" style="font-size:2rem">${esc(info.word.w)}</div><div class="pos" style="font-size:1.1rem">${esc(info.word.pos)}</div>` : `<h2 style="font-size:1.8rem">${x.title}</h2>`}
         <p class="hint" style="margin-top:.4rem">${x.blurb}</p></div>
-      <div class="row" style="gap:1rem;align-items:center"><img class="qr" style="width:6.5rem;height:6.5rem" src="/qr/play/${x.key}${c ? '/' + c : ''}.svg" alt="QR code for ${x.title}">
-        <div class="hint">Scan to play on your phone<br><b style="color:#fff">${esc(host + path)}</b></div></div>
+      <div class="row" style="gap:1rem;align-items:center"><img class="qr" style="width:5.6rem;height:5.6rem" src="/qr/play/${x.key}${c ? '/' + c : ''}.svg" alt="QR code for ${x.title}">
+        <div class="hint" style="min-width:0">Scan to play<br><span class="url">${esc(host + path)}</span></div></div>
       ${x.key === 'sprint' && info.ready === false ? '<p class="hint">Needs the thesaurus key to be set up.</p>' : ''}
       ${c ? `<div><span class="label">${board.length ? `${(info.board || []).length} played today` : 'Nobody has played yet'}</span>
         <ol class="tvboard">${board.map((r, k) => `<li><span class="rk">${k + 1}</span><span class="nm">${esc(r.name)}</span><span class="pt">${r.points.toLocaleString('en-US')}</span></li>`).join('')}</ol></div>` : ''}

@@ -44,7 +44,7 @@ function resultText() {
   lines.push(clubUrl());
   return lines.join('\n');
 }
-const inviteText = () => `Join our word games club *${club}* 📖\nWord Bridge: find the word that links two clues. Plus Synonym Sprint and a daily Fictionary bluffing game.\n${clubUrl()}`;
+const inviteText = () => `Join our word games club *${club}* 📖\nWord Bridge: find the word that links two clues. Plus Synonym Sprint, Finish the Idiom and a daily Fictionary bluffing game.\n${clubUrl()}`;
 
 function bridgeSvg(points, animate) {
   // a rope bridge of planks that fills in from both ends toward the middle
@@ -192,7 +192,8 @@ function crossLinks(before = '') {
   const c = club ? '/' + club : '';
   $('extra').insertAdjacentHTML('beforeend', `${before}
     <a class="crosslink" href="/sprint${c}"><b>Also today: Synonym Sprint →</b><span>One word, 60 seconds. How many synonyms can you find?</span></a>
-    <a class="crosslink" href="/daily${c}"><b>Also today: the Daily Word →</b><span>Write a fake definition to fool the family, then spot the real one.</span></a>`);
+    <a class="crosslink" href="/daily${c}"><b>Also today: the Daily Word →</b><span>Write a fake definition to fool the family, then spot the real one.</span></a>
+    <a class="crosslink" href="/idiom${c}"><b>Also today: Finish the Idiom →</b><span>Five familiar sayings with the ending missing.</span></a>`);
 }
 function footer() {
   $('foot').innerHTML = `Playing as <b>${esc(name)}</b>${club ? ' in club ' + esc(club) : ' (solo)'} · <button id="change">Change</button>`;

@@ -96,3 +96,11 @@ body{font-size:16px;padding:env(safe-area-inset-top,0px) 16px calc(env(safe-area
 .rgrid .g{font-weight:800}
 .rgrid .p{font-family:var(--f-display);font-size:1.15rem;text-align:right}
 .board .rds{grid-column:2 / 4;font-size:.85rem;color:var(--ink-soft)}
+
+/* Finish the Idiom */
+.saying{font-family:var(--f-def);font-size:clamp(1.35rem,6.4vw,1.9rem);line-height:1.35;text-align:center;padding:10px 4px}
+.saying .gap{display:inline-block;min-width:3.2em;border-bottom:3px solid var(--ink-gold);margin:0 .15em;height:1.1em;vertical-align:-.1em}
+.saying .fill{color:var(--ink-gold);font-weight:500;border-bottom:3px solid var(--ink-gold)}
+.saying .fill.miss{color:#1b7a52;border-color:#45d69b}
+.hintbox{background:#fffaf0;border:1.5px dashed var(--ink-gold);border-radius:12px;padding:10px 12px;font-family:var(--f-def);font-style:italic}
+.tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.06em;padding:2px 8px;border-radius:99px;background:var(--paper-2);color:var(--ink-soft);margin-left:6px;vertical-align:middle}

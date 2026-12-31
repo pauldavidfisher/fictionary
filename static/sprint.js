@@ -53,7 +53,7 @@ function resultText() {
   return lines.join('\n');
 }
 
-const inviteText = () => `Join our word games club *${club}* 📖\nSynonym Sprint: one word, 60 seconds, how many synonyms can you find? Plus Word Bridge and a daily Fictionary bluffing game.\n${clubUrl()}`;
+const inviteText = () => `Join our word games club *${club}* 📖\nSynonym Sprint: one word, 60 seconds, how many synonyms can you find? Plus Word Bridge, Finish the Idiom and a daily Fictionary bluffing game.\n${clubUrl()}`;
 
 function render() {
   $('meta').textContent = `Sprint #${S.num}${club ? ' · ' + club : ''}`;
@@ -209,7 +209,8 @@ function untilNext() {
 function crossLink(before = '') {
   $('extra').insertAdjacentHTML('beforeend', `${before}<a class="crosslink" href="/daily${club ? '/' + club : ''}">
     <b>Also today: the Daily Word →</b><span>Write a fake definition to fool the family, then spot the real one.</span></a>
-    <a class="crosslink" href="/bridge${club ? '/' + club : ''}"><b>Also today: Word Bridge →</b><span>Find the one word that links two clues. Five rounds.</span></a>`);
+    <a class="crosslink" href="/bridge${club ? '/' + club : ''}"><b>Also today: Word Bridge →</b><span>Find the one word that links two clues. Five rounds.</span></a>
+    <a class="crosslink" href="/idiom${club ? '/' + club : ''}"><b>Also today: Finish the Idiom →</b><span>Five familiar sayings with the ending missing.</span></a>`);
 }
 
 function footer() {

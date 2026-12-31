@@ -37,8 +37,12 @@ body{min-height:100vh;padding:4vh 5vw}
 .err{color:var(--danger);font-weight:700}
 .winner{font-family:var(--f-display);font-size:5rem;line-height:1;color:var(--accent)}
 .status{font-size:1.15rem}
-.daily-cols{display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem;align-items:start}
-.daily-card{gap:.8rem;padding:1.1rem 1.3rem}
+.daily-cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1.2rem;align-items:start}
+.daily-card{gap:.7rem;padding:1rem 1.1rem}
+.daily-card{min-width:0}
+.daily-card .row{flex-wrap:nowrap;align-items:center}
+.daily-card .url{display:block;color:#fff;font-weight:800;overflow-wrap:anywhere;font-size:.85rem}
+.daily-card h2{overflow-wrap:anywhere}
 .daily-card .hint{font-size:.9rem}
 .tvboard{list-style:none;margin:.5rem 0 0;padding:0;display:flex;flex-direction:column;gap:.35rem}
 .tvboard li{display:grid;grid-template-columns:1.6rem 1fr auto;gap:.6rem;align-items:baseline;background:var(--ground);border-radius:10px;padding:.4rem .7rem}
