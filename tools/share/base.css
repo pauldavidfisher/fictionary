@@ -1,0 +1,15 @@
+@font-face{font-family:Rozha;src:url(RozhaOne.ttf)}
+@font-face{font-family:News;src:url(Newsreader.ttf);font-weight:200 800}
+@font-face{font-family:News;src:url(Newsreader-Italic.ttf);font-style:italic;font-weight:200 800}
+@font-face{font-family:Fig;src:url(Figtree.ttf);font-weight:300 900}
+*{box-sizing:border-box;margin:0}
+body{width:1200px;height:630px;background:#1c2a6b;color:#fff;font-family:Fig;overflow:hidden;position:relative}
+.glow{position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 50% 55%,#24358a 0%,#1c2a6b 60%,#16225e 100%)}
+.wrap{position:relative;height:100%;display:flex;flex-direction:column;align-items:center;padding-top:40px}
+.kicker{font-weight:800;letter-spacing:.34em;font-size:19px;color:#a9b3e6;text-transform:uppercase}
+.kicker b{color:#ffc23d;font-family:Rozha;font-weight:400;letter-spacing:.02em;font-size:30px;text-transform:none;margin-right:14px;position:relative;top:3px}
+h1{font-family:Rozha;font-weight:400;font-size:78px;line-height:1;margin-top:16px;white-space:nowrap}
+h1 span{color:#ffc23d}
+.tag{font-size:26px;color:#d7dcf7;margin-top:12px;max-width:900px;text-align:center}
+.card{background:#fbfaf5;color:#1b1d2e;border-radius:26px;box-shadow:0 10px 0 #14205a}
+.foot{position:absolute;bottom:24px;font-size:18px;font-weight:700;letter-spacing:.12em;color:#7d89c9;text-transform:uppercase}

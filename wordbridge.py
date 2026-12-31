@@ -188,10 +188,15 @@ def register(app, page_meta):
     @app.route("/bridge/<club>")
     def bridge_page(club=""):
         club = clean_club(club)
-        title = f"Word Bridge · Club {club}" if club else "Word Bridge: find the word in the middle"
-        meta = page_meta(f"/bridge/{club}" if club else "/bridge", title=title,
-                         description="Two clues, one word that links them. Five rounds a day, "
-                                     "1000 points for the strongest link.")
+        if club:
+            title = f"Club {club} invites you: Word Bridge"
+            desc = (f"Join the {club} family club. Find the one word that links the clues, then compare "
+                    "everyone's words. Five rounds a day, free.")
+        else:
+            title = "Word Bridge: what links castle and tiger?"
+            desc = ("Find the one word that connects the clues. Five rounds a day; the strongest link scores "
+                    "1,000. Free, on any phone.")
+        meta = page_meta(f"/bridge/{club}" if club else "/bridge", title=title, description=desc, image="bridge")
         return render_template("bridge.html", meta=meta, club=club)
 
     @app.route("/api/bridge")

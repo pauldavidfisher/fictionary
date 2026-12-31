@@ -484,8 +484,8 @@ def refill(code):
 # ---- routes -------------------------------------------------------------
 
 SITE_TITLE = "Fictionary Party: the bluffing dictionary game"
-SITE_DESC = ("Write fake definitions for obscure words, fool your friends and find the real one. "
-             "Everyone plays on their phone, and every house can put the game on its own TV.")
+SITE_DESC = ("Make up fake definitions for bizarre real words, fool your friends, find the real one. "
+             "Play on phones, show it on any TV, from any house. Free.")
 
 
 def site_base():
@@ -496,10 +496,23 @@ def site_base():
     return f"{proto}://{request.host}"
 
 
-def page_meta(path, title=SITE_TITLE, description=SITE_DESC):
+# Link-preview pictures (1200x630, made from tools/share/*.html) and what each shows, for screen readers
+SHARE_IMAGES = {
+    "party": ("share.jpg", "Fictionary: the bluffing dictionary game. The word gongoozler with three definitions, one of them real."),
+    "daily": ("share-daily.jpg", "Fictionary Daily Word: the strange word bumbershoot with three definitions; the real one, an umbrella, is highlighted."),
+    "sprint": ("share-sprint.jpg", "Synonym Sprint: the word brave with a countdown timer and scored synonyms like courageous, valiant and bold."),
+    "bridge": ("share-bridge.jpg", "Word Bridge: the clues castle and tiger joined by a rope bridge, linked by the word dragon for 1,000 points."),
+    "idiom": ("share-idiom.jpg", "Finish the Idiom: Don't count your chickens before they, with the last word left blank."),
+    "tv": ("share-tv.jpg", "Fictionary on your TV: the party game, Daily Word, Synonym Sprint, Word Bridge and Finish the Idiom."),
+}
+
+
+def page_meta(path, title=SITE_TITLE, description=SITE_DESC, image="party"):
     base = site_base()
+    img, alt = SHARE_IMAGES[image]
     return {
         "base": base, "url": base + path, "title": title, "description": description,
+        "image": f"{base}/static/img/{img}", "alt": alt,
         "jsonld": {
             "@context": "https://schema.org", "@type": "WebApplication",
             "name": "Fictionary Party", "url": base + "/", "image": base + "/static/img/share.jpg",
@@ -514,9 +527,9 @@ def page_meta(path, title=SITE_TITLE, description=SITE_DESC):
 def phone():
     code = "".join(c for c in (request.args.get("r") or "").upper() if c.isalpha())[:4]
     if len(code) == 4:  # a shared invite link previews as an invite to that game
-        meta = page_meta(f"/?r={code}", title=f"Join my Fictionary game · Room {code}",
-                         description=f"Tap to join room {code} on your phone. Fictionary is the bluffing "
-                                     "dictionary game: write fake definitions, fool your friends, find the real one.")
+        meta = page_meta(f"/?r={code}", title=f"You're invited: Fictionary, room {code}",
+                         description=f"Tap to join room {code} on your phone, wherever you are. Bluff a definition "
+                                     "for a bizarre real word, then try to spot the real one.")
     else:
         meta = page_meta("/")
     return render_template("phone.html", meta=meta)
@@ -524,9 +537,9 @@ def phone():
 
 @app.route("/tv")
 def tv():
-    return render_template("tv.html", meta=page_meta("/tv", title="Fictionary Party · TV screen",
-        description="Put Fictionary on the big screen. Host a game or show one already running; "
-                    "everyone plays on their phone, from any house."))
+    return render_template("tv.html", meta=page_meta("/tv", title="Fictionary on your TV: word games on the big screen",
+        description="Host the bluffing party game or show today's four daily word games on the TV. "
+                    "Everyone plays on their phone, from any house.", image="tv"))
 
 
 @app.route("/favicon.ico")

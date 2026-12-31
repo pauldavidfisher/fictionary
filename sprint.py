@@ -162,10 +162,15 @@ def register(app, page_meta):
     @app.route("/sprint/<club>")
     def sprint_page(club=""):
         club = clean_club(club)
-        title = f"Synonym Sprint · Club {club}" if club else "Synonym Sprint: 60 seconds, one word"
-        meta = page_meta(f"/sprint/{club}" if club else "/sprint", title=title,
-                         description="One everyday word. 60 seconds. How many synonyms can you find? "
-                                     "Scored by the Merriam-Webster thesaurus.")
+        if club:
+            title = f"Club {club} invites you: Synonym Sprint"
+            desc = (f"Join the {club} family club. One word, 60 seconds: how many synonyms can you find? "
+                    "Bonus points for words nobody else in the family thought of.")
+        else:
+            title = "Synonym Sprint: how many synonyms in 60 seconds?"
+            desc = ("How many ways can you say brave? Race the clock; the Merriam-Webster thesaurus scores "
+                    "every answer. A new word every day, free.")
+        meta = page_meta(f"/sprint/{club}" if club else "/sprint", title=title, description=desc, image="sprint")
         return render_template("sprint.html", meta=meta, club=club, seconds=SECONDS)
 
     @app.route("/api/sprint")

@@ -181,10 +181,15 @@ def register(app, page_meta):
     @app.route("/idiom/<club>")
     def idiom_page(club=""):
         club = clean_club(club)
-        meta = page_meta(f"/idiom/{club}" if club else "/idiom",
-                         title=f"Finish the Idiom · Club {club}" if club else "Finish the Idiom: five sayings a day",
-                         description="Don't count your chickens… Five familiar idioms a day with the ending missing. "
-                                     "How many can you finish?")
+        if club:
+            title = f"Club {club} invites you: Finish the Idiom"
+            desc = (f"Join the {club} family club. Five familiar sayings a day with the endings missing. "
+                    "See who in the family knows them word for word.")
+        else:
+            title = "Finish the Idiom: don't count your chickens before they…"
+            desc = ("Five familiar sayings a day with the endings missing. Word-perfect scores 1,000; a different "
+                    "real idiom still scores 700. Free, on any phone.")
+        meta = page_meta(f"/idiom/{club}" if club else "/idiom", title=title, description=desc, image="idiom")
         return render_template("idiom.html", meta=meta, club=club)
 
     @app.route("/api/idiom")

@@ -242,13 +242,13 @@ def register(app, page_meta, tidy):
     def daily_page(club=""):
         club = clean_club(club)
         if club:
-            meta = page_meta(f"/daily/{club}", title=f"Fictionary Daily · Club {club}",
-                             description="Today's obscure word. Write a bluff, find the real definition, "
-                                         "and see who in the family you fooled.")
+            meta = page_meta(f"/daily/{club}", title=f"Club {club} invites you: today's Daily Word",
+                             description=f"Join the {club} family club. One strange word a day: write a bluff, "
+                                         "spot the real meaning, and see who you fooled. Two minutes, free.", image="daily")
         else:
-            meta = page_meta("/daily", title="Fictionary Daily: one strange word a day",
-                             description="Can you spot the real definition? A new obscure word every day. "
-                                         "Start a family club to fool each other.")
+            meta = page_meta("/daily", title="Daily Word: can you spot the real meaning?",
+                             description="What on earth is a bumbershoot? Write a fake definition, find the real one, "
+                                         "and see who in the family you fooled. Two minutes a day, free.", image="daily")
         return render_template("daily.html", meta=meta, club=club)
 
     @app.route("/api/daily")

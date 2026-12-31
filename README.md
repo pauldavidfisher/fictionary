@@ -81,6 +81,10 @@ About 1,900 hand-picked, family-friendly idioms from Wiktionary (`idiom_data/`, 
 
 On the TV page (and the Fire TV / Google TV app), **Today's daily games** shows the four daily games side by side, each with a QR code for phones, plus the family club's scoreboards (no answers). It refreshes every 30 seconds. The TV remembers the club.
 
+## Link previews
+
+Every page has its own preview picture, title and description (see `SHARE_IMAGES` and the `page_meta(...)` calls). Club links read as invitations ("Club FISHER invites you: Word Bridge"). The pictures are 1200×630 JPEGs in `static/img/share-*.jpg`, drawn from the HTML in `tools/share/` with the site fonts; the key content sits in the centre so WhatsApp's square crop still works. After changing a picture, give it a new file name or press "Scrape Again" in Meta's Sharing Debugger, since Facebook and WhatsApp cache previews.
+
 ## Run it locally
 
 ```bash
