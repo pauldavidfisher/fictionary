@@ -35,6 +35,10 @@ The bluffing dictionary game, played Jackbox-style. Everyone plays on their own 
 
 **Rebuilding the word list:** `tools/make_candidates.py` regenerates `candidates.txt` from a public-domain word list, keeping words that are rare (by `wordfreq`) and not guessable from their parts. It makes no dictionary lookups.
 
+## Idiom Fictionary (party game deck)
+
+In the lobby the host picks a **Deck**: *Strange words* (as before) or *Idioms*. The idiom deck has about 250 real but little-known idioms (*make a pig's ear of*, *above the salt*, *send to Coventry*), labelled on screen as idiom, British idiom or American idiom. Players bluff a meaning and vote, exactly like the word game; Guess the Meaning works with idioms too. Meanings come from Wiktionary (credited after the reveal) and are trimmed to the first sense so the real one reads like a bluff. The deck is `idiom_data/fictionary_deck.json`.
+
 ## Daily Word (play anytime, share to WhatsApp)
 
 `/daily` is a two-minute game for family group chats. Everyone gets the same strange word each day (it changes at midnight Eastern).

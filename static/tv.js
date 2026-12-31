@@ -29,7 +29,8 @@ function topBar() {
 }
 
 function wordBlock(size) {
-  return `<div class="${size}"><div class="headword">${esc(S.word.w)}</div><div class="pos">${esc(S.word.pos)}</div></div>`;
+  const long = S.word.w.length > 22 ? ' longer' : S.word.w.length > 14 ? ' long' : '';
+  return `<div class="${size}"><div class="headword${long}">${esc(S.word.w)}</div><div class="pos">${esc(S.word.pos)}</div></div>`;
 }
 
 const views = {
@@ -82,11 +83,11 @@ const views = {
   },
   write() {
     return `${topBar()}<section class="panel big">
-      <span class="label">${S.mode === 'dasher' ? `${esc(S.dasherName)} found this word` : "Tonight's word is"}</span>
+      <span class="label">${S.mode === 'dasher' ? `${esc(S.dasherName)} found this ${isIdiom() ? 'idiom' : 'word'}` : `Tonight's ${isIdiom() ? 'idiom' : 'word'} is`}</span>
       ${wordBlock('big')}
       <p class="status">${S.game === 'meaning'
         ? `What does it mean? Write your best guess on your phone. ${esc(S.dasherName)} is judging this round.`
-        : "Write a fake definition on your phone that's convincing enough to fool everyone."}</p>
+        : `Write a fake ${DEF()} on your phone that's convincing enough to fool everyone.`}</p>
       ${people(S, 'progress')}
     </section>`;
   },
@@ -149,7 +150,7 @@ const views = {
 };
 
 function realCard() {
-  return `<div class="def real"><span class="n">✓</span><span class="t">${esc(S.real)}<span class="tag"><span class="chip real">Real definition</span>${S.credit ? `<span>${esc(S.credit)}</span>` : ''}</span></span></div>`;
+  return `<div class="def real"><span class="n">✓</span><span class="t">${esc(S.real)}<span class="tag"><span class="chip real">Real ${DEF()}</span>${S.credit ? `<span>${esc(S.credit)}</span>` : ''}</span></span></div>`;
 }
 
 function tvGuesses(named) {

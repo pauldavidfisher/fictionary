@@ -51,7 +51,7 @@ function toast(msg, ok) {
   clearTimeout(toastTimer); toastTimer = setTimeout(() => $('toast').innerHTML = '', 4500);
 }
 
-const word = (size = '') => `<div><div class="headword" ${size}>${esc(S.word.w)}</div><div class="pos">${esc(S.word.pos)}</div></div>`;
+const word = (size = '') => `<div><div class="headword${S.word.w.length > 16 ? ' long' : ''}" ${size}>${esc(S.word.w)}</div><div class="pos">${esc(S.word.pos)}</div></div>`;
 const vipBox = inner => `<div class="vip"><span class="label">★ You run the game</span>${inner}</div>`;
 const waitingNames = () => S.players.filter(p => p.waiting).map(p => esc(p.name));
 
@@ -78,17 +78,20 @@ const views = {
           <button data-act="game" data-v="fictionary" aria-pressed="${!meaning}"><b>Fictionary</b><small>Write fake definitions and fool everyone.</small></button>
           <button data-act="game" data-v="meaning" aria-pressed="${meaning}"><b>Guess the Meaning</b><small>Guess what the word means. A judge rates each guess.</small></button></div></div>
         <div class="field"><span>Where the words come from</span><div class="seg">
-          <button data-act="mode" data-v="deck" aria-pressed="${S.mode === 'deck'}"><b>Word deck</b><small>The game draws an obscure word.</small></button>
+          <button data-act="mode" data-v="deck" aria-pressed="${S.mode === 'deck'}"><b>${S.deck === 'idioms' ? 'Idiom deck' : 'Word deck'}</b><small>${S.deck === 'idioms' ? 'The game draws a little-known idiom.' : 'The game draws an obscure word.'}</small></button>
           <button data-act="mode" data-v="dasher" aria-pressed="${S.mode === 'dasher'}"><b>${meaning ? 'Judge picks' : 'Dasher picks'}</b><small>Players take turns bringing a real word.</small></button></div></div>
-        ${S.dictionary ? '<p class="sub">Real definitions come from Merriam-Webster.</p>' : ''}
+        <div class="field"><span>Deck</span><div class="seg">
+          <button data-act="deck" data-v="words" aria-pressed="${S.deck !== 'idioms'}"><b>Strange words</b><small>Real but bizarre words, like gongoozler.</small></button>
+          <button data-act="deck" data-v="idioms" aria-pressed="${S.deck === 'idioms'}"><b>Idioms</b><small>Real but little-known sayings, like "be mother".</small></button></div></div>
+        ${S.deck === 'idioms' ? '<p class="sub">Idioms and their meanings come from Wiktionary.</p>' : S.dictionary ? '<p class="sub">Real definitions come from Merriam-Webster.</p>' : ''}
         <label class="field"><span>Rounds</span><select id="rounds">${[3, 5, 7, 10].map(r => `<option ${r === S.rounds ? 'selected' : ''}>${r}</option>`).join('')}</select></label>
         <button class="btn big" data-act="start" ${n < S.minPlayers ? 'disabled' : ''}>${n < S.minPlayers ? `Need ${S.minPlayers - n} more player${S.minPlayers - n > 1 ? 's' : ''}` : `Start game with ${n} players`}</button>`;
     } else {
-      main += `<p class="sub">${esc(S.vipName)} will start the game: <b>${meaning ? 'Guess the Meaning' : 'Fictionary'}</b>. ${S.mode === 'deck' ? 'Words come from the deck' : `Players take turns as ${meaning ? 'judge' : 'dasher'}`}, ${S.rounds} rounds.</p>`;
+      main += `<p class="sub">${esc(S.vipName)} will start the game: <b>${meaning ? 'Guess the Meaning' : 'Fictionary'}</b>. ${S.mode === 'deck' ? (S.deck === 'idioms' ? 'Idioms come from the deck' : 'Words come from the deck') : `Players take turns as ${meaning ? 'judge' : 'dasher'}`}, ${S.rounds} rounds.</p>`;
     }
     main += `<button class="ghost" data-act="invite">Invite someone to room ${esc(S.code)}</button>
       <p class="sub">Friends somewhere else can join with code <b>${esc(S.code)}</b> at ${esc(S.host)}. To put the game on another TV, open <b>${esc(S.host)}/tv</b> on it.</p>`;
-    return { key: `lobby${me.vip}${S.mode}${S.game}${S.rounds}${n}`, main, status: playersBox(me.vip) };
+    return { key: `lobby${me.vip}${S.mode}${S.game}${S.deck}${S.rounds}${n}`, main, status: playersBox(me.vip) };
   },
   dasher() {
     const me = S.me;
@@ -115,8 +118,8 @@ const views = {
     const me = S.me;
     let key, main;
     if (!me.playing) { key = 'w-out'; main = `<h2>You're in for the next round</h2><p class="sub">This round started before you joined.</p>`; }
-    else if (me.dasher && S.game === 'meaning') { key = 'w-judge' + S.word.w; main = `<span class="label">You're the judge</span>${word()}<p class="sub">Real definition: <b>${esc(me.real)}</b></p><p class="sub">Everyone else is guessing what it means. Next you'll rate each guess.</p>`; }
-    else if (me.dasher) { key = 'w-dash' + S.word.w; main = `<span class="label">You're the dasher</span>${word()}<p class="sub">Real definition: <b>${esc(me.real)}</b></p><p class="sub">Everyone else is writing bluffs. You score 3 if nobody finds the real one.</p>`; }
+    else if (me.dasher && S.game === 'meaning') { key = 'w-judge' + S.word.w; main = `<span class="label">You're the judge</span>${word()}<p class="sub">Real ${DEF()}: <b>${esc(me.real)}</b></p><p class="sub">Everyone else is guessing what it means. Next you'll rate each guess.</p>`; }
+    else if (me.dasher) { key = 'w-dash' + S.word.w; main = `<span class="label">You're the dasher</span>${word()}<p class="sub">Real ${DEF()}: <b>${esc(me.real)}</b></p><p class="sub">Everyone else is writing bluffs. You score 3 if nobody finds the real one.</p>`; }
     else if (me.myText && !editing) { key = 'w-done' + S.word.w + me.myText; main = `<span class="label">Locked in</span>${word()}<div class="locked">${esc(me.myText)}</div><button class="ghost" data-act="edit">Change it</button>`; }
     else if (S.game === 'meaning') {
       key = 'w-edit' + S.word.w + S.round;
@@ -129,7 +132,7 @@ const views = {
     else {
       key = 'w-edit' + S.word.w + S.round;
       main = `<span class="label">Round ${S.round} · Write a bluff</span>${word()}
-        <label class="field"><span>Your fake definition</span><textarea id="fake" maxlength="160" placeholder="a small brass hook once used to…">${esc(me.myText || '')}</textarea></label>
+        <label class="field"><span>Your fake ${DEF()}</span><textarea id="fake" maxlength="160" placeholder="${isIdiom() ? 'to do something in a hurry…' : 'a small brass hook once used to…'}">${esc(me.myText || '')}</textarea></label>
         <p class="count" id="cnt">${(me.myText || '').length} / 160</p>
         <p class="sub">Write it the way a dictionary would. Short, plain and specific fools people best.</p>
         <button class="btn big" data-act="submit">Lock it in</button>`;
@@ -177,7 +180,7 @@ const views = {
   },
   judge() {
     const me = S.me;
-    const real = `<div class="realbox"><span class="label">Real definition</span><p>${esc(S.real)}</p>${S.credit ? `<small>${esc(S.credit)}</small>` : ''}</div>`;
+    const real = `<div class="realbox"><span class="label">Real ${DEF()}</span><p>${esc(S.real)}</p>${S.credit ? `<small>${esc(S.credit)}</small>` : ''}</div>`;
     if (me.judge) {
       const marks = S.guesses.map(g => g.tier === null || g.tier === undefined ? '-' : g.tier).join('');
       return {
@@ -198,7 +201,7 @@ const views = {
   results() {
     return {
       key: 'results' + S.round,
-      main: `<span class="label">Results</span>${word()}<div class="realbox"><span class="label">Real definition</span><p>${esc(S.real)}</p>${S.credit ? `<small>${esc(S.credit)}</small>` : ''}</div>${guessList(true)}`,
+      main: `<span class="label">Results</span>${word()}<div class="realbox"><span class="label">Real ${DEF()}</span><p>${esc(S.real)}</p>${S.credit ? `<small>${esc(S.credit)}</small>` : ''}</div>${guessList(true)}`,
       status: `<div class="card"><span class="label">Scores</span>${standings(S, { gains: true })}</div>`,
       vip: S.me.vip ? vipBox(`<button class="btn big" data-act="next">${S.round >= S.rounds ? 'Final results' : 'Next round'}</button>`) : ''
     };
@@ -262,6 +265,7 @@ const A = {
   },
   mode(b) { sock.emit('settings', { mode: b.dataset.v }); },
   game(b) { sock.emit('settings', { game: b.dataset.v }); },
+  deck(b) { sock.emit('settings', { deck: b.dataset.v }); },
   lookup() {
     const w = $('dw').value.trim();
     if (!w) return toast('Type a word first.');

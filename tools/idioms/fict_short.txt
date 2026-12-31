@@ -1,0 +1,1300 @@
+0|a boon and a bane — Something that is both a benefit and an affliction
+1|a cat in gloves catches no mice — One cannot obtain what one desires by being cautious; one must be aggressive
+2|a house divided against itself cannot stand — A group or organization that is weakened by internal dissent will not remain united
+3|above board — Openly, without deceit
+4|above the salt — Of high standing or honor
+5|act of Congress — An authorization that is extremely difficult to obtain, especially in a timely fashion
+6|add up — To make sense; to be reasonable or consistent
+7|against the run of play — Contrary to the flow of the game
+8|against the world — Usually of people, together, as a group, unit, or couple
+9|aim at — To create or design for a particular audience
+10|all duck or no dinner — All or nothing
+11|all ears — Listening intently; fully focused
+12|all eyes — Watching alertly or attentively
+13|all fingers and thumbs — Of a person, clumsy or awkward
+14|all kidding aside — Used to attempt to state a serious point in a jocular conversation
+15|all one's life's worth — A momentous matter; a very serious risk; a difficult task or situation
+16|all over the board — All over the map
+17|all over with — Completely finished; over
+18|all set — Ready, prepared, equipped
+19|all sizzle and no steak — A thing or person which fails to measure up to its description or advance promotion
+20|all the same — Anyway; nevertheless; nonetheless
+21|all the tea in China — Something very valuable or priceless
+22|all the while — At the same time as, usually over an extended period
+23|all things come to those who wait — A patient person will be satisfied in due time; patience is a virtue
+24|all thumbs — Clumsy; awkward; not dextrous
+25|all to smash — Ruined; bankrupt
+26|all very well — All right to a certain extent, but problematic beyond that, or for other people
+27|all your base are belong to us — Used to tout victory over an opponent, or simply as a humorous catchphrase
+28|almost doesn't count — Near success (or near accuracy) is not adequate
+29|along about — Approximately; at around some time
+30|along the lines of — Similar to, but not exactly equal
+31|an army marches on its stomach — One must eat properly if one wants to perform tasks well
+32|and change — And some quantity, but less than the increment to the next round number
+33|and the like — And other similar items; et cetera
+34|and whatnot — And so on; et cetera
+35|another nail in someone's coffin — An event that increases the likelihood of or causes further failure
+36|any way one slices it — From any perspective; in every case
+37|anyone's guess — A mystery; something unknown or unpredictable
+38|anything goes — There are no rules or restrictions
+39|are you deaf — A rhetorical question asked to confront a nondeaf interlocutor who has failed to hear something
+40|arm's length — Distant, detached
+41|arrive at — To reach (an objective or conclusion)
+42|as all get-out — Extremely; to a superlative degree; very much
+43|as it happens — By coincidence, incidentally
+44|as luck would have it — By good fortune; fortunately or luckily
+45|as yet — Up to the present
+46|as you know — as it is already known
+47|ask after — To enquire about the health or progress (of someone)
+48|ask around — To enquire of different people about something
+49|ask for it — To provoke an unwanted action; to invite a problem or fail to prevent one
+50|ask round — To enquire of several people
+51|at a canter — Without much effort; effortlessly; easily
+52|at a pinch — by a small margin or amount
+53|at a stand — In a state of confusion or uncertainty; undecided what to do next
+54|at bay — Unable to come closer; at a distance
+55|at bottom — Really, basically, fundamentally
+56|at daggers drawn — In a state of open hostility
+57|at last — After a long time; eventually
+58|at one's fingertips — Readily available
+59|at pains — Making careful effort (to)
+60|at peace with — Not disturbed or upset by
+61|at rest — Not moving; stationary
+62|at sea — In a state of confusion or bewilderment
+63|at stake — At issue, at risk
+64|at the feet of — As a disciple, student, subordinate or worshiper of
+65|at the wheel — Driving; in control of a vehicle
+66|at variance — Not in accord; in a state of disagreement
+67|at will — At one's preference; as one sees fit
+68|Attic salt — Pointed and delicate wit
+69|autumn romance — A romantic relationship which occurs in a later stage of life
+70|baby elephant in the room — An obvious but mostly inconsequential issue
+71|baby step — A small effort made towards the completion of a much larger task
+72|bad joke — A situation that is badly planned, or illogical
+73|bad news — An irritating, troublesome or harmful object, situation or individual
+74|bail out on — To abandon (someone or something)
+75|bail out — To rescue, especially financially
+76|baker's dozen — Thirteen; a group of thirteen
+77|ballpark figure — An educated guess or estimation within acceptable bounds
+78|bang to rights — Red-handed, (caught) in the act
+79|bang up — Good, superior, excellent
+80|barking dogs seldom bite — People who make threats rarely carry them out
+81|bat a thousand — To achieve success at each attempt
+82|bat five hundred — To be successful half of the time; to have a success rate of 50%
+83|be a hundred years too early — To be so immature and unprepared as to have no hope of achieving an accomplishment
+84|be around — To be alive, existent, or present
+85|be in and out — To enter somewhere, and then quickly leave
+86|be on to — To figure out; to realize the truth
+87|be oneself — To behave or act naturally, without regard to how this behavior is perceived by others
+88|bear a hand — To make haste; to help quickly
+89|bear fruit — Of an effort, endeavor, etc., to produce good results; to yield benefits; to succeed
+90|beat as one — To share the same feelings
+91|beat to the punch — To carry out an action before another person is able to do so
+92|become of — to happen to, to occur to
+93|below par — Not up to the average or normal standard
+94|bend someone's ear — To bore; to talk too long, especially to one particular person
+95|beneath the surface — Beyond what is obvious
+96|benevolent overlord — A person in a position of power who does not act tyrannically
+97|bent on — Completely determined; obstinate
+98|best regards — Used as a polite closing of a letter
+99|best-kept secret — Something interesting or important but not well-known
+100|big boy — A large object or person
+101|big bucks — Lots of money
+102|big cheese — A very important figure, especially a high-ranking person in an organization
+103|big name — A widely-known reputation, especially one that is favorable
+104|big shop — A large, regular purchase of groceries; as opposed to ad hoc or impulse purchases
+105|big shot — A person with a reputation of importance or power
+106|big talk — Statements which are boastful or exaggerated
+107|bigger than Ben Hur — huge, extravagant
+108|bird in the bosom — A secret pledge that one makes for another
+109|bit by bit — A small amount at a time
+110|bite someone's head off — To severely berate someone
+111|bite to eat — A snack or quick meal
+112|black babies — Third-world charities, the missions
+113|black gold — Raw petroleum; crude oil
+114|black hat — A villain in a story, especially in a Western (a film or other work of the Western genre)
+115|black over Bill's mother's — Describing rain-bearing dark clouds on the horizon
+116|blanket term — A word or phrase that is used to describe multiple groups of related things
+117|blast off — to begin ascent under rocket power
+118|blaze away — To fire (firearms) repeatedly
+119|bless you — Said to someone who has just sneezed, as a polite remark
+120|blessed event — The birth of a baby
+121|block out — To prevent (a thought) from entering one's mind
+122|blocking and tackling — Basic tasks or skills in an undertaking or occupation
+123|blow a fuse — To lose one's temper; to become enraged
+124|blow away — To utterly destroy, especially with overwhelming force
+125|blow this pop stand — To exit or remove oneself from a less than exciting location or environment
+126|blow this Popsicle stand — To leave a place, often with anger or anticipation of going somewhere more exciting
+127|blue moon — A long time
+128|blue ribbon — Highly superior in quality, style, substance, prestige, etc
+129|bogged down — Stuck; mired, as in detail, difficulty; delayed or made slower
+130|boiling point — The state of being heated, with high aggression
+131|bolt bucket — A machine, especially an automobile. Implies that the machine is clunky or unreliable
+132|bolt from the blue — A complete surprise; something totally unexpected
+133|bomb out — To fail; to produce no or very poor results; to drop out of or be eliminated from a competition
+134|boon and bane — Something that is both a benefit and an affliction
+135|boot camp — Any short, often intensive course of training
+136|bottle up — To keep suppressed and hidden
+137|bottom dollar — The last of one's money; all of one's money
+138|bottom line — The summary or result; the most important information
+139|bottom of the line — The worst or lowest quality on the market, especially among a range of products
+140|bounce back — To recover from a negative situation without seemingly any damage
+141|bow out — To resign, or leave, with one's credibility or reputation still intact
+142|bowl of cherries — An enjoyable experience
+143|bowl over — To overwhelm; to cause to fall to the ground
+144|boy howdy — Expresses strong support or agreement
+145|boy in the boat — The human clitoris
+146|brain surgeon — Someone very intelligent and skillful
+147|brazen out — To face up to or confront (one's own misconduct or deceit) without shame
+148|bread and circuses — Food and entertainment provided by the state, particularly if intended to placate the people
+149|break cover — To disclose one's real thoughts and intentions
+150|break one's duck — To do something for the first time
+151|break out — To bring out from storage, use, or present
+152|break ranks — To publicly disagree with one's own group or organization
+153|break someone's heart — To cause a person to feel grief, disappointment, or sadness
+154|break the buck — To fall below the value of one dollar per share
+155|break the mold — To depart from a traditional pattern; to defy convention
+156|breathe down someone's neck — To follow or supervise someone too closely, causing discomfort for that person
+157|breathe easy — To relax or feel secure about something
+158|bright line — A clear distinction in the context of a legal, moral, ethical, or analytical judgment
+159|bright side — A consoling aspect of a difficult situation
+160|bright spark — A person who is intelligent, clever or quick-witted
+161|broad shoulders — the ability to take criticism, or accept responsibility
+162|broad strokes — Major features or key points; outline
+163|brown thumb — A lack of skill at growing plants; a poor gardening skill
+164|brownie point — Credit or praise for good work or a good deed, often for the express purpose of currying favor
+165|buck for — To strive for persistently; to try hard to obtain (a promotion, raise, etc.)
+166|bug storm — A large number of insects in the air, especially when passed through by a vehicle
+167|build on sand — To put something in an unstable position by failing to give it a secure foundation
+168|bundle off — To send someone away quickly and without fussing
+169|burn the candle at both ends — To work hard night and day; to sleep late and wake up early; to overwork or overexert oneself
+170|bust chops — To nag; to berate or hound in an effort to elicit action
+171|but seriously folks — Used to redirect attention to immediately preceding a failed attempt at humor
+172|butt heads — To argue uncompromisingly
+173|butt out — To tell someone rudely to leave them alone or not get involved in what they're doing
+174|buy time — To purposefully cause a delay, in order to achieve something else
+175|by a long shot — By a wide margin; indicates a very big difference or disparity
+176|by far — To a considerably large extent, easily
+177|by halves — Partially, incompletely; inadequately, halfheartedly, shoddily
+178|by trade — As a profession; professionally
+179|by virtue of — (originally) By the authority or power of; (now) because of; on the grounds of; by reason of
+180|cake walk — Something extremely easy
+181|call out — To specify, especially in detail
+182|call someone's number — To focus on someone, asking them to prove themselves
+183|can't help — To be unable to avoid a situation, or stop something from happening
+184|cap in hand — In a humble and respectful manner
+185|cap over the windmill — In a bizarre or eccentric manner
+186|captain's pick — A decision made by a leader without consulting others
+187|carriage trade — Wealthy or upper-class people in general
+188|carry forward — To transfer to a new page, column, ledger, or similar entity
+189|carry on — To continue or proceed as before
+190|carry the mail — To work diligently; to serve as the principal performer of a demanding task or set of tasks
+191|carry through — To manage to execute; to perform successfully, all the way to the end
+192|cash in one's chips — To discontinue an activity, accepting whatever gains or losses one has incurred; to give up
+193|cat's cradle — Any complicated structure that appears to be without purpose
+194|cat's meow — A self-satisfied person
+195|catch flies — To have one's mouth wide open for a prolonged period
+196|catch heat — To get into trouble with somebody; to be scolded or chastised
+197|catch it — To be severely reprimanded, punished, or beaten
+198|catch napping — To surprise; to take advantage of the lack of watchfulness of
+199|catch sight of — to see for a brief period; to get a glimpse of
+200|catch someone napping — To take advantage of someone's inattention
+201|caught short — unprepared or without enough of something when it is needed
+202|caught up — Involuntarily involved in a situation
+203|chalk off — To record a score or event, as if on a chalkboard
+204|chances are — It is likely that, it is probable that
+205|change hands — To become the property of someone else; to be bought or sold
+206|change over — to convert to, to make a transition from one system to another
+207|change the channel — To redirect someone’s attention
+208|charity begins at home — One should help the people closest to oneself before thinking of helping others
+209|chase rainbows — To pursue unrealistic or fanciful goals
+210|cheap thrill — Something simple and inexpensive done for pleasure
+211|cheeky monkey — An impudent person, usually a child
+212|cheer up — To become happier or less downcast
+213|chess piece — A person being manipulated by another, being used to some end
+214|chew up — To ruin (especially land), by digging
+215|chicken feed — A very small or insignificant quantity, especially of money
+216|chicken scratch — Cramped or illegible handwriting
+217|child's play — Something particularly easy or simple
+218|chime in — To talk; to join in conversation or discussion
+219|chink up — To fill cracks in something, for example a wall
+220|chip shot — Something that is easy to do or to achieve
+221|choke off — To get rid of; to cause to come to an end
+222|circle the wagons — To prepare to defend against an attack or criticism
+223|civil tongue — A polite manner of speaking
+224|claim to fame — That for which one has bragging rights; one’s reason for being well-known or famous
+225|clear as mud — Unclear; difficult or impossible to understand or interpret
+226|clear cut — Straightforward, obvious, simple, or basic
+227|clog up — To block something completely and physically
+228|closet case — A person who is shunned, ignored, or considered to be an embarrassment
+229|cold cash — Money, regarded as an incentive that can override any doubts or ethical concerns
+230|cold chills — Feelings of fear
+231|collect dust — To remain untouched and unused for a long period of time
+232|come clean — To confess; admit the truth
+233|come down to earth — To be brought back to reality; to emerge from a daydream
+234|come down to us — To survive to the present day; to be extant in some form
+235|come down to — To entirely depend upon a single factor; basically, ultimately or in essence
+236|come full circle — To make a complete change or reform
+237|come into being — To form; to start to exist
+238|come on over — to visit someone's home or other location
+239|come online — To enter service or become active
+240|come out of one's shell — To become more socially active or gregarious
+241|come out — To come out of the closet
+242|come to an end — To stop; to cease; to no longer continue
+243|come to mind — To appear in one's thoughts
+244|come to oneself — To gain consciousness or self-control
+245|come up — To emerge or become known, especially unexpectedly
+246|common purse — A shared or community fund
+247|common run — Ordinary persons, things, or events
+248|cool head — A calm, focused demeanor and mindset; a person having such characteristics
+249|coon's age — A very long time
+250|cost cutting — The act of reducing one's spending
+251|cotton to — To like; approve of, accept, or tolerate
+252|couldn't carry a note in a bucket — Not musically talented, unable to sing
+253|country mile — A long way, a great distance
+254|cowboy up — To put on a more heterosexual manner, in order to fit in
+255|crack down — To take harsh action (against), as when enforcing a law or rule more stringently than before
+256|crank out — To produce in large volumes mechanically or as if by machine
+257|crank the handle — To perform a process; to do some work
+258|creature of habit — One who is prone to routine
+259|cross my heart — A declaration that the speaker is telling the truth
+260|cross of gold — A public policy which puts the interests of the rich ahead of those of the poor
+261|cross out — To strike out (something); to draw a line through (something)
+262|cross someone's palm — To pay for goods or a service
+263|cross the line — To overstep a boundary, rule, or limit; to go too far or do something unacceptable
+264|cross the Rubicon — To make an irreversible decision or to take an action with consequences
+265|crunch numbers — To figure; to do the math
+266|cry foul — To protest about something which appears to be unjust
+267|cry like a baby — Of an adult or older child, to bawl unabashedly and pitifully
+268|crying shame — A situation that is considered to be a disgrace, or deplorable
+269|curate's egg — A thing which has good and bad parts, but is overall spoiled by the bad
+270|cut a figure — To present an image; to make an impression
+271|cut and thrust — The use of vehement arguments
+272|cut below — Inferior to the norm
+273|cut in — To dance with someone who is already dancing by replacing his or her partner
+274|cut the mustard — To achieve the expected standard; to be effective or good enough; to suffice
+275|cut the umbilical cord — To end a child's overdependence on or overattachment to their parents
+276|cut up nasty — To become angry; to make a fuss
+277|dance of the seven veils — A striptease performance
+278|Daniel come to judgement — One who wisely settles a difficult matter
+279|dash off — To write quickly or informally
+280|dawn on — To occur to somebody; to be realized by
+281|day in the sun — A time of glory or ascendancy
+282|day or night — At any time; 24/7
+283|deep six — To discard, get rid of, or cancel; to completely put an end to something
+284|deep water — A difficult or embarrassing situation
+285|Delhi belly — Digestive illness or diarrhea, especially if suffered by a visitor to India
+286|delight in — To enjoy; to take pleasure in
+287|dig deep — To make a lot of effort with all one's resources
+288|dig out of a hole — To save someone or something from trouble
+289|dip into — To spend some of a source of money (such as one's savings)
+290|dirt file — A compilation of negative gossip or facts about someone
+291|Disgusted of Tunbridge Wells — A stereotypical vocal conservative curmudgeon
+292|dive in — To start a new endeavor enthusiastically and wholeheartedly
+293|do a number on — To damage, especially to a significant extent; to treat harshly; to produce ill effects in
+294|do away with — To abolish; to put an end to; to eliminate
+295|do down — To belittle or intimidate
+296|do one's business — Especially of a house pet: to defecate or urinate
+297|do right by — To treat, deal with, or act toward (someone) in a morally just, socially honorable fashion
+298|do someone's head in — To frustrate, infuriate, irritate or disturb someone
+299|do the dirty on — To treat (someone) in an unfair manner; to cheat or betray
+300|do up — To fasten (a piece of clothing, etc.); to tighten (a nut etc.)
+301|do what — An intensified version of what? or huh?, expressing surprise or lack of comprehension
+302|dog's breakfast — An unappealing mixture; a disorderly situation; a mess
+303|dog's life — A miserable, wretched existence
+304|dollar-sign eyes — Greediness, or a moment of greediness, for money
+305|done deal — An agreement that has been finally resolved or decided
+306|double booked — Of a single resource, reserved for two different users at the same time
+307|down at heel — Shabbily dressed, slovenly; impoverished; shabby, dilapidated
+308|down on one's uppers — impecunious, lacking money
+309|down the toilet — Into a state of collapse or failure: wasted, squandered; irretrievable
+310|draw a line — To delimit a boundary or border
+311|draw stumps — To cease doing something, at least for the day
+312|drift apart — To lose contact, to lose one's friendship or closeness
+313|drive a coach and horses through — To spoil, break or render ineffective (a rule, plan or agreement)
+314|drive out — To push or to pull, i.e. to force, (someone or something) out of somewhere
+315|drop out — To leave (school, a race, etc.) prematurely and voluntarily
+316|drop the bomb — to reveal dramatic and unexpected news that changes a situation completely
+317|drum out — To remove, especially unfairly, from an organization or position of responsibility
+318|dumb as a doorknob — Very stupid
+319|dumb as dirt — Extremely stupid
+320|dust settles — A heated, angry, or confused atmosphere calms down
+321|dying quail — A pop fly which is hit weakly and falls in front of the outfielders
+322|eagle eye — Good eyesight
+323|early bath — The condition of being shown a red card in soccer
+324|easy on the eyes — Physically attractive; beautiful
+325|easy pickings — Something easily acquired or stolen
+326|eat away — To physically corrode or erode (something) gradually
+327|eat like a pig — To chew noisily, with one's mouth open, especially while consuming large quantities greedily
+328|eat one's seed corn — To consume what is meant for investment instead
+329|eleventh hour — A point in time which is nearly too late; the last minute
+330|empty vessels make the most sound — Talkative, opinionated people are often ignorant
+331|enough to make the angels weep — Something so distressing that it causes one to lose hope and faith
+332|escape fire — An unconventional or counterintuitive solution to a difficult problem
+333|every bit — Exactly, to its full degree
+334|exit stage left — An orderly and uneventful departure, timed so as not to detract or distract
+335|eye up — To examine (something or someone) closely (often, something or someone coveted)
+336|face value — No more or less than what is stated; a literal or direct meaning or interpretation
+337|fair game — Actions permissible by the rules
+338|fair to middling — Only tolerably good; somewhat favorable
+339|fair-weather friend — One who is friendly, helpful, or available only when it is advantageous or convenient to be so
+340|fall apart — To be emotionally in crisis
+341|fall out — To cease to be on friendly terms
+342|fall short — To be less satisfactory than expected; to be inadequate or insufficient
+343|far post — The goalpost furthest from where a cross is made
+344|farm out — To contract or subcontract (a task, responsibility, etc.) to another
+345|feathered oof-bird — Any large, plentiful source or supplier of money
+346|feed off — To get stimulus from (an external object)
+347|feed the dragon — To outsource (jobs) to the People's Republic of China
+348|field day — A great time or a great deal to do; a period of bustling activity
+349|fifth wheel — Anything superfluous or unnecessary
+350|fight a losing battle — To attempt a task or other endeavor in which there is no chance that it will succeed
+351|fill up — To annoy, or displease, by taunting, or by excessive nagging
+352|find out — To discover, as by asking or investigating
+353|finders, keepers — Whoever finds something is allowed to keep it
+354|finger on the pulse — An active interest in the latest developments (of some topic)
+355|fire drill — Any pointless, unproductive, useless, or chaotic activity
+356|firm up — To make (tentative plans) more definite
+357|fish to fry — A matter to attend to
+358|fit out — To provide a thing, a group, a person or oneself with requisites; to kit out
+359|fit to be tied — Very agitated or distressed; also, very angry; enraged, furious
+360|five will get you ten — I strongly believe
+361|flame up — To suddenly become extremely angry
+362|flash back — To recall or remember something; to experience a flashback
+363|flat out — At top speed
+364|flesh out — To complete; to create details from a basic outline, structure, or skeleton
+365|floor it — To depress the accelerator to the maximum extent
+366|flush out — To drive out or expose something or someone, as a game bird or other game animal from cover
+367|fly by — To pass or go past quickly, often without much interaction
+368|fly in the face of — To act in a manner highly contrary to; to counteract or contradict
+369|fly like a rock — to travel through the air with little or no benefit from aerodynamic lift
+370|fly the flag — To support one's country enthusiastically
+371|fold one's tent — To withdraw, especially in a discreet manner; to disengage; to quit
+372|follow through — To execute or complete a commitment
+373|food chain — A hierarchy
+374|fool's paradise — A state of happiness due to illusion or false hope
+375|foot-in-mouth disease — A tendency to make remarks that are embarrassingly wrong or inappropriate
+376|for a change — As a departure from the usual (whether deliberate or not)
+377|for good — In a way that is conclusive and final
+378|for goodness' sake — Used to express frustration, exasperation, annoyance
+379|for old times' sake — An appeal to the nostalgia of prior experiences to convince someone to do something
+380|for real and for true — Genuinely; truly
+381|for that matter — as far as that is concerned
+382|for the ages — Especially memorable and noteworthy; deserving to endure for a very long time
+383|for the love of me — no matter what I do; whatever I do
+384|for the taking — Available; able to be taken without difficulty
+385|forget oneself — to lose one's dignity, temper, or self-control
+386|fork off — to diverge into two or more separate paths
+387|forked tongue — The characteristic of deceptiveness; duplicity; untruthfulness
+388|foul up — To make a mistake, to go wrong
+389|four-leaf clover — A bringer of good luck
+390|free lunch — Something obtained without any payment, obligation or effort
+391|fresh start — A new beginning, without prejudices
+392|friend of Bill W. — A recovering alcoholic, especially one who is a member of the organization Alcoholics Anonymous
+393|from hunger — Of poor quality; tolerable only in desperate circumstances
+394|from pillar to post — From one place, place, or thing to another, hither and thither
+395|from scratch — From the beginning; starting with no advantage or prior preparation
+396|from the get-go — From the very beginning; from the outset; immediately upon starting
+397|from the word go — From the very beginning; from the outset; immediately upon starting
+398|from time to time — Occasionally; sometimes; once in a while
+399|full tilt — As quickly as possible; very rapidly
+400|fun and games — Recreation; nothing serious; easy, enjoyable activities
+401|funny bone — The ulnar nerve in the elbow, which, when hit, causes a tingling sensation
+402|funny stuff — Irregular, often illegal, activities
+403|gall and wormwood — bitterness and resentment
+404|game plan — Any strategy devised to reach a given objective
+405|garage queen — An automobile kept carefully in very good condition and rarely driven
+406|garden variety — Ordinary, common, or unexceptional
+407|gear up — To prepare for an activity
+408|genuine article — An authentic thing, as opposed to an imitation
+409|get a room — Used to instruct a couple to stop displaying romantic or physical affection in public
+410|get amongst it — To throw oneself into doing something, especially a leisure activity or something physical
+411|get down — To relax and enjoy oneself completely; be uninhibited in one's enjoyment
+412|get into one's stride — To become familiar with something
+413|get into the act — To participate in an activity, especially a successful or attractive one
+414|get it how one lives — To achieve wealth or success by any means necessary
+415|get moving — To start hurrying to undertake a task
+416|get off lightly — To end up with a mild punishment, or without serious harm
+417|get one's fill — to be satisfied, to have enough of something
+418|get one's marching orders — To be dismissed disgracefully
+419|get one's skates on — To start doing something quickly; to stop procrastinating; to hurry up
+420|get out of Dodge — To leave, especially to leave a difficult or dangerous environment with all possible haste
+421|get out of here — An exclamation of disbelief
+422|get over oneself — To cease to be vain and self-obsessed
+423|get the memo — To be aware of the current state of affairs
+424|get the word out — To make some information more widely known
+425|get together — To start dating; to start being a couple
+426|give a hoot — To care about; to place value on something
+427|give away the farm — To pay more than one should have; to pay more than fair market value
+428|give curry — To direct abusive language at (someone) angrily
+429|give oneself airs — To act pretentiously, or in a snobbish manner; to swagger
+430|give out — To complain, sulk, chastise
+431|give someone a break — To stop harassing or demanding from someone
+432|give someone Hail Columbia — To scold someone severely
+433|give someone line — To allow a person more or less liberty until it is convenient to stop or check him/her
+434|give someone the heave-ho — To fire, expel or break up with someone
+435|give the axe — To fire (dismiss from employment)
+436|give the lie to — To reveal or prove (something) to be false; to refute
+437|go a long way — To be adequate or helpful for a significant amount of time
+438|go all out — To reserve nothing; to put forth all possible effort or resources
+439|go all the way — To continue to the conclusion of a task or project
+440|go along to get along — To conform in order to have acceptance and security
+441|go around the houses — To do something (especially to speak) circuitously
+442|go back in time — To talk about history or the past
+443|go ballistic — To become very angry and irrational
+444|go begging — To be available but wasted, unused, or not actualized
+445|go by the board — To fall or to go overboard; to be cast over the side of a ship
+446|go by the wayside — To become obsolete or outmoded
+447|go down that road — To settle a way of doing something; do decide to do something in a particular way
+448|go for the gold — To attempt to achieve the maximum result or reward in an endeavour
+449|go in with — To commit to something with; to partner with
+450|go nowhere — To fail to progress, to fail to attain a favorable result or outcome
+451|go off at score — To break suddenly into a gallop
+452|go off the boil — To lose interest; to pall
+453|go places — To make progress or achieve success
+454|go so far as — To reach an unexpected extent in doing something
+455|go south — To become unfavorable; to decrease; to take a turn for the worse
+456|go through with — To carry out (something planned or promised); to proceed with or continue with
+457|go to the mat — To continue to struggle or fight until either victorious or defeated
+458|go to the wall — To make an all-out effort
+459|go wild — To become very noisy and excited
+460|go with — To choose or accept (a suggestion)
+461|go wrong — To worsen; to fail or go amiss; to have a bad outcome
+462|golden goose — Something that generates much profit or gives great advantages
+463|golden handshake — A generous severance payment, especially as an inducement to leave employment
+464|golden mean — A position of balance between excess and deficiency
+465|good and — Very; plenty; exceptionally; quite, utterly
+466|good as one's word — Faithful to a promise one has made
+467|good graces — Favorable regard; personal approval; kindly treatment
+468|good job — Well done; congratulations!
+469|good-time Charlie — An affable or happy-go-lucky carefree convivial man
+470|goodness gracious — Expressing great surprise
+471|goodness me — An expression of mild surprise
+472|goodnight Irene — An involuntary departure
+473|grand scheme — The totality of the situation approached objectively; the big picture
+474|granny dumping — The abandonment of an elderly relative in a public place, e.g. a hospital
+475|grasp all, lose all — One who pursues too much may not gain anything
+476|grease monkey — A mechanic, often with the specific connotation of an automobile mechanic
+477|great beyond — the afterlife
+478|great deal — Large number, amount, or extent; profusion
+479|great haste makes great waste — Doing things too quickly results in mistakes
+480|green about the gills — Ill or unwell, especially as indicated by one's appearance
+481|green light — Approval, or permission to proceed
+482|grow out of — To become too physically large for something, especially clothes
+483|grow up — To stop acting as or like a child (often used as an imperative interjection)
+484|gum up — To make non-functional; to interfere with or put into a state of disorder; to ruin
+485|gut check — An honest, reflective appraisal of one's true feelings concerning a matter of concern
+486|halcyon days — A period of calm, usually in the past and often nostalgic
+487|half a mind — A moderate inclination
+488|halfway decent — Good - better than expected
+489|hand in glove — In very close cooperation
+490|hand it to someone — To give somebody credit or praise
+491|hand someone their head — To destroy; to defeat utterly
+492|hands down — Without much effort; easily
+493|happen along — To arrive by chance; to occur by happenstance
+494|hard cheese — An unsympathetic retort to someone suffering misfortune
+495|hard done by — used, cheated, or exploited by
+496|hard feelings — Resentment, anger
+497|harden someone's heart — To make someone more resistant to something
+498|have a go — To attack someone physically; to have a fight
+499|have a good one — To enjoy an event or occasion, especially a holiday or one's birthday
+500|have a mountain to climb — To face a difficult task or challenge
+501|have a seat — A polite directive to sit down
+502|have a word — To speak to someone, usually and especially in private, often in order to admonish
+503|have blood on one's hands — To be responsible for a violent act
+504|have had it — To have endured all that one can
+505|have in mind — To consider, to contemplate, to intend
+506|have it large — To engage intensely in pleasure-seeking activities
+507|have legs — To have endurance; to have prospects to exist or go on for a long time
+508|have someone on toast — To have somebody in one's power, or in a compromising or helpless position
+509|have someone's head — To punish someone severely, as by sacking (firing), imprisonment, or similarly harsh penalties
+510|have someone's hide — To punish or subdue someone
+511|have up — To accuse, arrest, try for a criminal act
+512|heart balm — Something that soothes a person's fears or emotions
+513|heat wave — A period of exceptionally hot weather
+514|hem and haw — To discuss, deliberate, or contemplate rather than taking action or making up one's mind
+515|hen's tooth — Anything not naturally occurring
+516|hide in plain sight — To be unnoticeable, by staying visible
+517|hide nor hair — A trace, indication, or evidence, especially of a person
+518|hiding to nothing — A situation in which victory has little or no value, but defeat has a huge cost
+519|high ground — A position of advantage or superiority in a conflict or competition
+520|high strangeness — A quality of being peculiar, bizarre, utterly absurd
+521|hike up — To lift; to tug or pull upwards
+522|hit someone for six — To affect in a devastating way by some unexpected news
+523|hit the bricks — To travel about, especially on foot
+524|hit the rocks — To reach a low point in one's pursuits
+525|hit the shelves — To become available for purchase
+526|hit upon — To think of; to discover or invent
+527|hold off — To delay (someone or something) temporarily; to keep at bay
+528|hold on — To keep; to store something for someone
+529|hold one's nerve — To stay calm facing nervousness
+530|hold one's peace — To refrain from speaking; to be silent
+531|hold over someone's head — To harp on; to remind continuously (especially of a misstep or defeat)
+532|hold the ring — To oversee a situation while attempting to remain uninvolved in it
+533|hold up — To detain by threatening, usually with a weapon, in order to commit robbery
+534|hold water — To withstand scrutiny or criticism; to be valid
+535|hold yew hard — Wait for a moment. Be patient
+536|holy catfish — Expressing terror, awe, surprise, astonishment, etc
+537|holy cow — An exclamation of surprise or astonishment
+538|holy crickets — An expression of surprise or astonishment
+539|home game — An athletic contest played in a team's own geographic area
+540|hop up — To make something, especially a machine, better (faster, bigger etc.); to soup up
+541|hopping mad — Extremely angry; furious to the point of outburst
+542|horse's mouth — An authentic source; someone who directly experienced or witnessed something
+543|hot air — Empty, confused, or exaggerated talk lacking meaning or substance; bluster
+544|hot hand — Used in reference to a player who makes a series of successful shots in a game
+545|hot stuff — An attractive person. (often used as a come-on or pickup line)
+546|how's the weather — Indicating a change of subject to unimportant topics
+547|hum and haw — To procrastinate; to take a long time before doing something or taking a decision
+548|hunger is the best spice — When one is hungry, anything will taste good
+549|hustle and bustle — A large amount of activity and work, usually in a noisy surrounding
+550|I see, said the blind man — Expressing confusion
+551|I'd say — It is my estimate or opinion
+552|I'll be — Expressing surprise
+553|I'll say — Used to indicate emphatic agreement
+554|I'm not being funny — Used as a softening preface to a statement that might be taken as offensive or malicious
+555|if nothing else — At the very least; as a minimum
+556|if only — I wish that; would (that) (archaic). Signifies a wish or desire for the present or the future
+557|if pigs had wings, they would fly — Expresses skepticism toward a hypothetical argument by another
+558|if you pay peanuts, you get monkeys — Offering a low payment or salary will not attract skilled workers or employees
+559|in a league of one's own — Far excelling even the closest contender; not having any worthy competition
+560|in bad odor — Regarded with disapproval; in a situation of being disliked; shunned
+561|in black and white — Explicitly, in writing, clearly and without doubt or misunderstanding, without any grey areas
+562|in droves — In large numbers, or great crowds
+563|in light of — Given, considering
+564|in one's right mind — Thinking clearly, sensibly, and reasonably
+565|in one's wildest dreams — Much better than one could ever expect
+566|in rare form — Operating or performing at a high level or at one's best; extreme
+567|in shape — In a good state of physical fitness or bodily appearance
+568|in spite of — Despite, irrespective of, notwithstanding
+569|in stitches — Laughing vigorously; very amused; aching due to convulsive laughter
+570|in stride — Without disturbing one's course of activities
+571|in the books — Finished; concluded; able to be regarded as a matter of record
+572|in the dock — Under accusation, scrutiny; subject to critical inspection
+573|in the first place — To begin with; earlier; firstly; originally; at the start
+574|in the flower of one's youth — When one was young and happy
+575|in the front row — Able to witness everything
+576|in the here and now — In present practice rather than in theory; with the priority of palpably and actually existing
+577|in the least — At all, in the slightest, in any way
+578|in the offing — At a distance, but visible
+579|in the raw — In the natural state; in real life
+580|in the thick of it — In a precarious situation; in the trenches; up to one's elbows; knee-deep
+581|in the wink of an eye — Instantaneously; extremely quickly
+582|in this day and age — In the current era of history
+583|in touch — In contact, or in communication
+584|in unity, there is strength — More can be accomplished by a team with a common goal than by individuals
+585|in vain — Without success or a result; ending in failure
+586|it can't be helped — It is inevitable. There is no alternative
+587|it pays to advertise — Good qualities do not get rewarded automatically
+588|it's all good — Used to express unconcern
+589|itch the ditch — To masturbate by stimulating one's vagina
+590|itchy feet — A strong desire to travel; wanderlust
+591|jam today — The availability of a resource at the present date
+592|jaw away — to jabber; to gabble; to ramble
+593|jet set — A social class of wealthy people who travel for pleasure
+594|jog on — To continue with one's pursuit
+595|John Henry — One's signature
+596|join forces — To combine labour, to come together, to unite
+597|jot down — to write down hurriedly; to make a note of
+598|judge not, that ye be not judged — One should not criticize others if one is not prepared to be criticized in return
+599|jump the queue — To receive preferential treatment
+600|junkyard dog — An animal or person with an especially nasty and combative demeanor
+601|just about — Approximately, very nearly
+602|just the same — Anyway; nevertheless
+603|keel over — To collapse in a faint; to black out, to swoon
+604|keep it up — To maintain or continue a positive streak
+605|kick at the can — An attempt or an opportunity
+606|kick off — To start; to launch; to set in motion
+607|kick out — To eject, dismiss, expel, or forcefully remove (someone or something)
+608|kick some tires — To shop for a vehicle or other item to purchase or in which to invest
+609|kids will be kids — Children cannot be expected to act like adults
+610|kind of — Slightly; somewhat; sort of
+611|king's ransom — A very large sum of money
+612|knee-high to a grasshopper — short; especially relating to when the subject was a small child
+613|knock out of the box — To cause something to be replaced by something else
+614|knock out — To render unconscious, as by a blow to the head
+615|knock some sense into — To reprimand or reform someone vigorously
+616|knock someone off their perch — To defeat or overcome someone who was in a dominant position
+617|know like a book — To have an extensive and penetrating understanding of (something or someone)
+618|knuckle down — To get to work; to focus on a task
+619|land legs — A sense of balance, slowly regained after a time at sea
+620|large and in charge — Dominating or controlling a situation with confidence and aplomb
+621|last thing — late in the day
+622|latch onto — To obtain, acquire or get and keep hold of something
+623|laugh a minute — A funny thing or person
+624|laugh out of court — To dismiss as silly something presented with genuine conviction or treated seriously
+625|lay an egg — To produce a failure or flop; to do something which is unsuccessful
+626|lay by the heels — To fetter, to shackle; to imprison
+627|lay eggs — To produce a string of failures or flops
+628|lay on the line — To state strongly, clearly, and accurately
+629|lead by the nose — To cause to follow blindly
+630|lead nowhere — to have no purpose, to result in nothing
+631|lead on — To mislead, to try to make someone believe a lie
+632|leap to mind — To appear suddenly in one's thoughts
+633|leave no stone unturned — To search or investigate thoroughly
+634|leave someone holding the baby — To abandon someone and put them in a position where they must take the responsibility or blame
+635|lend itself to — To be suitable for; be amenable to
+636|let a thousand flowers bloom — One should not interfere with promising developments in their early stages
+637|let down — To disappoint; to betray or fail somebody
+638|let fly — To strike or release a projectile with great force
+639|let on — to reveal or indicate, especially unintentionally or against one's wishes
+640|let something slip — To accidentally reveal a secret
+641|let well alone — Do not interfere
+642|licence to print money — A means of generating a large income with little effort
+643|lick into shape — To exert considerable effort to change (someone or something) into a desired state
+644|lie before — to put oneself at the whim of, to bow down to
+645|lie ill in one's mouth — To sound artificial or contradictory
+646|like a bag of ferrets — With a great deal of fuss, commotion, or physical jostling
+647|like a bull at a gate — charging into some task without much thought, taking action hastily
+648|like a cat in a strange garret — Having a feeling of uncertainty and misapprehension due to being in an unfamiliar situation
+649|like a chicken on a June bug — Very quickly; in short order
+650|like a chicken with the pip — In a weakened, confused, or sickly manner
+651|like a martin to his gourd — Straight, unerringly, directly
+652|like crack — Very addicting
+653|like molasses — Very slowly and gradually
+654|like shelling peas — Repetitive, but very easy
+655|like water — Abundantly; consumed rapidly or found in great quantity
+656|line one's pockets — To accumulate personal wealth, especially in an illegal or morally objectionable manner
+657|line up — To align; to put in alignment; to put in correct adjustment for smooth running
+658|lion's share — The majority; a large or generous portion
+659|lip service — Promising but empty talk; words without action or intention
+660|live it up — To enjoy oneself, to have fun
+661|live large — To have a lavish or overly extravagant lifestyle
+662|live up — To fulfil the expectations placed upon one
+663|live with — To regard as adequate or manageable although not entirely satisfactory; to accept; to tolerate
+664|living proof — A real-life person or thing which demonstrates the validity of a hypothesis
+665|loaded for bear — Thoroughly equipped, as for a demanding task or confrontation
+666|loaf about — To do nothing in particular; to be idle
+667|loaf around — to do nothing in particular, be idle
+668|Lone Ranger — A solitary, sometimes mysterious or heroic, person
+669|long arm — Influence; far-reaching power
+670|long green — Money, especially in the form of cash
+671|long pork — Human flesh
+672|look down on — To regard or treat as inferior
+673|look for a dog to kick — To seek someone or something to blame
+674|look here — Listen to me!
+675|look into — To investigate, explore, or consider
+676|look on — To watch; to observe without participating
+677|look round — To inspect a building or area
+678|look to — To seek inspiration or advice or reward from someone
+679|loose ends — Leftover items that have not been addressed or attended to
+680|lose ground — To suffer loss or disadvantage; to experience a setback
+681|lose heart — To despair; to experience reduced morale; to become disheartened
+682|lose sight of — To fail to remember; to overlook or neglect (something)
+683|lose the plot — To cease to behave in a consistent or rational manner
+684|lose track — To forget one's train of thought or temporarily misplace an item or its place in a sequence
+685|low road — A course of action which is undignified, wrongful, or otherwise unseemly
+686|lower than a snake's belly — Deeply low
+687|lucky dog — Someone with astounding good luck
+688|lump it — To endure, accept, put up with a situation one does not like
+689|made in Japan — Cheaply manufactured; of poor or low quality, (especially) if made in East Asia
+690|mail it in — To deliver a performance without commitment or effort, with lackluster results
+691|make a fist of — To do (something) reasonably successfully
+692|make a go of — To succeed in (something); especially, to succeed in making a living
+693|make a noise in the world — To attract great notoriety
+694|make a pig's ear of — To do badly; to make a mess of
+695|make a stick for one's own back — To make a decision that will have personally adverse consequences
+696|make book — To gamble, either by placing or taking bets
+697|make for — To set out to go (somewhere); to move towards
+698|make good — To achieve substantial success in life, often in business
+699|make headway — To progress; to move forward
+700|make heavy weather — To make progress only with difficulty
+701|make history — To do something that will be widely remembered for a long time
+702|make interesting — To make a bet out of; to bet money on
+703|make it do or do without — If you don't have a lot of money, extend the life of what you have
+704|make quick work of — To accomplish a specified task easily and quickly
+705|make someone's jaw drop — To cause someone to be very surprised or alarmed
+706|make someone's teeth itch — To bother or unsettle a person; to put someone on edge
+707|make up the numbers — To provide sufficient people to make an event worthwhile
+708|may the Force not be with you — Used to wish someone bad luck
+709|mean business — To be serious, especially where achieving a specific end against opposition is concerned
+710|mean streak — A defect in character characterized by persistent nastiness, viciousness, or malevolence
+711|mean the world to — To be loved or cared about a great deal by
+712|meet halfway — To compromise; to achieve a mutual accommodation
+713|mere mortal — An ordinary person, without special expertise or status
+714|Miller of Dee — Someone who lives independently and unattached to others, especially for selfish reasons
+715|mind one's language — To be careful to speak properly, especially concerning the avoidance of swear words
+716|mind the store — To take active responsibility for a group or process, especially within an organization
+717|mixed blessing — Something that has both good and bad features
+718|modest proposal — An idea which is especially extreme, unorthodox or distasteful, often put forward in jest
+719|Monday-morning quarterback — Someone who criticizes with hindsight
+720|monkey wrench — To introduce problems, to create unexpected trouble, to sabotage
+721|month of Sundays — A very long time; a period regarded as too long
+722|more than one bargained for — An unexpected and (usually) unwanted result of a decision or action
+723|mother lode — Any source of valuable or useful material
+724|mouthful of marbles — An indistinct, muffled or garbled manner of speaking
+725|move on — To continue; to proceed; to go on
+726|move out — To leave one's present location; to leave somewhere for another place
+727|muddle along — To live or work in an unorganized and unplanned way
+728|muddy up — To confuse (an issue or situation); to obscure or obfuscate (an issue or situation)
+729|mug's game — A foolish, profitless, or hopeless undertaking
+730|my eye — Expression of disapproval, disregard, disdain, disgust, or disbelief
+731|my foot — Indicates disapproval, disregard, disdain, disgust or disbelief
+732|my word — An expression of surprise
+733|nail down — to make something (e.g. a decision or plan) firm or certain
+734|name names — To identify specific people, especially people involved in misdeeds or other secretive activity
+735|nature calls — Used to indicate that someone (usually the speaker) feels a need to urinate or defecate
+736|near post — The goalpost nearest from which a cross is made
+737|neat as a new pin — Very clean or tidy
+738|next thing one knows — suddenly, out of the blue
+739|nip and tuck — So evenly matched that the advantage shifts from one to the other, and the outcome is uncertain
+740|no chance — Absolutely not; under no circumstances
+741|no horse in this race — No vested interest in the outcome of a contest or debate
+742|no prize for guessing — Used to form expressions emphasizing the unsurprising nature of what follows
+743|no skin off one's back — No harm to one
+744|no soap — It is (or was) a failure
+745|no way — Absolutely not; under no circumstances
+746|north forty — Farms, ranches, or agricultural land collectively
+747|not a chance — Absolutely not; no way
+748|not a minute too soon — at the last possible moment; just in time
+749|not as green as one is cabbage-looking — Not as naive or foolish as might be expected
+750|not at all — A conventional reply to an expression of gratitude
+751|not by any means — Not at all, not in the slightest
+752|not do someone any favors — To reflect badly on or to hurt in some way
+753|not for the world — Absolutely not; under no circumstances. A defiant no
+754|not in Kansas anymore — No longer in quiet and comfortable surroundings
+755|not in the slightest — not at all, not in any way
+756|not know one is born — To be spoiled; to have an easy life without appreciating it
+757|not know what hit one — To be extremely surprised by an event
+758|not likely — Absolutely not; under no circumstances; no way
+759|not on your nelly — Absolutely not; under no circumstances
+760|not worth a plug nickel — Having no or almost no value; worthless
+761|not worth a whistle — Worthless or pointless
+762|nothing doing — Absolutely not; definitely no
+763|nothing to it — Easy; simple or straightforward
+764|nowhere to be found — not present; missing or lost
+765|nudge nudge wink wink — A phrase used to hint that the speaker is euphemistically referring to something else
+766|odd and curious — On the Isle of Man, the common or general man
+767|odd fish — An unusual thing or eccentric person
+768|of a — on every; in the (followed by a noun indicating a certain time)
+769|off balance — Surprised; perplexed
+770|off board — Not on or in a means of transportation
+771|off chance — A possibility that is not likely or probable
+772|off like a prom dress — Making a start, or departing, very rapidly
+773|off one's box — Stoned or intoxicated
+774|off one's dot — Mad; insane
+775|off one's trolley — Having gone mad; insane
+776|off the bat — From the start; immediately; right away
+777|oh dark hundred — Some unspecified hour in the early morning (implies an unpleasant time to be awake)
+778|old as time — That has been around forever
+779|old head on young shoulders — Someone who has the wisdom of age during his or her physical youth
+780|old saw — A cliché, saying, or overused expression, especially a proverb or maxim
+781|old-fashioned look — A glance of disdain or disapproval
+782|on a shoestring — On a very tight budget; with few resources or little money
+783|on a sixpence — Within a very short distance
+784|on a whim — Without thinking seriously about the consequences
+785|on acid — Exaggerated, bizarre or unpredictable
+786|on all fours — On one's hands and knees
+787|on board — Joining in or participating
+788|on fire — Overwhelmed with emotion; beside oneself
+789|on ice — Not being used; temporarily unavailable or suspended; on hold
+790|on purpose — By design, as opposed to by accident; intentionally; deliberately
+791|on steroids — To a greater degree, exaggerating the characteristics of the previously named object
+792|on the anvil — In a state of discussion, formation, or preparation; not yet matured
+793|on the brain — Obsessively in mind
+794|on the bubble — Uncertain of success
+795|on the cards — Likely to occur, probable
+796|on the cuff — On credit, with payment to be made later
+797|on the down-low — In secret or nearly so, on a need-to-know basis
+798|on the game — Working as a prostitute
+799|on the gripping hand — from a third point of view
+800|on the heels of — In close pursuit of; close behind
+801|on the horn — On the telephone
+802|on the loose — Not incarcerated or in captivity; not under control
+803|on the move — Changing location; in motion
+804|on the one hand — From one point of view
+805|on the outs — On unfriendly terms; estranged
+806|on the outside, looking in — Excluded from a group, process, or opportunity, and feeling downhearted as a result
+807|on the plus side — Positively; from a favorable view or perspective
+808|on the point of — Very near to; ready to; just about to; such that something is imminent
+809|on the shelf — Laid aside
+810|on the skids — In decline; going downhill; in trouble
+811|on the street — Without a home; without the means to afford good shelter
+812|on the up-and-up — Legitimate; honest; upright
+813|one big happy family — A group of people who get along well together
+814|one flesh — Two people united by marriage
+815|one man and his dog — Almost nobody; very few people
+816|one side — A place where things are stored or reserved, as in
+817|one up — To outdo, to perform something slightly better than a competitor's prior effort
+818|one's heart in one's mouth — A state of nervousness
+819|one's socks off — With a large amount of effort or intensity
+820|one-man band — An organisation or business that is effectively run by only one person
+821|open doors — To lead to opportunities or social advantages
+822|open the batting — By extension, to commence proceedings (in general, not just in cricket)
+823|open the floodgates — To allow some action to proceed more swiftly or to a greater extent
+824|or else — Implies an unspecified threat if a preceding command is not fulfilled
+825|or what — Or something else; allows for the existence of an unexpressed alternative to what was said
+826|other side — The afterlife, as a supernatural realm inhabited by spirits of deceased people
+827|other than — Except, besides
+828|out of character — Inconsistent with someone's personality, disposition, or usual expected behaviour
+829|out of frame — Not in correct order or condition; irregular; disarranged
+830|out of luck — Experiencing a misfortune, especially if lacking recourse
+831|out of sight — Not yet attainable
+832|out of the mouths of babes — From the comments of children, who are honest and innocent, . . . (comes truth or wisdom)
+833|out of the running — No longer in a competition; eliminated from consideration
+834|out on the tiles — Out for a night on the town
+835|outside chance — A small likelihood; a remote possibility
+836|over nine thousand — Off the charts; through the roof (beyond expectations)
+837|over one's skis — Acting or speaking prematurely; getting ahead of oneself
+838|ox is in the ditch — This is a big problem; there is unavoidable or demanding work ahead
+839|pagoda tree — The opportunity to make money rapidly in British India
+840|Pandora's box — A source of unforeseen trouble; especially, one whose effects cannot be reversed
+841|paper trail — A written record, history, or collection of evidence
+842|paradise on earth — An ideal or idyllic place
+843|parcel out — To divide into portions or chunks; to ration
+844|pardon me — Sorry; said as an apology
+845|parting shot — An insult or barbed comment issued as the speaker departs or the conversation comes to an end
+846|party to — Privy to; having knowledge of
+847|pass muster — To meet or exceed a particular standard
+848|pass under the yoke — Of a defeated army, to be humiliated by the victors
+849|pay dividends — To bring about something good as a result of past effort or actions
+850|pay the penalty — To incur negative consequences of one's deeds; to suffer as a result of some choice
+851|pay the rent — Of a job or profession, to provide enough income for someone to afford a place to live
+852|peanut butter — To spread resources too thin
+853|pearls before swine — Something of value, beauty, refinement, or wisdom left to people who will not appreciate it
+854|pencil in — To provisionally schedule
+855|permanent shave — A throat-slitting
+856|phone in — To fulfill a responsibility with a minimum effort rather than the appropriate level of effort
+857|pick corners — To choose a preference (as in predicting which boxer will win a match)
+858|pick holes — To find weaknesses, errors or imperfections (in)
+859|pick of the litter — The best person or item in a group; the best that one has to offer
+860|pick up on — To notice, observe, learn, or understand, especially something otherwise overlooked
+861|pick up what someone is putting down — To understand, pay attention to, or learn from what someone says or does
+862|pile up — To collect or accumulate, as a backlog
+863|pin down — To identify something (e.g. a decision or plan) clearly or specifically
+864|pine away — To mourn or grieve so intensely as to slowly decline in health, vitality or energy
+865|pink slip — A notice of termination of employment
+866|plant a seed — To do something that will produce results or change in the future
+867|play ball — To start anything tumultuous
+868|play Cupid — To act as a matchmaker, trying to coerce or induce two people into a romantic relationship
+869|play hob with — mess with, cause trouble for
+870|play in Peoria — To receive widespread acceptance among members of the general American public
+871|play to the gallery — To appeal to the least sophisticated parts of an audience in order to obtain maximum approval
+872|plunge in — To start a new endeavor enthusiastically and wholeheartedly, though possibly without experience
+873|point blank — Directly; bluntly; without pretense or caution
+874|point fingers — To accuse people of being responsible for something bad
+875|point up — To emphasise or stress; to draw attention to
+876|poles apart — Totally opposite
+877|pony in the barn — An exciting and real prospect, something to be legitimately excited about
+878|poster child — One who is a prototypical or quintessential example of something
+879|pound sand — To engage in a simple, useless activity that anyone would reasonably know how to perform
+880|pound the pavement — To travel on foot; to walk or run
+881|prim and proper — prudish, straight-laced
+882|prime the pump — To engage in deficit spending
+883|prop up — To be at the bottom of (a league)
+884|pull a face — To make an abnormal facial expression, either intentionally or because of an emotion
+885|pull ahead — To move into a winning position (e.g. in a race or competition)
+886|pull faces — To make abnormal facial expressions, especially for amusement or to ridicule another person
+887|pull off — To achieve, accomplish, succeed at (something difficult)
+888|pull out of the fire — To save from impending failure, destruction, or defeat
+889|pull out of the hat — To select at random, or seemingly at random
+890|pull over — To come to a stop, and turn off the road (i.e. onto the roadside or hard shoulder)
+891|pull teeth — To do something that is especially difficult or effortful
+892|pull up — To move or bring (something) to the present location in its upright position
+893|pump out — To produce in large quantities
+894|put a damper on — To stop people from enjoying an activity
+895|put down — To insult, belittle, or demean
+896|put hair on someone's chest — To make a person (especially a male) stronger or more masculine or mature
+897|put in pledge — To pawn; to give as a guarantee
+898|put in with — To commit to something with; to partner with
+899|put it there — An invitation for the addressee to slap the speaker's palm in greeting or celebration
+900|put on the red light — To advertise oneself as a prostitute
+901|put one over — To succeed in a deception
+902|put one's finger on — To identify, specify, name or pick out
+903|put someone's lights out — To cause someone to become unconscious, especially by striking him or her
+904|put something into perspective — To compare something with a similar thing to give a clearer, more accurate idea
+905|put the boot in — To kick a fallen opponent
+906|put the clock back — To change the time in a time zone to an earlier time, e.g. for the end of daylight saving time
+907|put the same shoe on every foot — To attempt to apply a single solution to different problems
+908|put through — To connect (a telephone caller) with the callee
+909|put up to — To encourage or trick (someone) to perform (an action which is foolish or wrong)
+910|put up — To cajole or dare (someone) to do (something)
+911|quick on the uptake — Able to readily understand things; aware and intelligent
+912|race out of the traps — To start something very quickly
+913|rack up — To gain (points etc.; in a game or sport), to accumulate
+914|rainbows and unicorns — A wonderful (but often unrealistic) scenario
+915|raise the spectre — To cause concern that something unfortunate might happen
+916|rake over the coals — To call to task or to reprimand severely
+917|rake over — To discuss something unpleasant from the past
+918|rally round — To unite in order to support a fellow group member
+919|ray of light — An inspiring or enlightening person or thing
+920|read in — To allow access to classified information
+921|read someone's lips — To pay close attention (often imperative)
+922|ready, fire, aim — Used to emphasize the dangers of acting hastily
+923|real deal — A thing or person that is genuine, authentic, or worthy of serious regard
+924|reality check — A wake-up call; a reminder
+925|reap the harvest — To receive the rewards of something to one's efforts; get out what one puts in
+926|Red Baron — A hotshot fighter pilot
+927|red ink — Financial loss
+928|red light — A denial to proceed a ruling out of any possibility
+929|red meat — Fresh, inspiring, or inflammatory topics or information
+930|red tape — Time-consuming regulations or bureaucratic procedures
+931|reel off — To list effortlessly and quickly
+932|rest on one's laurels — To rely on a past success instead of trying to improve oneself further
+933|rev up — To increase the speed of an engine, especially that of a stationary motor car
+934|rhyme off — To list or recite quickly
+935|riddle wrapped in an enigma — Something very mysterious and hidden
+936|rig out — to provide with equipment or gear
+937|right away — Very soon; quickly; immediately
+938|ring hollow — To seem to be false or implausible; to be unconvincing
+939|rip into — To verbally attack or criticise
+940|rip to shreds — To criticize severely; to refute
+941|rip-snorting mad — extremely angry
+942|roach coach — A catering or food truck
+943|rock bottom — The very lowest possible level
+944|rocket science — Anything overly complex, detailed, or confusing
+945|rocket surgery — Anything overly complex, detailed, or confusing
+946|roger that — Used to acknowledge receipt and understanding of a message
+947|Rome wasn't built in a day — It takes a long time to create something complicated or impressive
+948|romp home — To win easily, especially in a race
+949|round up — To collect or gather (something) together
+950|row back — To change or revise a previous opinion or decision
+951|ruby slippers — A valuable feature (of software, etc.) overlooked by the user
+952|ruffle someone's feathers — To unease, cause discomfort to someone
+953|rule in — To consider (something) as a possible option among others
+954|rule the day — To set the standard which guides behavior; to control a situation, group, strategy, etc
+955|rule the roost — To be the controlling member(s) of a family, organization, or other group
+956|run about — To be very busy doing many different things
+957|run amok — To go on a rampage; to be in an uncontrollable rage
+958|run into the ground — To mismanage to the point of ruin
+959|run off — To make photocopies, or print
+960|run on empty — To be losing enthusiasm or willingness; to lack motivation
+961|run on — To continue without interruption
+962|run out of town — To force someone out of a place or a position
+963|run over — To exceed the allotted time
+964|run riot — To act in an uncontrolled, unbridled manner
+965|run something up the flagpole — To propose an idea or make a suggestion in order to acquire feedback from others
+966|run the gauntlet — To undergo a series of tests or challenges
+967|run the rule over — To examine carefully and thoroughly
+968|rush in — To act quickly and without due thought
+969|rustle up — To forage for, or (figuratively) to quickly prepare, something
+970|safe in the knowledge — Confidently, because one is certain that something relevant to the situation is true
+971|salad days — A period of inexperienced youthful innocence accompanied by enthusiasm and idealism
+972|salad year — The inexperienced, youthful prime of a person, group, organization, or entity
+973|save it — Do not bother with the explanation that you are about to give; be quiet
+974|say goodbye — To separate from someone or something
+975|schoolboy error — A fundamental, simple mistake
+976|scope out — To examine; to scout; to investigate
+977|Scotch mist — Something that is hard to find or does not exist
+978|scratch by — To get by; to make ends meet
+979|scratch that — To disregard, omit, or ignore the previous statement
+980|sea change — A profound transformation; a metamorphosis
+981|second fiddle — A sidekick or subordinate, or the role of such a person
+982|see red — To become enraged, angry, or infuriated
+983|sell someone a bill of goods — To deceive or cheat someone
+984|send to Coventry — To ostracize, or systematically ignore someone
+985|send to the glue factory — To retire or remove from prominence, usually due to obsolescence, old age or injury
+986|separate the wheat from the chaff — To select only that which is of value
+987|serve up — To provide; deliver; inflict; impose
+988|set of pipes — Voice for singing
+989|set the stage — To prepare; to establish the basis or required conditions
+990|settle for — To accept or allow something, especially something not entirely desirable
+991|shake like a leaf — To tremble, as with fear, cold, etc.; to shiver
+992|shake the pagoda tree — To find a source of easy enrichment; to become absurdly rich in a short time period
+993|shake up — To upset or distress (a person)
+994|shanks' mare — One's own feet used for walking
+995|shanks' pony — One's feet or legs, regarded as a means of transport
+996|shape up — To improve; to correct one's bad habits or behavior
+997|shark bait — One who is in a precarious or vulnerable position
+998|shift gears — To change pace or mode of operation
+999|shiver me timbers — A sarcastic remark indicating that the speaker is not scared
+1000|short fuse — The personality trait of being quick to anger
+1001|short on looks — Plain; unattractive
+1002|short strokes — The final steps of an undertaking, especially one which has been lengthy or laborious
+1003|shots fired — Used to indicate that one finds a statement or action derisive or combative
+1004|shoulder to cry on — Someone offering emotional support to another in distress
+1005|show one's butt — To misbehave or act defiantly
+1006|show up — To appear, arrive, or attend, especially suddenly or erratically
+1007|shut one's face — To stop talking; to be quiet
+1008|sight unseen — Not having seen the object beforehand
+1009|silver screen — Movies, or that which is related to movies or cinema
+1010|silver spoon — Wealth passed down or inherited
+1011|singing soprano — Castrated or injured in the testicles
+1012|single out — To select (someone or something) from a group and highlight them or treat them differently
+1013|sink in — To become completely known, felt, or understood
+1014|sinking ship — Something which is doomed; an impending debacle; an ongoing disaster
+1015|sit back — To relax, to not exert oneself
+1016|sit in — To attend a class, educational presentation, meeting, etc. for one time, as a visitor
+1017|sit still — To accept, tolerate, or acquiesce
+1018|sit through — To unwillingly stay seated until the end of an event
+1019|size up — To evaluate; to estimate or anticipate the magnitude, difficulty, or strength of something
+1020|skate around — To be involved in various regions or parts of
+1021|skeleton in the cupboard — A shameful secret
+1022|skip out — To shirk; to avoid attending or to leave early, especially without permission
+1023|sleeves from one's vest — Something non-existent; something of no value or cost
+1024|slender reed — A person, fact, or resource on which one can rely only to a limited extent
+1025|slip into — To put on some clothes rapidly
+1026|slip it to — To smuggle (something) to someone; to surreptitiously pass (something) to someone
+1027|slip out — To leave quietly and unnoticed
+1028|slow burn — Something that emerges or unfolds slowly or gradually
+1029|slug away — To work very hard (at); to toil
+1030|small change — A minor or insignificant amount of money
+1031|smash hit — Something that is tremendously popular or successful
+1032|smell blood — To sense that one has an advantage over an adversary or rival
+1033|smell of an oily rag — A very small amount, or the absolute minimum (usually of money)
+1034|smooth sailing — Used to describe an activity that is not encountering any problems
+1035|snap judgment — A decision made without deliberation or in excessive haste
+1036|snap someone's head off — To suddenly and sharply rebuke or insult a person, especially in response to a harmless remark
+1037|sneaking suspicion — A premonition, or hunch; a belief based on little evidence
+1038|snow on the mountaintop — Gray or white hair on one's head, especially as an indication of aging
+1039|snow on the rooftop — Gray or white hair on one's head, especially as an indication of aging
+1040|snug as a bug in a rug — Very cosy and comfortable
+1041|so far — Until now; previously; yet
+1042|so there — Used to express one's defiance
+1043|soft spot — A sentimental fondness or affection
+1044|someone's goose is cooked — All hope is gone; there is no possibility of success; the period of good fortune is over
+1045|son of the morning — A traveler
+1046|soup sandwich — Someone or something that is disorganized, incompetent, fundamentally flawed or unfinished
+1047|sour note — A negative aspect to something mostly positive
+1048|speak for oneself — Expressing disagreement with an opinion expressed by another
+1049|speak for — To claim, reserve, or occupy
+1050|speak to — To give evidence regarding something; to attest or provide evidence for; to bespeak
+1051|speak up — To talk more loudly or clearly
+1052|speed merchant — Someone who runs, drives or moves in a given way very fast
+1053|spit nails — To speak or sputter in a very angry manner
+1054|splash down — To appear, seemingly from nowhere
+1055|split hairs — Tedious details; minutiae
+1056|spoil someone rotten — To overindulge someone, especially when it results in making them selfish and demanding
+1057|spot check — A cursory inspection or examination, especially of a sample of something
+1058|spot of bother — A slight problem; a small predicament
+1059|spread out — Become further apart
+1060|spring for — To pay for; to offer money
+1061|square one — The place where one begins; a lack of progress
+1062|staff of life — Bread or some other staple foodstuff
+1063|stage of the game — A point in the progress of an ongoing dispute or process
+1064|stand behind — To support; express one's support for, especially despite opposition; to stick with a decision
+1065|stand down — To wait; to stop pursuing, stop fighting, or relax from a heightened readiness posture
+1066|stand for — To mean; to symbolize; to represent; especially of an acronym or abbreviation
+1067|stand in for — To replace; to act as a double or substitute for
+1068|stand in the gate — To occupy a place or position of advantage, power, or defence
+1069|stars are aligned — Present conditions are favorable; future prospects are good
+1070|start a family — To conceive one's first child
+1071|stay on — to continue in a place or situation, while others leave
+1072|steal a glance — To look quickly at someone or something, hoping that nobody notices the action
+1073|step out — To date, to be in a romantic relationship
+1074|stepping razor — A dangerous person, who is not to be messed with
+1075|stepping stone — Something used as a way to progress to something or somewhere else
+1076|stick to someone's ribs — To be filling, especially due to having a heavy meaty or glutinous consistency
+1077|sticking plaster — An inadequate solution to a serious problem
+1078|sting like a bee — to deliver a powerful punch
+1079|stink eye — An unpleasant look (as in a gaze)
+1080|storm off — to leave somewhere angrily
+1081|straight away — Very soon; quickly; immediately
+1082|straight out of the chute — immediately, from the very outset
+1083|strike it lucky — To have unexpected good fortune
+1084|strike oil — To have sudden good fortune, especially financially
+1085|strike up — To start something with somebody else, such as a conversation or relationship
+1086|string out — To prolong or extend in an unnecessary, contrived or time-filling manner
+1087|string up — To suspend by means of rope, cord or similar material
+1088|strong suit — A field in which, or task at which, one is quite capable
+1089|stuck on — Infatuated with; romantically attracted to; in love with
+1090|stud muffin — A very attractive man
+1091|success story — Anecdotal evidence for the benefits of some product or policy
+1092|suck a lemon — To be in a sour or negative mood
+1093|suck it — Used to taunt or deny sympathy for a listener's misfortune
+1094|sugar and spice — Two things that are fundamentally different from each other
+1095|Sunday driver — One who drives slowly or inexpertly, as for leisure or sightseeing
+1096|sunlight is the best disinfectant — Transparency about the inner workings of an organization prevents corruption
+1097|sunshine and rainbows — Happy, positive things, sometimes with a connotation of unrealistic expectations
+1098|sure as eggs is eggs — Most certainly
+1099|swear off — To quit or cease completely, or to promise to quit, as a bad habit
+1100|sweep out — to remove someone from a place (where they are not wanted)
+1101|sweet as a nut — Extremely good
+1102|sweet dreams — Said to someone before they fall asleep, wishing them a good sleep
+1103|sweet Mary — Used to add emphasis, particularly by Catholics
+1104|sweet nothings — Insubstantial or romantic words that are only meant to flatter, woo, or seduce
+1105|sweeten up — To make sweet to the taste
+1106|swing by — To pay a brief, informal visit
+1107|take a bath — To lose a large amount of money in an investment
+1108|take a breather — To take a break; to pause or relax briefly
+1109|take a dive — To feign a knockout in order to lose intentionally
+1110|take a gander — To take a look; to check or examine
+1111|take a pew — To take a seat; to sit down
+1112|take aback — To surprise or shock; to discomfit
+1113|take it away — To begin, especially to launch a performance of some sort
+1114|take kindly — To like, accept, or condone
+1115|take liberties — To act on one's own authority, without asking for permission
+1116|take on — To begin to have or exhibit
+1117|take out the trash — To forcefully remove undesirable people from a place
+1118|take pride — To be proud of (usually followed by in or of)
+1119|take refuge — To return or come back and rely on or upon
+1120|take silk — to be appointed as a Queen's Counsel (QC) or King's Counsel (KC)
+1121|take the biscuit — To be particularly bad, objectionable, or egregious
+1122|take the bitter with the sweet — To accept positive things with negative things
+1123|take the cure — To enter into a rehabilitation program
+1124|take the fifth — To decline to comment, especially on grounds that it might be incriminating
+1125|take the flak — To be strongly criticised
+1126|take the game to — To use attacking tactics against
+1127|take the meaning — To interpret someone's argument
+1128|take the mickey — To ridicule or mock someone; to make fun of someone
+1129|take the shadow for the substance — To be easily deceived, credulous, superficial
+1130|take the stand — To testify as a witness in a trial
+1131|take to one's heels — To leave, especially to flee or run away
+1132|talk down — To negotiate a lower price
+1133|talk to oneself — To say one's thoughts aloud, particularly while also not conversing with anyone else
+1134|tell all — To reveal everything, particularly information that is normally withheld
+1135|tell it to the marines — I do not believe what you said
+1136|tell tales out of school — To reveal confidential or sensitive information; to gossip
+1137|tempest in a teapot — A major fuss over a trivial matter
+1138|ten a penny — So common as to be practically or almost worthless
+1139|the fish rots from the head — Bad leaders harm an organization
+1140|the map is not the territory — Our models of the world, and our sensations of the world, are not the true world
+1141|the thing is — Used to shift focus to an overriding point or impediment
+1142|the thing of it — The important point to consider
+1143|the wheels fell off — Something failed, often after or amidst a laborious, tiring process
+1144|thick and threefold — In quick succession, or in great numbers
+1145|thick as two short planks — Very stupid
+1146|thick skin — Ability to take criticism or harsh behavior without being easily offended
+1147|thin air — An unknown location; (by extension) apparent disappearance or nonexistence
+1148|think twice — To reconsider, use judgement; to proceed with caution or thought
+1149|think up — To create in one’s mind; to invent
+1150|third hand — Not new, having more than one previous owner
+1151|third wheel — A person or thing that serves no useful purpose
+1152|this minute — right now, immediately
+1153|thought bubble — An ill-conceived idea
+1154|three score and ten — Seventy, being the number of years in a full lifetime of traditionally-expected duration
+1155|throw away — To give lightly, in an offhand manner
+1156|throw one's cap over the windmill — To act in a bizarre, eccentric or immoral manner
+1157|throw to the wolves — To sacrifice someone, especially in an attempt to save oneself
+1158|thus and so — A generic thing; a placeholder name
+1159|tick over — To run smoothly and without problems
+1160|tickle pink — To thoroughly delight or amuse; to elate
+1161|tickle someone's pickle — To amuse or astonish someone
+1162|tickle the dragon's tail — To do something that has a risk of going catastrophically wrong
+1163|tickled pink — Very pleased; delighted; thrilled
+1164|tight lips — Of a person, silence or reticence
+1165|tight ship — A well-organized and highly disciplined organization
+1166|tight spot — A difficult position
+1167|tilt at windmills — To attack imaginary enemies
+1168|time out of mind — The distant past beyond anyone's memory
+1169|Tinker to Evers to Chance — A task accomplished quickly by well-executed teamwork; those involved in the teamwork
+1170|tip off — To alert or inform (someone), especially confidentially
+1171|tip one's hat — To acknowledge or show respect; to honor
+1172|to a hair — To a high degree of precision; with the utmost exactness; to a nicety
+1173|to boot — In addition, besides, also
+1174|to do with — Used directly after the verb have or have got
+1175|to overflowing — So as to be absolutely full
+1176|to pieces — Completely, utterly
+1177|to speak of — Sufficient; important or significant enough to be worth mentioning
+1178|to that end — For that reason, with that goal, intending to produce that result
+1179|to the backbone — Through and through; thoroughly; entirely
+1180|to the gills — Entirely or extremely; to the greatest degree possible
+1181|to the tonsils — Entirely, completely, extremely, to the greatest degree
+1182|toes up — Broken, completely failed so as to become inactive
+1183|too bad — That's a pity
+1184|top banana — The boss, the leader
+1185|top dog — The boss, the leader (of the pack)
+1186|top dollar — The maximum amount of money that an item, service, or worker is worth; a very high price
+1187|top it off — To emphasize or underscore; to make something even better or worse
+1188|top shelf — Best, or high quality
+1189|top up — To add to a balance in an account (e.g., mobile payment, debit card, bank account)
+1190|topple over — To fall over (to fall from an upright or standing position to a horizontal or prone position)
+1191|total package — Something or someone that possesses a complete set of desired or expected characteristics
+1192|touch base — To meet or make contact with someone, usually to consult, review, visit, or communicate
+1193|touch up — To make slight corrections or adjustments to; to fill in or perfect
+1194|tough case — A person who is difficult to work with
+1195|tough cookies — Too bad (for one); the outcome that one desires is not likely to change
+1196|tough going — A difficult situation
+1197|trip out — To have as an image in one's mind
+1198|trouble at mill — Problems outside the household, especially in the workplace
+1199|tube steak — A frankfurter/hot dog
+1200|tuned in — Paying attention
+1201|turn around — To suddenly change or reverse one's opinion, point of view, stated position, behaviour, etc
+1202|turn heads — To garner a considerable amount of attention
+1203|turn someone's head — To influence someone in a manner that significantly changes his or her behavior
+1204|turn the scale — To decide or determine a balanced situation
+1205|turn up for the book — A very unexpected, usually pleasant, surprise
+1206|twenty to the dozen — very fast, fluently
+1207|twenty-twenty hindsight — A perfect understanding of events only after they have happened
+1208|two a penny — very common; cheap
+1209|two bob — A trivially small value
+1210|two cents — One's opinion or thoughts
+1211|two steps ahead — Having cleverly anticipated what others will do or think
+1212|under a cloud — Of an uncertain future due to an anticipated threat or change in circumstance
+1213|under no circumstances — Never ever, not for any reason
+1214|under one's hat — Concealed; confidential; secret
+1215|under way — In operation, in progress, commenced
+1216|university of life — The real world as a source of instruction, as opposed to a formal education
+1217|unknown quantity — A person or thing whose nature or value is a mystery
+1218|uno ab alto — One over all
+1219|unsung hero — One who accomplishes great deeds but receives little or no recognition for them
+1220|up a tree — In or into a disadvantaged or difficult situation; at a loss; cornered
+1221|up against — Facing; challenging, or opposing
+1222|up and at 'em — Vigorously launched or launching into an activity
+1223|up for — Willing to participate in; interested in
+1224|up on — Well-informed concerning
+1225|up the walls — Very busy, swamped
+1226|up to something — Doing something mischievous or scheming
+1227|uphill battle — A highly difficult task or problem that requires a great amount of effort and determination
+1228|verge on — To approach or come close to something; to border or be on the edge of something
+1229|very well — Used to weaken the effect of certain modal verbs
+1230|vim and vigor — energetic spirit, zeal, vitality
+1231|vouch for — To affirm the truth or reliability of
+1232|walk away from — To abandon or leave; to shun; to refuse
+1233|walk of life — An occupation, role, social class, or lifestyle
+1234|walk off with — To steal, especially by surreptitiously removing an unguarded item
+1235|walk the dog — To perform a trick where the yo-yo rolls on the ground, attached to the string
+1236|walk through — To explain (something) to (someone), step by step
+1237|water down — To make weaker, less effective
+1238|water over the dam — An event or set of events which has already happened and cannot be changed
+1239|wave away — To reject or dismiss with a hand gesture
+1240|weak sister — A person or thing which is the least robust or least dependable member of a group
+1241|wear thin — To lessen or weaken over time, as from overuse
+1242|weigh against — To be disadvantageous to someone
+1243|wet behind the ears — Inexperienced; just beginning; immature (especially in judgment)
+1244|what can I say — Indicating that nothing that could be said would add to or improve the situation
+1245|what it takes — Everything that is required, especially skill or endurance
+1246|what of it — So what? Who cares? Expresses disinterest, disregard or lack of concern
+1247|what was someone smoking — Used to express surprise about someone's uncharacteristic or wacky, offbeat past actions
+1248|what with — Owing to; because of; as a result of (used typically to introduce several causes of something)
+1249|what's the good of — What is the purpose or advantage of
+1250|what's what — Precisely what the situation really is or what the facts truly are; the true state of things
+1251|when life gives you lemons, make lemonade — You should always make the best out of difficult situations
+1252|wherever you go, there you are — One cannot run from one's problems, or one's nature, indefinitely
+1253|while we're young — soon, without much delay (urging someone to hurry up)
+1254|whip hand — An advantage over another; the dominant position
+1255|whip into shape — To exert considerable effort to change something or someone into a desired state
+1256|whip the cat — To attempt to get work or money from someone who is too weak or poor to provide it
+1257|whisk away — To take (a person) on a surprise romantic journey
+1258|whistle Dixie — To engage in idle conversational fantasies
+1259|whistle for — To request or ask for with no chance of success
+1260|white hat — A good person; a hero
+1261|white rider — Conquest or Pestilence, one of the Four Horsemen of the Apocalypse
+1262|who shot John — Nonsense; rubbish
+1263|whoop it up — To have a great time; to party or revel whole-heartedly or noisily
+1264|wicked tongue — An abusive, vulgar, nasty, or otherwise objectionable manner of speaking
+1265|willing horse — One who readily performs hard work or who voluntarily tolerates an adverse situation
+1266|willow in the wind — One whose views are easily and regularly changed by the persuasion or influence of others
+1267|wind back the clock — To return in time to an earlier period of history
+1268|wise apple — A smart aleck
+1269|with a view to — With the intention of, with the goal of (followed by a noun or a gerund)
+1270|with an eye towards — With an intention, goal, or consideration to
+1271|with bells on — With eager anticipation and enthusiasm, especially regarding the acceptance of an invitation
+1272|with one's jaw in one's lap — astonished, amazed
+1273|wither on the vine — To be unsuccessful due to neglect or inaction
+1274|within reach — Near (to); close (to); at a close distance (to)
+1275|without fail — Certainly; by all means; as a matter of importance
+1276|wooden spoon — An ironic prize for finishing last in a competition
+1277|word is bond — indicates that the speaker purports that they have told the truth or is trustworthy
+1278|work over — To physically attack in order to cause injury
+1279|worm food — One or more corpses, especially in a state of decay; remains
+1280|woulda, coulda, shoulda — An instance or moment of regret, hindsight, or futile pondering over a missed opportunity
+1281|wrap in the flag — To claim as deserving support for patriotic reasons
+1282|wrap up — To conclude or finish completely
+1283|wrong number — An incorrect notion or understanding concerning a person or situation
+1284|yank someone's chain — To tease someone; to lead someone on; to goad someone into overreacting
+1285|yellow brick road — A proverbial path to a Promised Land of one's hopes and dreams
+1286|yellow grease — Used vegetable oil purposed for use as biodiesel
+1287|yellow light — Hesitance to proceed; limited approval or permission to proceed
+1288|yesterday is gone — It is impossible to change or to relive what has already happened
+1289|you all — You (with singular or plural referent); y'all
+1290|you bet — Expresses support, agreement, certainty or emphasis
+1291|you can say that again — That is very true
+1292|you can't say fairer than that — That is fair, good, or reasonable; one cannot hope for a better decision or outcome
+1293|you know it — Indicates agreement, approval, encouragement
+1294|you know what — Used, often as a question, to get someone's attention before announcing something
+1295|you only get what you give — There is a positive correlation between the effort one puts in and the benefits one receives
+1296|you snooze you lose — If one is not alert and attentive, one will not be successful
+1297|you what — An intensified version of what or huh
+1298|yours truly — Used to close a note or letter
+1299|zeal without knowledge is a runaway horse — Enthusiasm of an inexperienced person cannot be easily controlled

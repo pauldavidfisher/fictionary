@@ -29,12 +29,15 @@ function revealCards(S) {
   return `<ol class="defs ${S.defs.length > 4 ? 'two' : ''}">${S.defs.map((text, k) => {
     const c = S.cards[k];
     if (!c) return `<li class="def hidden"><span class="n">${k + 1}</span><span class="t">${esc(text)}</span></li>`;
-    const tag = c.real ? `<span class="chip real">Real definition</span>` : `<span class="chip fake">Bluff by ${esc(c.by)}</span>`;
+    const tag = c.real ? `<span class="chip real">Real ${DEF()}</span>` : `<span class="chip fake">Bluff by ${esc(c.by)}</span>`;
     const voters = c.voters.length ? `<span>${c.real ? 'found by' : 'fooled'}</span>${c.voters.map(v => `<span class="chip">${esc(v)}</span>`).join('')}` : '<span>no votes</span>';
     return `<li class="def pop ${c.real ? 'real' : ''}"><span class="n">${k + 1}</span><span class="t">${esc(text)}<span class="tag">${tag}${voters}</span></span></li>`;
   }).join('')}</ol>`;
 }
 
+// idiom rounds say "meaning" where word rounds say "definition"
+const isIdiom = () => !!(typeof S !== 'undefined' && S && S.word && /idiom/.test(S.word.pos || ''));
+const DEF = () => isIdiom() ? 'meaning' : 'definition';
 const RULES = '2 points for finding the real definition. 1 point for every player your bluff fools.';
 
 const TIERS = { 3: 'Nailed it', 2: 'Close', 1: 'Right area', 0: 'Miss' };

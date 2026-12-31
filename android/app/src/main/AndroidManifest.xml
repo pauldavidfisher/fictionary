@@ -37,6 +37,9 @@
                 <data android:scheme="https" android:host="${gameHost}" android:path="/" />
                 <data android:scheme="https" android:host="${gameHost}" android:path="/tv" />
                 <data android:scheme="https" android:host="${gameHost}" android:pathPrefix="/daily" />
+                <data android:scheme="https" android:host="${gameHost}" android:pathPrefix="/sprint" />
+                <data android:scheme="https" android:host="${gameHost}" android:pathPrefix="/bridge" />
+                <data android:scheme="https" android:host="${gameHost}" android:pathPrefix="/idiom" />
             </intent-filter>
         </activity>
     </application>

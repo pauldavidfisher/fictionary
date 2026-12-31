@@ -4,6 +4,7 @@ Any number of TVs (in any number of houses) open /tv and show the same room.
 Every player joins on their own phone at /. The server holds all game state.
 """
 import io
+import json
 import os
 import random
 import secrets
@@ -16,6 +17,11 @@ from flask_socketio import SocketIO, emit, join_room, leave_room
 
 import dictionary
 from words import WORDS
+
+# Idiom Fictionary deck: real but little-known idioms (Wiktionary, CC BY-SA; see idiom_data/LICENSE.md)
+with open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "idiom_data", "fictionary_deck.json")) as _f:
+    IDIOMS = json.load(_f)
+IDIOM_CREDIT = "Idiom and meaning from Wiktionary (CC BY-SA 4.0)"
 
 app = Flask(__name__)
 app.config["SECRET_KEY"] = os.environ.get("SECRET_KEY") or secrets.token_hex(16)
@@ -63,6 +69,7 @@ class Room:
         self.host = None  # who the star belongs to (first to join)
         self.game = "fictionary"   # or "meaning" (Guess the Meaning)
         self.mode = "deck"         # or "dasher": a player brings the word
+        self.deck = "words"        # or "idioms": the deck draws little-known idioms instead of words
         self.rounds = 5
         self.used = set()
         self.ready = []            # dictionary words looked up ahead of time for the deck
@@ -149,6 +156,14 @@ class Room:
         return [pid for pid in self.writers() if pid not in done]
 
     def draw(self):
+        if self.deck == "idioms":
+            pool = [i for i in IDIOMS if i["w"] not in self.used] or IDIOMS
+            if len(pool) == len(IDIOMS):
+                self.used -= {i["w"] for i in IDIOMS}
+            i = random.choice(pool)
+            self.used.add(i["w"])
+            label = {"UK": "British idiom", "US": "American idiom"}.get(i.get("region"), "idiom")
+            return {"w": i["w"], "pos": label, "d": i["d"], "src": "wikt"}
         while self.ready:  # a dictionary word looked up ahead of time
             w = self.ready.pop(0)
             if w["w"] not in self.used:
@@ -274,7 +289,7 @@ class Room:
             })
         v = {
             "code": self.code, "phase": self.phase, "round": self.round,
-            "rounds": self.rounds, "mode": self.mode, "game": self.game, "players": players,
+            "rounds": self.rounds, "mode": self.mode, "game": self.game, "deck": self.deck, "players": players,
             "dictionary": dictionary.enabled(),
             "screens": len(self.screens), "minPlayers": MIN_PLAYERS,
             "joinUrl": f"{self.base}/?r={self.code}", "tvUrl": f"{self.base}/tv",
@@ -284,8 +299,11 @@ class Room:
         }
         if self.word and self.phase in ("write", "board", "vote", "reveal", "judge", "results"):
             v["word"] = {"w": self.word["w"], "pos": self.word["pos"]}
-            if self.word.get("src") == "mw" and (done or self.phase in ("judge", "results")):
-                v["credit"] = dictionary.CREDIT
+            if done or self.phase in ("judge", "results"):
+                if self.word.get("src") == "mw":
+                    v["credit"] = dictionary.CREDIT
+                elif self.word.get("src") == "wikt":
+                    v["credit"] = IDIOM_CREDIT
         if self.phase in ("judge", "results"):
             v["real"] = self.word["d"]
             v["judgeName"] = self.name(self.judge_pid())
@@ -454,7 +472,8 @@ def base_url(data):
 
 def schedule_refill(room):
     """Look up the next deck words in the background so rounds never wait on the dictionary."""
-    if not room or not dictionary.enabled() or room.mode != "deck" or room.fetching or len(room.ready) >= 2:
+    if (not room or not dictionary.enabled() or room.mode != "deck" or room.deck != "words"
+            or room.fetching or len(room.ready) >= 2):
         return
     room.fetching = True
     socketio.start_background_task(refill, room.code)
@@ -759,6 +778,8 @@ def on_settings(data):
             room.mode = data["mode"]
         if data.get("game") in ("fictionary", "meaning"):
             room.game = data["game"]
+        if data.get("deck") in ("words", "idioms"):
+            room.deck = data["deck"]
         if data.get("rounds") in (3, 5, 7, 10):
             room.rounds = data["rounds"]
         broadcast(room)

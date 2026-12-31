@@ -1,0 +1,1242 @@
+[
+{
+"w": "a cat in gloves catches no mice",
+"d": "one cannot obtain what one desires by being cautious",
+"region": "shared"
+},
+{
+"w": "above the salt",
+"d": "of high standing or honor",
+"region": "shared"
+},
+{
+"w": "all duck or no dinner",
+"d": "all or nothing",
+"region": "shared"
+},
+{
+"w": "all sizzle and no steak",
+"d": "a thing or person which fails to measure up to its description or advance promotion",
+"region": "shared"
+},
+{
+"w": "all the tea in China",
+"d": "something very valuable or priceless",
+"region": "shared"
+},
+{
+"w": "all to smash",
+"d": "ruined; bankrupt",
+"region": "shared"
+},
+{
+"w": "an army marches on its stomach",
+"d": "one must eat properly if one wants to perform tasks well",
+"region": "shared"
+},
+{
+"w": "at a canter",
+"d": "without much effort",
+"region": "shared"
+},
+{
+"w": "at a stand",
+"d": "in a state of confusion or uncertainty",
+"region": "shared"
+},
+{
+"w": "at daggers drawn",
+"d": "in a state of open hostility",
+"region": "UK"
+},
+{
+"w": "Attic salt",
+"d": "pointed and delicate wit",
+"region": "shared"
+},
+{
+"w": "baby elephant in the room",
+"d": "an obvious but mostly inconsequential issue",
+"region": "shared"
+},
+{
+"w": "bang to rights",
+"d": "red-handed, in the act",
+"region": "both"
+},
+{
+"w": "bang up",
+"d": "good, superior, excellent",
+"region": "shared"
+},
+{
+"w": "barking dogs seldom bite",
+"d": "people who make threats rarely carry them out",
+"region": "shared"
+},
+{
+"w": "bat a thousand",
+"d": "to achieve success at each attempt",
+"region": "shared"
+},
+{
+"w": "bear a hand",
+"d": "to make haste",
+"region": "shared"
+},
+{
+"w": "bigger than Ben Hur",
+"d": "huge, extravagant",
+"region": "shared"
+},
+{
+"w": "bird in the bosom",
+"d": "a secret pledge that one makes for another",
+"region": "UK"
+},
+{
+"w": "black over Bill's mother's",
+"d": "describing rain-bearing dark clouds on the horizon",
+"region": "shared"
+},
+{
+"w": "blow this Popsicle stand",
+"d": "to leave a place, often with anger or anticipation of going somewhere more exciting",
+"region": "shared"
+},
+{
+"w": "blue ribbon",
+"d": "highly superior in quality, style, substance, prestige, etc",
+"region": "shared"
+},
+{
+"w": "bolt bucket",
+"d": "a machine, especially an automobile. Implies that the machine is clunky or unreliable",
+"region": "shared"
+},
+{
+"w": "bowl of cherries",
+"d": "an enjoyable experience",
+"region": "shared"
+},
+{
+"w": "boy howdy",
+"d": "expresses strong support or agreement",
+"region": "shared"
+},
+{
+"w": "brain surgeon",
+"d": "someone very intelligent and skillful",
+"region": "shared"
+},
+{
+"w": "brazen out",
+"d": "to face up to or confront without shame",
+"region": "shared"
+},
+{
+"w": "bread and circuses",
+"d": "food and entertainment provided by the state, particularly if intended to placate the people",
+"region": "shared"
+},
+{
+"w": "break your duck",
+"d": "to do something for the first time",
+"region": "UK"
+},
+{
+"w": "bright spark",
+"d": "a person who is intelligent, clever or quick-witted",
+"region": "shared"
+},
+{
+"w": "broad shoulders",
+"d": "the ability to take criticism, or accept responsibility",
+"region": "shared"
+},
+{
+"w": "brown thumb",
+"d": "a lack of skill at growing plants",
+"region": "shared"
+},
+{
+"w": "bust chops",
+"d": "to nag; to berate or hound in an effort to elicit action",
+"region": "shared"
+},
+{
+"w": "call someone's number",
+"d": "to focus on someone, asking them to prove themselves",
+"region": "shared"
+},
+{
+"w": "cap in hand",
+"d": "in a humble and respectful manner",
+"region": "shared"
+},
+{
+"w": "cap over the windmill",
+"d": "in a bizarre or eccentric manner",
+"region": "shared"
+},
+{
+"w": "captain's pick",
+"d": "a decision made by a leader without consulting others",
+"region": "UK"
+},
+{
+"w": "carriage trade",
+"d": "wealthy or upper-class people in general",
+"region": "shared"
+},
+{
+"w": "carry the mail",
+"d": "to work diligently",
+"region": "US"
+},
+{
+"w": "cat's cradle",
+"d": "any complicated structure that appears to be without purpose",
+"region": "shared"
+},
+{
+"w": "catch flies",
+"d": "to have your mouth wide open for a prolonged period",
+"region": "shared"
+},
+{
+"w": "cheap thrill",
+"d": "something simple and inexpensive done for pleasure",
+"region": "shared"
+},
+{
+"w": "chess piece",
+"d": "a person being manipulated by another, being used to some end",
+"region": "shared"
+},
+{
+"w": "chicken scratch",
+"d": "cramped or illegible handwriting",
+"region": "shared"
+},
+{
+"w": "circle the wagons",
+"d": "to prepare to defend against an attack or criticism",
+"region": "shared"
+},
+{
+"w": "civil tongue",
+"d": "a polite manner of speaking",
+"region": "shared"
+},
+{
+"w": "common purse",
+"d": "a shared or community fund",
+"region": "shared"
+},
+{
+"w": "couldn't carry a note in a bucket",
+"d": "not musically talented, unable to sing",
+"region": "shared"
+},
+{
+"w": "country mile",
+"d": "a long way, a great distance",
+"region": "shared"
+},
+{
+"w": "cross someone's palm",
+"d": "to pay for goods or a service",
+"region": "shared"
+},
+{
+"w": "curate's egg",
+"d": "a thing which has good and bad parts, but is overall spoiled by the bad",
+"region": "shared"
+},
+{
+"w": "cut a figure",
+"d": "to present an image",
+"region": "shared"
+},
+{
+"w": "cut and thrust",
+"d": "the use of vehement arguments",
+"region": "shared"
+},
+{
+"w": "cut up nasty",
+"d": "to become angry",
+"region": "shared"
+},
+{
+"w": "Daniel come to judgement",
+"d": "one who wisely settles a difficult matter",
+"region": "shared"
+},
+{
+"w": "deep six",
+"d": "to discard, get rid of, or cancel",
+"region": "shared"
+},
+{
+"w": "dirt file",
+"d": "a compilation of negative gossip or facts about someone",
+"region": "shared"
+},
+{
+"w": "Disgusted of Tunbridge Wells",
+"d": "a stereotypical vocal conservative curmudgeon",
+"region": "UK"
+},
+{
+"w": "dog's breakfast",
+"d": "an unappealing mixture",
+"region": "UK"
+},
+{
+"w": "dollar-sign eyes",
+"d": "greediness, or a moment of greediness, for money",
+"region": "shared"
+},
+{
+"w": "down at heel",
+"d": "shabbily dressed, slovenly",
+"region": "shared"
+},
+{
+"w": "down on your uppers",
+"d": "impecunious, lacking money",
+"region": "shared"
+},
+{
+"w": "draw stumps",
+"d": "to cease doing something, at least for the day",
+"region": "shared"
+},
+{
+"w": "drive a coach and horses through",
+"d": "to spoil, break or render ineffective",
+"region": "UK"
+},
+{
+"w": "dying quail",
+"d": "a pop fly which is hit weakly and falls in front of the outfielders",
+"region": "shared"
+},
+{
+"w": "early bath",
+"d": "the condition of being shown a red card in soccer",
+"region": "shared"
+},
+{
+"w": "eat your seed corn",
+"d": "to consume what is meant for investment instead",
+"region": "shared"
+},
+{
+"w": "empty vessels make the most sound",
+"d": "talkative, opinionated people are often ignorant",
+"region": "shared"
+},
+{
+"w": "enough to make the angels weep",
+"d": "something so distressing that it causes one to lose hope and faith",
+"region": "shared"
+},
+{
+"w": "escape fire",
+"d": "an unconventional or counterintuitive solution to a difficult problem",
+"region": "shared"
+},
+{
+"w": "exit stage left",
+"d": "an orderly and uneventful departure, timed so as not to detract or distract",
+"region": "shared"
+},
+{
+"w": "feathered oof-bird",
+"d": "any large, plentiful source or supplier of money",
+"region": "UK"
+},
+{
+"w": "fire drill",
+"d": "any pointless, unproductive, useless, or chaotic activity",
+"region": "US"
+},
+{
+"w": "fish to fry",
+"d": "a matter to attend to",
+"region": "shared"
+},
+{
+"w": "fit to be tied",
+"d": "very agitated or distressed",
+"region": "shared"
+},
+{
+"w": "five will get you ten",
+"d": "i strongly believe",
+"region": "shared"
+},
+{
+"w": "fly like a rock",
+"d": "to travel through the air with little or no benefit from aerodynamic lift",
+"region": "shared"
+},
+{
+"w": "fold your tent",
+"d": "to withdraw, especially in a discreet manner",
+"region": "shared"
+},
+{
+"w": "forked tongue",
+"d": "the characteristic of deceptiveness",
+"region": "shared"
+},
+{
+"w": "from hunger",
+"d": "of poor quality",
+"region": "shared"
+},
+{
+"w": "gall and wormwood",
+"d": "bitterness and resentment",
+"region": "shared"
+},
+{
+"w": "garage queen",
+"d": "an automobile kept carefully in very good condition and rarely driven",
+"region": "shared"
+},
+{
+"w": "get amongst it",
+"d": "to throw oneself into doing something, especially a leisure activity or something physical",
+"region": "shared"
+},
+{
+"w": "give away the farm",
+"d": "to pay more than one should have",
+"region": "shared"
+},
+{
+"w": "give curry",
+"d": "to direct abusive language at angrily",
+"region": "shared"
+},
+{
+"w": "give yourself airs",
+"d": "to act pretentiously, or in a snobbish manner",
+"region": "shared"
+},
+{
+"w": "give someone Hail Columbia",
+"d": "to scold someone severely",
+"region": "US"
+},
+{
+"w": "give someone line",
+"d": "to allow a person more or less liberty until it is convenient to stop or check him/her",
+"region": "shared"
+},
+{
+"w": "go around the houses",
+"d": "to do something circuitously",
+"region": "shared"
+},
+{
+"w": "go begging",
+"d": "to be available but wasted, unused, or not actualized",
+"region": "shared"
+},
+{
+"w": "go off at score",
+"d": "to break suddenly into a gallop",
+"region": "shared"
+},
+{
+"w": "good-time Charlie",
+"d": "an affable or happy-go-lucky carefree convivial man",
+"region": "shared"
+},
+{
+"w": "goodnight Irene",
+"d": "an involuntary departure",
+"region": "shared"
+},
+{
+"w": "green about the gills",
+"d": "ill or unwell, especially as indicated by your appearance",
+"region": "shared"
+},
+{
+"w": "halcyon days",
+"d": "a period of calm, usually in the past and often nostalgic",
+"region": "shared"
+},
+{
+"w": "hand someone their head",
+"d": "to destroy",
+"region": "shared"
+},
+{
+"w": "hard cheese",
+"d": "an unsympathetic retort to someone suffering misfortune",
+"region": "shared"
+},
+{
+"w": "have a go",
+"d": "to attack someone physically",
+"region": "UK"
+},
+{
+"w": "have someone on toast",
+"d": "to have somebody in your power, or in a compromising or helpless position",
+"region": "shared"
+},
+{
+"w": "hem and haw",
+"d": "to discuss, deliberate, or contemplate rather than taking action or making up your mind",
+"region": "US"
+},
+{
+"w": "hen's tooth",
+"d": "anything not naturally occurring",
+"region": "shared"
+},
+{
+"w": "hiding to nothing",
+"d": "a situation in which victory has little or no value, but defeat has a huge cost",
+"region": "UK"
+},
+{
+"w": "hit someone for six",
+"d": "to affect in a devastating way by some unexpected news",
+"region": "shared"
+},
+{
+"w": "hold the ring",
+"d": "to oversee a situation while attempting to remain uninvolved in it",
+"region": "UK"
+},
+{
+"w": "hold yew hard",
+"d": "wait for a moment. Be patient",
+"region": "shared"
+},
+{
+"w": "holy catfish",
+"d": "expressing terror, awe, surprise, astonishment, etc",
+"region": "shared"
+},
+{
+"w": "hopping mad",
+"d": "extremely angry",
+"region": "shared"
+},
+{
+"w": "hunger is the best spice",
+"d": "when one is hungry, anything will taste good",
+"region": "shared"
+},
+{
+"w": "if you pay peanuts, you get monkeys",
+"d": "offering a low payment or salary will not attract skilled workers or employees",
+"region": "UK"
+},
+{
+"w": "in bad odor",
+"d": "regarded with disapproval",
+"region": "shared"
+},
+{
+"w": "itchy feet",
+"d": "a strong desire to travel",
+"region": "shared"
+},
+{
+"w": "jaw away",
+"d": "to jabber; to gabble; to ramble",
+"region": "shared"
+},
+{
+"w": "kick at the can",
+"d": "an attempt or an opportunity",
+"region": "US"
+},
+{
+"w": "kick some tires",
+"d": "to shop for a vehicle or other item to purchase or in which to invest",
+"region": "shared"
+},
+{
+"w": "knock someone off their perch",
+"d": "to defeat or overcome someone who was in a dominant position",
+"region": "shared"
+},
+{
+"w": "land legs",
+"d": "a sense of balance, slowly regained after a time at sea",
+"region": "shared"
+},
+{
+"w": "laugh a minute",
+"d": "a funny thing or person",
+"region": "shared"
+},
+{
+"w": "lay an egg",
+"d": "to produce a failure or flop",
+"region": "shared"
+},
+{
+"w": "lay by the heels",
+"d": "to fetter, to shackle",
+"region": "shared"
+},
+{
+"w": "licence to print money",
+"d": "a means of generating a large income with little effort",
+"region": "shared"
+},
+{
+"w": "lick into shape",
+"d": "to exert considerable effort to change into a desired state",
+"region": "shared"
+},
+{
+"w": "lie ill in your mouth",
+"d": "to sound artificial or contradictory",
+"region": "shared"
+},
+{
+"w": "like a bag of ferrets",
+"d": "with a great deal of fuss, commotion, or physical jostling",
+"region": "shared"
+},
+{
+"w": "like a bull at a gate",
+"d": "charging into some task without much thought, taking action hastily",
+"region": "shared"
+},
+{
+"w": "like a cat in a strange garret",
+"d": "having a feeling of uncertainty and misapprehension due to being in an unfamiliar situation",
+"region": "US"
+},
+{
+"w": "like a chicken on a June bug",
+"d": "very quickly",
+"region": "US"
+},
+{
+"w": "like a chicken with the pip",
+"d": "in a weakened, confused, or sickly manner",
+"region": "shared"
+},
+{
+"w": "like a martin to his gourd",
+"d": "straight, unerringly, directly",
+"region": "US"
+},
+{
+"w": "like shelling peas",
+"d": "repetitive, but very easy",
+"region": "shared"
+},
+{
+"w": "loaded for bear",
+"d": "thoroughly equipped, as for a demanding task or confrontation",
+"region": "shared"
+},
+{
+"w": "long green",
+"d": "money, especially in the form of cash",
+"region": "shared"
+},
+{
+"w": "look for a dog to kick",
+"d": "to seek someone or something to blame",
+"region": "shared"
+},
+{
+"w": "lower than a snake's belly",
+"d": "deeply low",
+"region": "shared"
+},
+{
+"w": "make a pig's ear of",
+"d": "to do badly",
+"region": "UK"
+},
+{
+"w": "make a stick for your own back",
+"d": "to make a decision that will have personally adverse consequences",
+"region": "shared"
+},
+{
+"w": "make heavy weather",
+"d": "to make progress only with difficulty",
+"region": "shared"
+},
+{
+"w": "make someone's teeth itch",
+"d": "to bother or unsettle a person",
+"region": "shared"
+},
+{
+"w": "Miller of Dee",
+"d": "someone who lives independently and unattached to others, especially for selfish reasons",
+"region": "shared"
+},
+{
+"w": "month of Sundays",
+"d": "a very long time",
+"region": "shared"
+},
+{
+"w": "mouthful of marbles",
+"d": "an indistinct, muffled or garbled manner of speaking",
+"region": "shared"
+},
+{
+"w": "mug's game",
+"d": "a foolish, profitless, or hopeless undertaking",
+"region": "shared"
+},
+{
+"w": "no horse in this race",
+"d": "no vested interest in the outcome of a contest or debate",
+"region": "shared"
+},
+{
+"w": "no soap",
+"d": "it is a failure",
+"region": "shared"
+},
+{
+"w": "north forty",
+"d": "farms, ranches, or agricultural land collectively",
+"region": "shared"
+},
+{
+"w": "not as green as one is cabbage-looking",
+"d": "not as naive or foolish as might be expected",
+"region": "shared"
+},
+{
+"w": "not know one is born",
+"d": "to be spoiled",
+"region": "shared"
+},
+{
+"w": "not on your nelly",
+"d": "absolutely not",
+"region": "UK"
+},
+{
+"w": "not worth a plug nickel",
+"d": "having no or almost no value",
+"region": "US"
+},
+{
+"w": "not worth a whistle",
+"d": "worthless or pointless",
+"region": "shared"
+},
+{
+"w": "odd and curious",
+"d": "on the Isle of Man, the common or general man",
+"region": "both"
+},
+{
+"w": "odd fish",
+"d": "an unusual thing or eccentric person",
+"region": "shared"
+},
+{
+"w": "off your dot",
+"d": "mad; insane",
+"region": "UK"
+},
+{
+"w": "oh dark hundred",
+"d": "some unspecified hour in the early morning",
+"region": "shared"
+},
+{
+"w": "old head on young shoulders",
+"d": "someone who has the wisdom of age during his or her physical youth",
+"region": "shared"
+},
+{
+"w": "old-fashioned look",
+"d": "a glance of disdain or disapproval",
+"region": "shared"
+},
+{
+"w": "on a sixpence",
+"d": "within a very short distance",
+"region": "UK"
+},
+{
+"w": "on the anvil",
+"d": "in a state of discussion, formation, or preparation",
+"region": "shared"
+},
+{
+"w": "on the cuff",
+"d": "on credit, with payment to be made later",
+"region": "US"
+},
+{
+"w": "one man and his dog",
+"d": "almost nobody",
+"region": "shared"
+},
+{
+"w": "your heart in your mouth",
+"d": "a state of nervousness",
+"region": "shared"
+},
+{
+"w": "open the batting",
+"d": "by extension, to commence proceedings",
+"region": "shared"
+},
+{
+"w": "over your skis",
+"d": "acting or speaking prematurely",
+"region": "shared"
+},
+{
+"w": "ox is in the ditch",
+"d": "this is a big problem",
+"region": "US"
+},
+{
+"w": "pass under the yoke",
+"d": "of a defeated army, to be humiliated by the victors",
+"region": "shared"
+},
+{
+"w": "pick corners",
+"d": "to choose a preference",
+"region": "shared"
+},
+{
+"w": "play hob with",
+"d": "mess with, cause trouble for",
+"region": "both"
+},
+{
+"w": "play in Peoria",
+"d": "to receive widespread acceptance among members of the general American public",
+"region": "US"
+},
+{
+"w": "pony in the barn",
+"d": "an exciting and real prospect, something to be legitimately excited about",
+"region": "shared"
+},
+{
+"w": "pound sand",
+"d": "to engage in a simple, useless activity that anyone would reasonably know how to perform",
+"region": "shared"
+},
+{
+"w": "put hair on someone's chest",
+"d": "to make a person stronger or more masculine or mature",
+"region": "shared"
+},
+{
+"w": "put in pledge",
+"d": "to pawn; to give as a guarantee",
+"region": "shared"
+},
+{
+"w": "put the same shoe on every foot",
+"d": "to attempt to apply a single solution to different problems",
+"region": "shared"
+},
+{
+"w": "race out of the traps",
+"d": "to start something very quickly",
+"region": "shared"
+},
+{
+"w": "rainbows and unicorns",
+"d": "a wonderful scenario",
+"region": "shared"
+},
+{
+"w": "rake over the coals",
+"d": "to call to task or to reprimand severely",
+"region": "shared"
+},
+{
+"w": "rip-snorting mad",
+"d": "extremely angry",
+"region": "shared"
+},
+{
+"w": "roach coach",
+"d": "a catering or food truck",
+"region": "US"
+},
+{
+"w": "ruby slippers",
+"d": "a valuable feature overlooked by the user",
+"region": "shared"
+},
+{
+"w": "run something up the flagpole",
+"d": "to propose an idea or make a suggestion in order to acquire feedback from others",
+"region": "shared"
+},
+{
+"w": "run the rule over",
+"d": "to examine carefully and thoroughly",
+"region": "shared"
+},
+{
+"w": "salad days",
+"d": "a period of inexperienced youthful innocence accompanied by enthusiasm and idealism",
+"region": "shared"
+},
+{
+"w": "schoolboy error",
+"d": "a fundamental, simple mistake",
+"region": "UK"
+},
+{
+"w": "Scotch mist",
+"d": "something that is hard to find or does not exist",
+"region": "UK"
+},
+{
+"w": "send to Coventry",
+"d": "to ostracize, or systematically ignore someone",
+"region": "shared"
+},
+{
+"w": "send to the glue factory",
+"d": "to retire or remove from prominence, usually due to obsolescence, old age or injury",
+"region": "shared"
+},
+{
+"w": "shanks' pony",
+"d": "one's feet or legs, regarded as a means of transport",
+"region": "shared"
+},
+{
+"w": "shark bait",
+"d": "one who is in a precarious or vulnerable position",
+"region": "shared"
+},
+{
+"w": "sleeves from your vest",
+"d": "something non-existent",
+"region": "shared"
+},
+{
+"w": "slender reed",
+"d": "a person, fact, or resource on which one can rely only to a limited extent",
+"region": "shared"
+},
+{
+"w": "smell of an oily rag",
+"d": "a very small amount, or the absolute minimum",
+"region": "UK"
+},
+{
+"w": "snow on the mountaintop",
+"d": "gray or white hair on your head, especially as an indication of aging",
+"region": "shared"
+},
+{
+"w": "soup sandwich",
+"d": "someone or something that is disorganized, incompetent, fundamentally flawed or unfinished",
+"region": "US"
+},
+{
+"w": "speed merchant",
+"d": "someone who runs, drives or moves in a given way very fast",
+"region": "shared"
+},
+{
+"w": "spit nails",
+"d": "to speak or sputter in a very angry manner",
+"region": "shared"
+},
+{
+"w": "spot of bother",
+"d": "a slight problem",
+"region": "shared"
+},
+{
+"w": "staff of life",
+"d": "bread or some other staple foodstuff",
+"region": "shared"
+},
+{
+"w": "stand in the gate",
+"d": "to occupy a place or position of advantage, power, or defence",
+"region": "shared"
+},
+{
+"w": "stepping razor",
+"d": "a dangerous person, who is not to be messed with",
+"region": "shared"
+},
+{
+"w": "stick to someone's ribs",
+"d": "to be filling, especially due to having a heavy meaty or glutinous consistency",
+"region": "shared"
+},
+{
+"w": "sticking plaster",
+"d": "an inadequate solution to a serious problem",
+"region": "shared"
+},
+{
+"w": "stink eye",
+"d": "an unpleasant look",
+"region": "shared"
+},
+{
+"w": "straight out of the chute",
+"d": "immediately, from the very outset",
+"region": "US"
+},
+{
+"w": "suck a lemon",
+"d": "to be in a sour or negative mood",
+"region": "UK"
+},
+{
+"w": "sugar and spice",
+"d": "two things that are fundamentally different from each other",
+"region": "shared"
+},
+{
+"w": "Sunday driver",
+"d": "one who drives slowly or inexpertly, as for leisure or sightseeing",
+"region": "shared"
+},
+{
+"w": "sure as eggs is eggs",
+"d": "most certainly",
+"region": "shared"
+},
+{
+"w": "sweet as a nut",
+"d": "extremely good",
+"region": "UK"
+},
+{
+"w": "take a pew",
+"d": "to take a seat",
+"region": "UK"
+},
+{
+"w": "take silk",
+"d": "to be appointed as a Queen's Counsel or King's Counsel",
+"region": "shared"
+},
+{
+"w": "take the biscuit",
+"d": "to be particularly bad, objectionable, or egregious",
+"region": "UK"
+},
+{
+"w": "take the shadow for the substance",
+"d": "to be easily deceived, credulous, superficial",
+"region": "shared"
+},
+{
+"w": "tell it to the marines",
+"d": "i do not believe what you said",
+"region": "shared"
+},
+{
+"w": "tempest in a teapot",
+"d": "a major fuss over a trivial matter",
+"region": "shared"
+},
+{
+"w": "ten a penny",
+"d": "so common as to be practically or almost worthless",
+"region": "UK"
+},
+{
+"w": "thick and threefold",
+"d": "in quick succession, or in great numbers",
+"region": "shared"
+},
+{
+"w": "thick as two short planks",
+"d": "very stupid",
+"region": "shared"
+},
+{
+"w": "three score and ten",
+"d": "seventy, being the number of years in a full lifetime of traditionally-expected duration",
+"region": "shared"
+},
+{
+"w": "throw your cap over the windmill",
+"d": "to act in a bizarre, eccentric or immoral manner",
+"region": "shared"
+},
+{
+"w": "tickle pink",
+"d": "to thoroughly delight or amuse",
+"region": "shared"
+},
+{
+"w": "tickle the dragon's tail",
+"d": "to do something that has a risk of going catastrophically wrong",
+"region": "shared"
+},
+{
+"w": "tilt at windmills",
+"d": "to attack imaginary enemies",
+"region": "shared"
+},
+{
+"w": "Tinker to Evers to Chance",
+"d": "a task accomplished quickly by well-executed teamwork",
+"region": "US"
+},
+{
+"w": "to a hair",
+"d": "to a high degree of precision",
+"region": "shared"
+},
+{
+"w": "to the backbone",
+"d": "through and through",
+"region": "shared"
+},
+{
+"w": "to the gills",
+"d": "entirely or extremely",
+"region": "shared"
+},
+{
+"w": "to the tonsils",
+"d": "entirely, completely, extremely, to the greatest degree",
+"region": "shared"
+},
+{
+"w": "top banana",
+"d": "the boss, the leader",
+"region": "shared"
+},
+{
+"w": "trouble at mill",
+"d": "problems outside the household, especially in the workplace",
+"region": "shared"
+},
+{
+"w": "turn up for the book",
+"d": "a very unexpected, usually pleasant, surprise",
+"region": "shared"
+},
+{
+"w": "twenty to the dozen",
+"d": "very fast, fluently",
+"region": "shared"
+},
+{
+"w": "two a penny",
+"d": "very common",
+"region": "UK"
+},
+{
+"w": "two bob",
+"d": "a trivially small value",
+"region": "UK"
+},
+{
+"w": "under your hat",
+"d": "concealed; confidential; secret",
+"region": "shared"
+},
+{
+"w": "up the walls",
+"d": "very busy, swamped",
+"region": "UK"
+},
+{
+"w": "vim and vigor",
+"d": "energetic spirit, zeal, vitality",
+"region": "shared"
+},
+{
+"w": "weak sister",
+"d": "a person or thing which is the least robust or least dependable member of a group",
+"region": "US"
+},
+{
+"w": "whip hand",
+"d": "an advantage over another",
+"region": "shared"
+},
+{
+"w": "whip the cat",
+"d": "to attempt to get work or money from someone who is too weak or poor to provide it",
+"region": "both"
+},
+{
+"w": "whistle for",
+"d": "to request or ask for with no chance of success",
+"region": "shared"
+},
+{
+"w": "who shot John",
+"d": "nonsense; rubbish",
+"region": "shared"
+},
+{
+"w": "willing horse",
+"d": "one who readily performs hard work or who voluntarily tolerates an adverse situation",
+"region": "shared"
+},
+{
+"w": "willow in the wind",
+"d": "one whose views are easily and regularly changed by the persuasion or influence of others",
+"region": "shared"
+},
+{
+"w": "wise apple",
+"d": "a smart aleck",
+"region": "shared"
+},
+{
+"w": "with bells on",
+"d": "with eager anticipation and enthusiasm, especially regarding the acceptance of an invitation",
+"region": "shared"
+},
+{
+"w": "with your jaw in your lap",
+"d": "astonished, amazed",
+"region": "shared"
+},
+{
+"w": "wooden spoon",
+"d": "an ironic prize for finishing last in a competition",
+"region": "UK"
+},
+{
+"w": "yellow grease",
+"d": "used vegetable oil purposed for use as biodiesel",
+"region": "shared"
+},
+{
+"w": "zeal without knowledge is a runaway horse",
+"d": "enthusiasm of an inexperienced person cannot be easily controlled",
+"region": "shared"
+}
+]
